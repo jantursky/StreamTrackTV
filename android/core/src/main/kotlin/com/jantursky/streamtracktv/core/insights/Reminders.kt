@@ -49,7 +49,7 @@ public fun limitReminderKey(day: LocalDate, target: GoalTarget, threshold: Int, 
             GoalTarget.ScreenTime -> SCREEN_TARGET
             is GoalTarget.App -> APP_TARGET_PREFIX + target.packageName
         }
-    return "$day|$targetKey|$threshold|${limitMs / 60_000L}"
+    return "$day|$targetKey|$threshold|${limitMs / MILLIS_PER_MINUTE}"
 }
 
 /**
@@ -117,8 +117,10 @@ public fun planReminders(
 
 private fun minuteOfDay(nowMs: Long, zone: ZoneId): Int {
     val local = Instant.ofEpochMilli(nowMs).atZone(zone)
-    return local.hour * 60 + local.minute
+    return local.hour * MINUTES_PER_HOUR + local.minute
 }
 
+private const val MINUTES_PER_HOUR = 60
+private const val MILLIS_PER_MINUTE = 60_000L
 private const val NEAR_THRESHOLD = 80
 private const val FULL_THRESHOLD = 100

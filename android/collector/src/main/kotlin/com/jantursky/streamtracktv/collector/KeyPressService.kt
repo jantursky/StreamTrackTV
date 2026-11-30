@@ -2,6 +2,7 @@ package com.jantursky.streamtracktv.collector
 
 import android.accessibilityservice.AccessibilityService
 import android.os.PowerManager
+import android.util.Log
 import android.view.KeyEvent
 import android.view.accessibility.AccessibilityEvent
 import com.jantursky.streamtracktv.core.aggregation.KeyCounter
@@ -66,13 +67,14 @@ class KeyPressService : AccessibilityService() {
     }
 
     /** A failed check is retried a minute later; it must not stop the key counting loop. */
+    @Suppress("TooGenericExceptionCaught") // Any failure here must end only this check, never the counting loop.
     private suspend fun remindSafely() {
         try {
             remind()
         } catch (cancelled: CancellationException) {
             throw cancelled
         } catch (failed: Exception) {
-            // Next minute tries again.
+            Log.w(TAG, "Reminder check failed; retrying next minute", failed)
         }
     }
 
@@ -117,11 +119,12 @@ class KeyPressService : AccessibilityService() {
     private fun Settings.bedtimeWindow(): BedtimeWindow? {
         val start = bedtimeStartMinute ?: return null
         val end = bedtimeEndMinute ?: return null
-        val minutesPerDay = 24 * 60
-        return if (start in 0 until minutesPerDay && end in 0 until minutesPerDay) BedtimeWindow(start, end) else null
+        return if (start in 0 until MINUTES_PER_DAY && end in 0 until MINUTES_PER_DAY) BedtimeWindow(start, end) else null
     }
 
     private companion object {
+        const val TAG = "KeyPressService"
+        const val MINUTES_PER_DAY = 24 * 60
         const val FLUSH_INTERVAL_MS = 60_000L
     }
 }

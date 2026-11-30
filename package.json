@@ -23,6 +23,8 @@
     "test:e2e": "bun run --filter web test:e2e",
     "test:pack": "bun run --filter streamtrack-tv test:pack",
     "test:android": "cd android && ./gradlew test",
+    "test:scripts": "node --test scripts/check-versions.test.js",
+    "check:versions": "node scripts/check-versions.js",
     "typecheck": "bun run --filter '*' typecheck",
     "typegen": "bun run build:schema && bun run --filter web typegen",
     "lint": "eslint . --max-warnings 0",

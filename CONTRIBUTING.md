@@ -49,6 +49,32 @@ cd android && ./gradlew test lint koverVerify spotlessCheck
 
 CI runs all of them on every pull request.
 
+## CI
+
+- `ci.yml` runs the web, docs and Android checks, plus the version check (`bun run check:versions`) and its script tests (`bun run test:scripts`). The Android job runs detekt.
+- `security.yml` scans for committed secrets on every push and pull request, and reviews dependencies on pull requests. A new dependency with a high severity advisory fails the review.
+- `codeql.yml` analyses JavaScript and TypeScript, and Kotlin (the Android app is built for it), on pull requests, on pushes to `main` and weekly.
+
+Run the same checks locally:
+
+```sh
+cd android && ./gradlew detekt         # static analysis
+bun run check:versions                  # schema, app and changelog versions agree
+bun run test:scripts                    # tests for the version check
+gitleaks detect --config .gitleaks.toml # secret scan of the history, needs gitleaks installed
+```
+
+Detekt findings that need a refactor are listed in `android/config/detekt/baseline.xml`. A new entry in that file needs a reason in the pull request. Fix anything cheap instead of baselining it.
+
+`.gitleaks.toml` allows the illustrative values in the API reference. Every allowlist entry needs a `description` that says why the value is not a credential.
+
+Permissions and pinning:
+
+- Every workflow declares `permissions:` at the top, with `contents: read`. A job widens its token only where it needs to, such as `security-events: write` for CodeQL.
+- Third-party actions are pinned to a full commit SHA with the release tag in a comment, for example `actions/checkout@<sha> # v7`. Dependabot updates the SHA and the comment together.
+
+The gitleaks action is free for repositories on a personal account. If the repository moves to an organization, the action needs a `GITLEAKS_LICENSE` secret, or the job can run the pinned gitleaks binary instead.
+
 ## Demo mode
 
 Demo mode shows every dashboard screen with seeded data, so you can look at the UI without a TV or a Supabase project. Start the dev server with `bun run dev` and open `/demo`.
@@ -69,7 +95,9 @@ Demo mode shows every dashboard screen with seeded data, so you can look at the 
 
 ## Releasing
 
-A release is a tag that matches the version in `packages/schema/package.json` and `APP_VERSION_NAME` in `android/gradle.properties`, with a section for that version in `CHANGELOG.md`. The release workflow builds the signed APK, creates the GitHub release and publishes the npm package.
+A release is a tag that matches the version in `packages/schema/package.json` and `APP_VERSION_NAME` in `android/gradle.properties`, with a section for that version in `CHANGELOG.md`. The release workflow builds the signed APK, creates the GitHub release and publishes the npm package. The GitHub release carries the APK, its checksum, a build provenance attestation (`gh attestation verify StreamTrackTV-<version>.apk --repo jantursky/StreamTrackTV`) and two CycloneDX SBOMs, one for the npm package and one for the Android app's runtime dependencies.
+
+To check the release pipeline before tagging, start the Release workflow by hand on a branch (Actions, Release, Run workflow). It runs the same checks and builds the signed APK, which is kept as a workflow artifact for three days. A manual run publishes nothing: no npm package, no GitHub release.
 
 Before the first release, set up these once:
 
