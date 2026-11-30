@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Hari ini</string>
+  <string name="nav_history">Riwayat</string>
+  <string name="nav_setup">Penyiapan</string>
+  <string name="nav_privacy">Privasi</string>
+  <string name="nav_settings">Pengaturan</string>
+  <string name="nav_about">Tentang</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Hubungkan ke server Anda</string>
+  <string name="pair_server_body">Masukkan alamat aplikasi web StreamTrack TV Anda, misalnya stats.example.com. Tekan tombol tengah pada kolom untuk membuka keyboard.</string>
+  <string name="pair_server_label">Alamat server</string>
+  <string name="pair_server_invalid">Ini bukan alamat server yang valid.</string>
+  <string name="pair_server_invalid_https">Gunakan alamat https://.</string>
+  <string name="pair_continue">Lanjutkan</string>
+  <string name="pair_code_title">Pasangkan TV ini</string>
+  <string name="pair_code_body">Pindai kode QR dengan ponsel Anda, atau buka %1$s dan masukkan kode ini:</string>
+  <string name="pair_code_expires">Kode berakhir dalam %1$s. Kode baru muncul otomatis.</string>
+  <string name="pair_code_waiting">Menunggu konfirmasi…</string>
+  <string name="pair_requesting">Meminta kode dari server…</string>
+  <string name="pair_qr_description">Kode QR yang membuka halaman pemasangan untuk kode %1$s</string>
+  <string name="pair_change_server">Ganti server</string>
+  <string name="pair_retry">Coba lagi</string>
+  <string name="pair_failed_network">Server tidak dapat dijangkau. Periksa alamat dan jaringan TV.</string>
+  <string name="pair_failed_rate_limited">Server meminta Anda memperlambat. Coba lagi dalam semenit.</string>
+  <string name="pair_failed_server">Server mengalami masalah. Coba lagi nanti.</string>
+  <string name="pair_failed_expired">Selama satu jam tidak ada yang mengonfirmasi kode, jadi TV berhenti meminta kode baru. Mulai lagi saat Anda siap.</string>
+  <string name="pair_failed_rejected">Server menolak permintaan. Apakah ini server StreamTrack TV?</string>
+
+  <!-- Today -->
+  <string name="today_title">Hari ini</string>
+  <string name="today_screen_time">Waktu layar</string>
+  <string name="today_key_presses">Penekanan remote</string>
+  <string name="today_sync">Sinkron</string>
+  <string name="today_top_apps">Aplikasi teratas</string>
+  <string name="today_no_apps">Belum ada waktu aplikasi yang tercatat hari ini.</string>
+  <string name="today_by_hour">Jam aktif</string>
+  <string name="today_no_windows">Belum ada jam aktif.</string>
+  <string name="today_windows">Aktif: %1$s</string>
+  <string name="today_goals">Batas harian</string>
+  <string name="today_no_goals">Belum ada batas. Tambahkan di Pengaturan.</string>
+  <string name="today_insights">Minggu ini</string>
+  <string name="today_no_insights">Tidak ada sesi panjang dan tidak ada TV yang dibiarkan menyala minggu ini.</string>
+  <plurals name="today_binge">
+    <item quantity="other">%1$s selama %2$d jam berturut-turut, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="other">Layar menyala tanpa penggunaan remote selama %1$d jam, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="other">Penyiapan belum selesai: %1$d langkah masih terbuka. Buka Penyiapan.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="other">%1$d persen</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Layar menyala %1$s, aktif %2$s</string>
+  <string name="a11y_hourly_none">Layar menyala %1$s, tidak ada jam aktif</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Riwayat</string>
+  <string name="history_range_day">Hari</string>
+  <string name="history_range_week">7 hari</string>
+  <string name="history_range_month">30 hari</string>
+  <string name="history_previous">Hari sebelumnya</string>
+  <string name="history_next">Hari berikutnya</string>
+  <string name="history_today">Hari ini</string>
+  <string name="history_foreground">Waktu aplikasi</string>
+  <string name="history_by_hour">Per jam</string>
+  <string name="history_by_day">Per hari</string>
+  <string name="history_legend">Layar menyala · waktu aplikasi</string>
+  <string name="history_apps">Aplikasi</string>
+  <string name="history_filter_hint">Pilih aplikasi untuk melihat waktunya saja.</string>
+  <string name="history_filtered">Hanya menampilkan %1$s</string>
+  <string name="history_clear_filter">Tampilkan semua aplikasi</string>
+  <string name="history_keys">Penekanan remote per tombol</string>
+  <string name="history_no_keys">Tidak ada penekanan remote pada rentang ini.</string>
+  <string name="history_empty">Tidak ada yang tercatat pada rentang ini. Pindah ke hari lain.</string>
+  <string name="history_yesterday">Kemarin</string>
+  <string name="history_this_week">Minggu ini</string>
+  <string name="history_last_week">Minggu lalu</string>
+  <string name="history_this_month">Bulan ini</string>
+  <string name="history_last_month">Bulan lalu</string>
+  <string name="history_previous_week">Minggu sebelumnya</string>
+  <string name="history_next_week">Minggu berikutnya</string>
+  <string name="history_previous_month">Bulan sebelumnya</string>
+  <string name="history_next_month">Bulan berikutnya</string>
+  <string name="history_compare_title">Dibandingkan dengan periode sebelumnya</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Sorotan</string>
+  <string name="history_daily_average">Rata-rata harian</string>
+  <string name="history_busiest_day">Hari tersibuk</string>
+  <string name="history_peak_hour">Jam puncak</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Hari</string>
+  <string name="history_days_hint">Pilih hari untuk membukanya.</string>
+  <string name="history_day_row">%1$s: layar %2$s, aplikasi %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Masukkan PIN Anda</string>
+  <string name="pin_lock_hint">StreamTrack TV terkunci.</string>
+  <string name="pin_wrong">PIN salah. Coba lagi.</string>
+  <string name="pin_wait">Terlalu banyak percobaan. Coba lagi dalam %1$s.</string>
+  <string name="pin_too_short">Gunakan 4 sampai 8 digit.</string>
+  <string name="pin_mismatch">Kedua PIN berbeda. Mulai lagi.</string>
+  <string name="pin_forgot">Lupa PIN</string>
+  <string name="pin_flow_current">Masukkan PIN Anda saat ini</string>
+  <string name="pin_flow_new">Pilih PIN baru</string>
+  <string name="pin_flow_repeat">Masukkan PIN baru sekali lagi</string>
+  <string name="pin_flow_hint">4 sampai 8 digit. Gunakan keypad atau tombol angka pada remote.</string>
+  <string name="pin_reset_title">Atur ulang PIN</string>
+  <string name="pin_reset_requesting">Meminta kode dari server…</string>
+  <string name="pin_reset_body">Pindai kode QR dengan ponsel Anda, atau buka halaman atur ulang di situs StreamTrack TV Anda dan masukkan kodenya. Masuk dengan akun yang dipasangkan ke TV ini.</string>
+  <string name="pin_reset_waiting">Menunggu konfirmasi…</string>
+  <string name="pin_reset_qr_description">Kode QR yang membuka halaman atur ulang PIN untuk kode %1$s</string>
+  <string name="pin_reset_failed_unpaired">TV ini tidak terpasang, atau server tidak lagi mengenalinya, sehingga tidak bisa meminta atur ulang. Menghapus data aplikasi di pengaturan sistem TV akan menghapus PIN.</string>
+  <string name="pin_reset_failed_network">Server tidak dapat dijangkau. Periksa koneksi lalu coba lagi. PIN Anda tidak berubah.</string>
+  <string name="pin_reset_failed_rate_limited">Server meminta Anda memperlambat. Coba lagi dalam beberapa menit.</string>
+  <string name="pin_reset_failed_server">Server mengalami masalah. Coba lagi nanti.</string>
+  <string name="pin_reset_failed_expired">Kode kedaluwarsa sebelum ada yang mengonfirmasinya. PIN Anda tidak berubah.</string>
+  <string name="settings_pin">Kunci PIN</string>
+  <string name="settings_pin_helper">Minta PIN saat aplikasi dibuka atau kembali dibuka.</string>
+  <string name="settings_pin_on">Aktif</string>
+  <string name="settings_pin_change">Ubah PIN</string>
+  <string name="settings_pin_turn_off">Matikan PIN</string>
+  <string name="goal_screen_time">Waktu layar</string>
+  <string name="goal_progress">%1$s dari %2$s</string>
+  <string name="goal_on_track">Sesuai batas</string>
+  <string name="goal_near_limit">Mendekati batas</string>
+  <string name="goal_exceeded">Melebihi batas</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Pilih</string>
+  <string name="key_class_back">Kembali</string>
+  <string name="key_class_home">Beranda</string>
+  <string name="key_class_media">Media</string>
+  <string name="key_class_volume">Volume</string>
+  <string name="key_class_other">Lainnya</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Sinkron terakhir: %1$s</string>
+  <string name="sync_last_failed">Percobaan terakhir %1$s gagal: %2$s</string>
+  <string name="sync_never">Belum disinkronkan</string>
+  <string name="sync_next">Sinkron berikutnya: %1$s</string>
+  <string name="sync_next_unknown">Sinkron berikutnya: menunggu jaringan</string>
+  <plurals name="sync_pending">
+    <item quantity="other">%1$d baris menunggu diunggah</item>
+  </plurals>
+  <string name="sync_now">Sinkronkan sekarang</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Penyiapan</string>
+  <string name="setup_body">StreamTrack TV membutuhkan tiga izin. Masing-masing membuka layar pengaturan TV sendiri; kembali ke sini setelah selesai.</string>
+  <string name="setup_usage_title">Akses penggunaan</string>
+  <string name="setup_usage_body">Memungkinkan aplikasi membaca berapa lama setiap aplikasi berada di latar depan, dan kapan layar menyala.</string>
+  <string name="setup_accessibility_title">Penghitung remote</string>
+  <string name="setup_accessibility_body">Layanan aksesibilitas yang menghitung penekanan remote menurut kelas. Layanan ini tidak dapat membaca layar atau apa yang Anda ketik.</string>
+  <string name="setup_battery_title">Optimalisasi baterai</string>
+  <string name="setup_battery_body">Menjaga sinkronisasi per jam tetap berjalan saat TV dalam mode siaga.</string>
+  <string name="setup_done">Selesai</string>
+  <string name="setup_needed">Diperlukan</string>
+  <string name="setup_open">Buka pengaturan</string>
+  <string name="setup_manual">TV ini tidak punya layar pengaturan untuk hal ini. Jalankan perintah di bawah dari komputer dengan adb, lalu kembali ke sini:</string>
+  <string name="setup_qr_hint">Pindai kode QR dengan ponsel untuk menyalin perintah, lalu tempel ke terminal.</string>
+  <string name="setup_qr_description">Kode QR berisi perintah adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Privasi</string>
+  <string name="privacy_collected_title">Yang dikumpulkan</string>
+  <string name="privacy_collected_1">Waktu latar depan per aplikasi dan jam, beserta nama aplikasi</string>
+  <string name="privacy_collected_2">Waktu layar menyala per jam</string>
+  <string name="privacy_collected_3">Jumlah penekanan remote per jam dan kelas tombol</string>
+  <string name="privacy_collected_4">Zona waktu TV</string>
+  <string name="privacy_collected_5">Peristiwa keamanan: saat aplikasi dibuka, percobaan PIN yang salah dan perubahan PIN, beserta waktunya</string>
+  <string name="privacy_never_title">Tidak pernah dikumpulkan</string>
+  <string name="privacy_never_1">Tombol mana yang ditekan, di luar kelasnya</string>
+  <string name="privacy_never_2">Teks yang Anda ketik, kata sandi, atau kueri pencarian</string>
+  <string name="privacy_never_3">Isi layar, tangkapan layar, atau judul jendela</string>
+  <string name="privacy_never_4">Apa yang Anda tonton di dalam aplikasi: judul, saluran, atau URL</string>
+  <string name="privacy_never_5">Lokasi, mikrofon, kamera, kontak, atau akun</string>
+  <string name="privacy_never_6">ID iklan atau data apa pun untuk pihak ketiga</string>
+  <string name="privacy_never_7">PIN Anda atau digit apa pun yang Anda ketik di layar kunci</string>
+  <string name="privacy_payload_title">Unggahan berikutnya</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="other">Ini adalah JSON persis yang dikirim sinkronisasi berikutnya ke server Anda, %1$d baris. Cap waktu ditetapkan saat dikirim.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="other">Server menolak %1$d baris satu per satu. Baris itu disisihkan dan baru dikirim lagi jika nilainya berubah.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Tidak ada yang menunggu diunggah.</string>
+  <string name="privacy_events_title">Peristiwa keamanan menunggu</string>
+  <string name="privacy_events_empty">Tidak ada peristiwa keamanan yang menunggu diunggah.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="other">%1$d peristiwa keamanan menunggu. Inilah persis yang akan diterima server:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Pengaturan</string>
+  <string name="settings_interval">Interval sinkron</string>
+  <string name="settings_interval_helper">Seberapa sering TV mengunggah. Tekan untuk mengubah.</string>
+  <string name="settings_screen_limit">Batas waktu layar harian</string>
+  <string name="settings_off">Mati</string>
+  <string name="settings_theme">Tema</string>
+  <string name="settings_theme_dark">Gelap</string>
+  <string name="settings_theme_light">Terang</string>
+  <string name="settings_language">Bahasa</string>
+  <string name="settings_language_system">Default sistem</string>
+  <string name="settings_server">Server</string>
+  <string name="settings_server_helper">Mengganti server akan melepas pasangan TV ini.</string>
+  <string name="settings_apps">Aplikasi</string>
+  <string name="settings_apps_helper">Kecualikan aplikasi dari pelacakan atau atur batas harian per aplikasi.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="other">%1$d dikecualikan</item>
+  </plurals>
+  <string name="settings_unpair">Lepas pasangan TV ini</string>
+  <string name="settings_unpair_helper">Menghentikan sinkronisasi. Data lokal tetap ada di TV.</string>
+  <string name="settings_delete">Hapus data lokal</string>
+  <string name="settings_delete_helper">Menghapus semua jam yang tersimpan di TV ini. Data yang sudah ada di server Anda tetap di sana.</string>
+  <string name="settings_demo">Muat minggu demo</string>
+  <string name="settings_demo_helper">Hanya build debug: mengganti data lokal dengan data satu minggu buatan.</string>
+  <string name="settings_run">Jalankan</string>
+  <string name="confirm_unpair_title">Lepas pasangan TV ini?</string>
+  <string name="confirm_unpair_body">TV berhenti menyinkronkan dan menampilkan layar pemasangan. Untuk memasangkan lagi, Anda memerlukan kode baru dari server Anda.</string>
+  <string name="confirm_delete_title">Hapus data lokal?</string>
+  <string name="confirm_delete_body">Semua jam penggunaan, jumlah tombol, dan nama aplikasi yang tersimpan di TV ini dihapus. Tindakan ini tidak dapat dibatalkan.</string>
+  <string name="confirm_server_title">Ganti server?</string>
+  <string name="confirm_server_body">Pasangan TV ini dengan %1$s akan dilepas.</string>
+  <string name="confirm_yes">Konfirmasi</string>
+  <string name="confirm_cancel">Batal</string>
+  <string name="apps_title">Aplikasi</string>
+  <string name="apps_body">Aplikasi yang dikecualikan tidak pernah dicatat atau diunggah, dan jam yang tersimpan di TV ini dihapus.</string>
+  <string name="apps_tracked">Dilacak</string>
+  <string name="apps_excluded">Dikecualikan</string>
+  <string name="apps_limit">Batas: %1$s</string>
+  <string name="apps_empty">Belum ada aplikasi yang terlihat.</string>
+  <string name="back">Kembali</string>
+  <string name="settings_on">Aktif</string>
+  <string name="settings_weekend_value">Nilai akhir pekan</string>
+  <string name="settings_bedtime">Waktu tidur</string>
+  <string name="settings_bedtime_helper">Pengingat saat TV menyala dalam rentang ini. Tekan untuk mengatur waktu mulai dan akhir.</string>
+  <string name="settings_bedtime_value">%1$s sampai %2$s</string>
+  <string name="settings_reminders">Pengingat</string>
+  <string name="settings_reminders_helper">Spanduk pada 80%% dan 100%% dari batas, dan saat waktu tidur. Batas tetap aktif saat dimatikan.</string>
+  <string name="entry_minutes_helper">Ketik menit dari 1 sampai 1440, lalu tekan tanda centang.</string>
+  <string name="entry_clock_helper">Ketik waktu sebagai HHMM, misalnya 2230, lalu tekan tanda centang.</string>
+  <string name="entry_error_minutes">Masukkan 1 sampai 1440 menit. Nilai lama tetap dipakai.</string>
+  <string name="entry_error_clock">Masukkan waktu dari 0000 sampai 2359. Nilai lama tetap dipakai.</string>
+  <string name="entry_remove">Hapus</string>
+  <string name="settings_screen_limit_weekend">Batas waktu layar, akhir pekan</string>
+  <string name="settings_weekend_value_set">Akhir pekan: %1$s</string>
+  <string name="entry_app_limit">Batas %1$s</string>
+  <string name="entry_app_limit_weekend">Batas %1$s, akhir pekan</string>
+  <string name="entry_bedtime_start">Waktu tidur mulai</string>
+  <string name="entry_bedtime_end">Waktu tidur berakhir</string>
+
+  <!-- About -->
+  <string name="about_title">Tentang</string>
+  <string name="about_version">Versi %1$s (%2$d)</string>
+  <string name="about_body">Analitik penggunaan sumber terbuka untuk Android TV. Data Anda hanya dikirim ke server yang Anda pasangkan.</string>
+  <string name="about_license">Dirilis dengan Lisensi MIT.</string>
+  <string name="about_fonts">Font: Inter dan Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Di mana StreamTrack harus menyimpan data Anda?</string>
+  <string name="storage_body">Anda dapat mengubahnya nanti di Pengaturan.</string>
+  <string name="storage_local">Simpan di TV ini saja</string>
+  <string name="storage_local_body">Penggunaan tetap di TV ini dan tidak ada yang dikirim. Data yang lebih lama dari 365 hari dihapus. Anda dapat menghubungkan server nanti.</string>
+  <string name="storage_server">Kirim ke server saya</string>
+  <string name="storage_server_body">TV mengunggah total per jam ke server yang Anda siapkan. Berikutnya Anda memasangkan TV dengannya.</string>
+  <string name="settings_connect">Hubungkan ke server</string>
+  <string name="settings_connect_helper">Unggah data TV ini ke server yang Anda siapkan, lalu pasangkan TV dengannya.</string>
+</resources>

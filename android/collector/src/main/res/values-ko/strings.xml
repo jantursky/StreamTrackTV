@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">StreamTrack TV 리모컨 카운터</string>
+  <string name="key_press_service_description">리모컨 입력을 종류별로만 셉니다: D-Pad, 선택, 뒤로, 홈, 미디어, 볼륨, 기타. 한도나 취침 시간에 대한 짧은 알림을 표시할 수 있습니다. 어떤 키를 눌렀는지는 기록하지 않으며, 텍스트나 화면 내용을 읽지 않고, 키 입력을 차단하지도 않습니다.</string>
+  <string name="reminder_screen_near">화면 시간: 오늘 %1$s 남았습니다.</string>
+  <string name="reminder_screen_full">오늘의 화면 시간 한도를 모두 사용했습니다.</string>
+  <string name="reminder_app_near">%1$s: 오늘 %2$s 남았습니다.</string>
+  <string name="reminder_app_full">%1$s: 오늘의 한도를 모두 사용했습니다.</string>
+  <string name="reminder_bedtime">취침 시간입니다. TV를 끄는 것을 고려해 보세요.</string>
+  <string name="reminder_duration_minutes">%1$d분</string>
+  <string name="reminder_duration_hours">%1$d시간 %2$d분</string>
+</resources>

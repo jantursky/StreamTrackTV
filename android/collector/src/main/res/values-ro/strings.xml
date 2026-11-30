@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Contor telecomandă StreamTrack TV</string>
+  <string name="key_press_service_description">Numără apăsările telecomenzii doar pe clase: D-Pad, selectare, înapoi, acasă, media, volum sau altele. Poate afișa un memento scurt despre o limită sau ora de culcare. Nu înregistrează niciodată ce tastă a fost apăsată, nu citește niciodată text sau conținutul ecranului și nu blochează niciodată o tastă.</string>
+  <string name="reminder_screen_near">Timp de ecran: mai ai %1$s azi.</string>
+  <string name="reminder_screen_full">Limita de timp de ecran de azi a fost epuizată.</string>
+  <string name="reminder_app_near">%1$s: mai ai %2$s azi.</string>
+  <string name="reminder_app_full">%1$s: limita de azi a fost epuizată.</string>
+  <string name="reminder_bedtime">Este ora de culcare. Gândește-te să oprești televizorul.</string>
+  <string name="reminder_duration_minutes">%1$d min</string>
+  <string name="reminder_duration_hours">%1$d h %2$d min</string>
+</resources>

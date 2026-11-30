@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Vandaag</string>
+  <string name="nav_history">Geschiedenis</string>
+  <string name="nav_setup">Installatie</string>
+  <string name="nav_privacy">Privacy</string>
+  <string name="nav_settings">Instellingen</string>
+  <string name="nav_about">Over</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Verbind met je server</string>
+  <string name="pair_server_body">Voer het adres van je StreamTrack TV-webapp in, bijvoorbeeld stats.example.com. Druk op de middelste knop op het veld om het toetsenbord te openen.</string>
+  <string name="pair_server_label">Serveradres</string>
+  <string name="pair_server_invalid">Dit is geen geldig serveradres.</string>
+  <string name="pair_server_invalid_https">Gebruik een https://-adres.</string>
+  <string name="pair_continue">Doorgaan</string>
+  <string name="pair_code_title">Koppel deze tv</string>
+  <string name="pair_code_body">Scan de code met je telefoon, of open %1$s en voer deze code in:</string>
+  <string name="pair_code_expires">De code verloopt over %1$s. Er verschijnt automatisch een nieuwe.</string>
+  <string name="pair_code_waiting">Wachten op bevestiging…</string>
+  <string name="pair_requesting">Een code opvragen bij de server…</string>
+  <string name="pair_qr_description">QR-code die de koppelpagina opent voor code %1$s</string>
+  <string name="pair_change_server">Server wijzigen</string>
+  <string name="pair_retry">Opnieuw proberen</string>
+  <string name="pair_failed_network">De server is niet bereikbaar. Controleer het adres en het netwerk van de tv.</string>
+  <string name="pair_failed_rate_limited">De server vroeg om te vertragen. Probeer het over een minuut opnieuw.</string>
+  <string name="pair_failed_server">De server had een probleem. Probeer het later opnieuw.</string>
+  <string name="pair_failed_expired">Een uur lang bevestigde niemand een code, dus de tv vraagt geen nieuwe meer aan. Begin opnieuw wanneer je klaar bent.</string>
+  <string name="pair_failed_rejected">De server weigerde het verzoek. Is dit een StreamTrack TV-server?</string>
+
+  <!-- Today -->
+  <string name="today_title">Vandaag</string>
+  <string name="today_screen_time">Schermtijd</string>
+  <string name="today_key_presses">Afstandsbedieningsdrukken</string>
+  <string name="today_sync">Synchronisatie</string>
+  <string name="today_top_apps">Meest gebruikte apps</string>
+  <string name="today_no_apps">Vandaag is nog geen apptijd vastgelegd.</string>
+  <string name="today_by_hour">Actieve uren</string>
+  <string name="today_no_windows">Nog geen actieve uren.</string>
+  <string name="today_windows">Actief: %1$s</string>
+  <string name="today_goals">Dagelijkse limieten</string>
+  <string name="today_no_goals">Geen limieten ingesteld. Voeg ze toe in Instellingen.</string>
+  <string name="today_insights">Deze week</string>
+  <string name="today_no_insights">Deze week geen lange sessies en geen tv die aan is blijven staan.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s gedurende %2$d uur achter elkaar, %3$s</item>
+    <item quantity="other">%1$s gedurende %2$d uur achter elkaar, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Scherm aan zonder gebruik van de afstandsbediening gedurende %1$d uur, %2$s</item>
+    <item quantity="other">Scherm aan zonder gebruik van de afstandsbediening gedurende %1$d uur, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">De installatie is niet af: %1$d stap staat nog open. Open Installatie.</item>
+    <item quantity="other">De installatie is niet af: %1$d stappen staan nog open. Open Installatie.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d procent</item>
+    <item quantity="other">%1$d procent</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Scherm aan %1$s, actief %2$s</string>
+  <string name="a11y_hourly_none">Scherm aan %1$s, geen actieve uren</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Geschiedenis</string>
+  <string name="history_range_day">Dag</string>
+  <string name="history_range_week">7 dagen</string>
+  <string name="history_range_month">30 dagen</string>
+  <string name="history_previous">Vorige dag</string>
+  <string name="history_next">Volgende dag</string>
+  <string name="history_today">Vandaag</string>
+  <string name="history_foreground">Apptijd</string>
+  <string name="history_by_hour">Per uur</string>
+  <string name="history_by_day">Per dag</string>
+  <string name="history_legend">Scherm aan · apptijd</string>
+  <string name="history_apps">Apps</string>
+  <string name="history_filter_hint">Selecteer een app om alleen de tijd van die app te zien.</string>
+  <string name="history_filtered">Alleen %1$s getoond</string>
+  <string name="history_clear_filter">Alle apps tonen</string>
+  <string name="history_keys">Afstandsbedieningsdrukken per toets</string>
+  <string name="history_no_keys">Geen afstandsbedieningsdrukken in deze periode.</string>
+  <string name="history_empty">In deze periode is niets vastgelegd. Ga naar een andere dag.</string>
+  <string name="history_yesterday">Gisteren</string>
+  <string name="history_this_week">Deze week</string>
+  <string name="history_last_week">Vorige week</string>
+  <string name="history_this_month">Deze maand</string>
+  <string name="history_last_month">Vorige maand</string>
+  <string name="history_previous_week">Vorige week</string>
+  <string name="history_next_week">Volgende week</string>
+  <string name="history_previous_month">Vorige maand</string>
+  <string name="history_next_month">Volgende maand</string>
+  <string name="history_compare_title">Vergeleken met de periode ervoor</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Hoogtepunten</string>
+  <string name="history_daily_average">Daggemiddelde</string>
+  <string name="history_busiest_day">Drukste dag</string>
+  <string name="history_peak_hour">Piekuur</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Dagen</string>
+  <string name="history_days_hint">Selecteer een dag om die te openen.</string>
+  <string name="history_day_row">%1$s: scherm %2$s, apps %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Voer je pincode in</string>
+  <string name="pin_lock_hint">StreamTrack TV is vergrendeld.</string>
+  <string name="pin_wrong">Verkeerde pincode. Probeer het opnieuw.</string>
+  <string name="pin_wait">Te veel pogingen. Probeer het over %1$s opnieuw.</string>
+  <string name="pin_too_short">Gebruik 4 tot 8 cijfers.</string>
+  <string name="pin_mismatch">De twee pincodes verschillen. Begin opnieuw.</string>
+  <string name="pin_forgot">Pincode vergeten</string>
+  <string name="pin_flow_current">Voer je huidige pincode in</string>
+  <string name="pin_flow_new">Kies een nieuwe pincode</string>
+  <string name="pin_flow_repeat">Voer de nieuwe pincode nogmaals in</string>
+  <string name="pin_flow_hint">4 tot 8 cijfers. Gebruik het toetsenblok of de cijfertoetsen op je afstandsbediening.</string>
+  <string name="pin_reset_title">Pincode opnieuw instellen</string>
+  <string name="pin_reset_requesting">Een code opvragen bij de server…</string>
+  <string name="pin_reset_body">Scan de code met je telefoon, of open de resetpagina op je StreamTrack TV-site en voer de code in. Meld je aan met het account waaraan deze tv is gekoppeld.</string>
+  <string name="pin_reset_waiting">Wachten op bevestiging…</string>
+  <string name="pin_reset_qr_description">QR-code die de pagina voor het resetten van de pincode opent voor code %1$s</string>
+  <string name="pin_reset_failed_unpaired">Deze tv is niet gekoppeld, of de server kent hem niet meer, dus hij kan geen reset aanvragen. Als je de appgegevens wist in de systeeminstellingen van de tv, wordt de pincode verwijderd.</string>
+  <string name="pin_reset_failed_network">De server is niet bereikbaar. Controleer de verbinding en probeer het opnieuw. Je pincode is niet gewijzigd.</string>
+  <string name="pin_reset_failed_rate_limited">De server vroeg om te vertragen. Probeer het over een paar minuten opnieuw.</string>
+  <string name="pin_reset_failed_server">De server had een probleem. Probeer het later opnieuw.</string>
+  <string name="pin_reset_failed_expired">De code verliep voordat iemand hem bevestigde. Je pincode is niet gewijzigd.</string>
+  <string name="settings_pin">Pincodevergrendeling</string>
+  <string name="settings_pin_helper">Vraag om een pincode wanneer de app opent of terugkomt.</string>
+  <string name="settings_pin_on">Aan</string>
+  <string name="settings_pin_change">Pincode wijzigen</string>
+  <string name="settings_pin_turn_off">Pincode uitschakelen</string>
+  <string name="goal_screen_time">Schermtijd</string>
+  <string name="goal_progress">%1$s van %2$s</string>
+  <string name="goal_on_track">Op schema</string>
+  <string name="goal_near_limit">Bijna aan de limiet</string>
+  <string name="goal_exceeded">Over de limiet</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Selecteren</string>
+  <string name="key_class_back">Terug</string>
+  <string name="key_class_home">Home</string>
+  <string name="key_class_media">Media</string>
+  <string name="key_class_volume">Volume</string>
+  <string name="key_class_other">Overig</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Laatste synchronisatie: %1$s</string>
+  <string name="sync_last_failed">Laatste poging %1$s mislukt: %2$s</string>
+  <string name="sync_never">Nog niet gesynchroniseerd</string>
+  <string name="sync_next">Volgende synchronisatie: %1$s</string>
+  <string name="sync_next_unknown">Volgende synchronisatie: wachten op netwerk</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d rij wacht op uploaden</item>
+    <item quantity="other">%1$d rijen wachten op uploaden</item>
+  </plurals>
+  <string name="sync_now">Nu synchroniseren</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Installatie</string>
+  <string name="setup_body">StreamTrack TV heeft drie machtigingen nodig. Elke machtiging opent een instellingenscherm van de tv zelf; kom hier terug als je klaar bent.</string>
+  <string name="setup_usage_title">Toegang tot gebruiksgegevens</string>
+  <string name="setup_usage_body">Laat de app lezen hoe lang elke app op de voorgrond staat en wanneer het scherm aan is.</string>
+  <string name="setup_accessibility_title">Afstandsbedieningsteller</string>
+  <string name="setup_accessibility_body">Een toegankelijkheidsservice die afstandsbedieningsdrukken per klasse telt. Hij kan het scherm of wat je typt niet lezen.</string>
+  <string name="setup_battery_title">Batterijoptimalisatie</string>
+  <string name="setup_battery_body">Houdt de synchronisatie per uur draaiende terwijl de tv in stand-by staat.</string>
+  <string name="setup_done">Klaar</string>
+  <string name="setup_needed">Nodig</string>
+  <string name="setup_open">Instellingen openen</string>
+  <string name="setup_manual">Deze tv heeft hiervoor geen instellingenscherm. Voer het onderstaande commando uit op een computer met adb en kom dan hier terug:</string>
+  <string name="setup_qr_hint">Scan de code met je telefoon om het commando te kopiëren en plak het in een terminal.</string>
+  <string name="setup_qr_description">QR-code met het adb-commando</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Privacy</string>
+  <string name="privacy_collected_title">Wat wordt verzameld</string>
+  <string name="privacy_collected_1">Voorgrondtijd per app en uur, met de naam van de app</string>
+  <string name="privacy_collected_2">Schermaan-tijd per uur</string>
+  <string name="privacy_collected_3">Aantal afstandsbedieningsdrukken per uur en toetsklasse</string>
+  <string name="privacy_collected_4">De tijdzone van de tv</string>
+  <string name="privacy_collected_5">Beveiligingsgebeurtenissen: wanneer de app wordt geopend, foute pincodepogingen en pincodewijzigingen, met het tijdstip</string>
+  <string name="privacy_never_title">Nooit verzameld</string>
+  <string name="privacy_never_1">Welke toets is ingedrukt, behalve de klasse ervan</string>
+  <string name="privacy_never_2">Getypte tekst, wachtwoorden of zoekopdrachten</string>
+  <string name="privacy_never_3">Scherminhoud, schermafbeeldingen of venstertitels</string>
+  <string name="privacy_never_4">Wat je in een app bekijkt: titels, kanalen of URL\'s</string>
+  <string name="privacy_never_5">Locatie, microfoon, camera, contacten of accounts</string>
+  <string name="privacy_never_6">Advertentie-ID\'s of gegevens voor derden</string>
+  <string name="privacy_never_7">Je pincode of een cijfer dat je op het vergrendelscherm intypt</string>
+  <string name="privacy_payload_title">Volgende upload</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Dit is de exacte JSON die de volgende synchronisatie naar je server stuurt, %1$d rij. De tijdstempel wordt ingesteld op het moment van verzenden.</item>
+    <item quantity="other">Dit is de exacte JSON die de volgende synchronisatie naar je server stuurt, %1$d rijen. De tijdstempel wordt ingesteld op het moment van verzenden.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">De server weigerde %1$d rij op eigen initiatief. Die is apart gezet en wordt alleen opnieuw verstuurd als de waarde verandert.</item>
+    <item quantity="other">De server weigerde %1$d rijen een voor een. Die zijn apart gezet en worden alleen opnieuw verstuurd als hun waarden veranderen.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Er wacht niets op uploaden.</string>
+  <string name="privacy_events_title">Wachtende beveiligingsgebeurtenissen</string>
+  <string name="privacy_events_empty">Er wachten geen beveiligingsgebeurtenissen op uploaden.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d beveiligingsgebeurtenis wacht. Dit is precies wat de server ontvangt:</item>
+    <item quantity="other">%1$d beveiligingsgebeurtenissen wachten. Dit is precies wat de server ontvangt:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Instellingen</string>
+  <string name="settings_interval">Synchronisatie-interval</string>
+  <string name="settings_interval_helper">Hoe vaak de tv uploadt. Druk om te wijzigen.</string>
+  <string name="settings_screen_limit">Dagelijkse schermtijdlimiet</string>
+  <string name="settings_off">Uit</string>
+  <string name="settings_theme">Thema</string>
+  <string name="settings_theme_dark">Donker</string>
+  <string name="settings_theme_light">Licht</string>
+  <string name="settings_language">Taal</string>
+  <string name="settings_language_system">Systeemstandaard</string>
+  <string name="settings_server">Server</string>
+  <string name="settings_server_helper">Als je de server wijzigt, wordt deze tv ontkoppeld.</string>
+  <string name="settings_apps">Apps</string>
+  <string name="settings_apps_helper">Sluit apps uit van tracking of stel een dagelijkse limiet per app in.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d uitgesloten</item>
+    <item quantity="other">%1$d uitgesloten</item>
+  </plurals>
+  <string name="settings_unpair">Deze tv ontkoppelen</string>
+  <string name="settings_unpair_helper">Stopt de synchronisatie. Lokale gegevens blijven op de tv.</string>
+  <string name="settings_delete">Lokale gegevens wissen</string>
+  <string name="settings_delete_helper">Verwijdert alle uren die op deze tv zijn opgeslagen. Gegevens die al op je server staan, blijven daar.</string>
+  <string name="settings_demo">Demoweek laden</string>
+  <string name="settings_demo_helper">Alleen debugbuilds: vervangt lokale gegevens door een gegenereerde week.</string>
+  <string name="settings_run">Uitvoeren</string>
+  <string name="confirm_unpair_title">Deze tv ontkoppelen?</string>
+  <string name="confirm_unpair_body">De tv stopt met synchroniseren en toont het koppelscherm. Om opnieuw te koppelen heb je een nieuwe code van je server nodig.</string>
+  <string name="confirm_delete_title">Lokale gegevens wissen?</string>
+  <string name="confirm_delete_body">Alle gebruiksuren, toetstellingen en appnamen die op deze tv zijn opgeslagen, worden verwijderd. Dit kan niet ongedaan worden gemaakt.</string>
+  <string name="confirm_server_title">Server wijzigen?</string>
+  <string name="confirm_server_body">Deze tv wordt losgekoppeld van %1$s.</string>
+  <string name="confirm_yes">Bevestigen</string>
+  <string name="confirm_cancel">Annuleren</string>
+  <string name="apps_title">Apps</string>
+  <string name="apps_body">Uitgesloten apps worden nooit vastgelegd of geüpload, en hun opgeslagen uren op deze tv worden verwijderd.</string>
+  <string name="apps_tracked">Gevolgd</string>
+  <string name="apps_excluded">Uitgesloten</string>
+  <string name="apps_limit">Limiet: %1$s</string>
+  <string name="apps_empty">Nog geen apps gezien.</string>
+  <string name="back">Terug</string>
+  <string name="settings_on">Aan</string>
+  <string name="settings_weekend_value">Weekendwaarde</string>
+  <string name="settings_bedtime">Bedtijd</string>
+  <string name="settings_bedtime_helper">Herinnering terwijl de tv aan staat binnen dit tijdvak. Druk om het begin en het einde in te stellen.</string>
+  <string name="settings_bedtime_value">%1$s tot %2$s</string>
+  <string name="settings_reminders">Herinneringen</string>
+  <string name="settings_reminders_helper">Een melding bij 80%% en 100%% van een limiet, en op bedtijd. Limieten blijven actief als dit uit staat.</string>
+  <string name="entry_minutes_helper">Typ minuten van 1 tot 1440 en druk op het vinkje.</string>
+  <string name="entry_clock_helper">Typ de tijd als UUMM, bijvoorbeeld 2230, en druk op het vinkje.</string>
+  <string name="entry_error_minutes">Voer 1 tot 1440 minuten in. De oude waarde blijft.</string>
+  <string name="entry_error_clock">Voer een tijd van 0000 tot 2359 in. De oude waarde blijft.</string>
+  <string name="entry_remove">Verwijderen</string>
+  <string name="settings_screen_limit_weekend">Schermtijdlimiet, weekend</string>
+  <string name="settings_weekend_value_set">Weekend: %1$s</string>
+  <string name="entry_app_limit">Limiet voor %1$s</string>
+  <string name="entry_app_limit_weekend">Limiet voor %1$s, weekend</string>
+  <string name="entry_bedtime_start">Bedtijd begint</string>
+  <string name="entry_bedtime_end">Bedtijd eindigt</string>
+
+  <!-- About -->
+  <string name="about_title">Over</string>
+  <string name="about_version">Versie %1$s (%2$d)</string>
+  <string name="about_body">Open-source gebruiksanalyse voor Android TV. Je gegevens gaan alleen naar de server waaraan je koppelt.</string>
+  <string name="about_license">Uitgebracht onder de MIT-licentie.</string>
+  <string name="about_fonts">Lettertypen: Inter en Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Waar moet StreamTrack je gegevens bewaren?</string>
+  <string name="storage_body">Je kunt dit later wijzigen in Instellingen.</string>
+  <string name="storage_local">Alleen op deze tv bewaren</string>
+  <string name="storage_local_body">Gebruiksgegevens blijven op deze tv en er wordt niets verzonden. Gegevens ouder dan 365 dagen worden verwijderd. Je kunt later een server verbinden.</string>
+  <string name="storage_server">Naar mijn server sturen</string>
+  <string name="storage_server_body">De tv uploadt totalen per uur naar de server die je hebt ingesteld. Daarna koppel je de tv eraan.</string>
+  <string name="settings_connect">Verbinden met een server</string>
+  <string name="settings_connect_helper">Upload de gegevens van deze tv naar de server die je hebt ingesteld en koppel de tv er daarna aan.</string>
+</resources>

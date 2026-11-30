@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Bộ đếm điều khiển StreamTrack TV</string>
+  <string name="key_press_service_description">Chỉ đếm lượt bấm điều khiển theo nhóm: D-Pad, chọn, quay lại, màn hình chính, phương tiện, âm lượng hoặc khác. Có thể hiện lời nhắc ngắn về giới hạn hoặc giờ đi ngủ. Không bao giờ ghi lại phím nào được bấm, không bao giờ đọc văn bản hay nội dung màn hình, và không bao giờ chặn phím.</string>
+  <string name="reminder_screen_near">Thời gian màn hình: hôm nay còn %1$s.</string>
+  <string name="reminder_screen_full">Đã hết giới hạn thời gian màn hình hôm nay.</string>
+  <string name="reminder_app_near">%1$s: hôm nay còn %2$s.</string>
+  <string name="reminder_app_full">%1$s: đã hết giới hạn hôm nay.</string>
+  <string name="reminder_bedtime">Đã đến giờ đi ngủ. Hãy cân nhắc tắt TV.</string>
+  <string name="reminder_duration_minutes">%1$d phút</string>
+  <string name="reminder_duration_hours">%1$d giờ %2$d phút</string>
+</resources>

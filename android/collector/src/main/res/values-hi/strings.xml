@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">StreamTrack TV रिमोट काउंटर</string>
+  <string name="key_press_service_description">रिमोट प्रेस सिर्फ़ वर्ग के अनुसार गिनता है: D-Pad, चुनें, वापस, होम, मीडिया, आवाज़ या अन्य. यह सीमा या सोने के समय की छोटी याद दिला सकता है. यह कभी दर्ज नहीं करता कि कौन सी कुंजी दबी, कभी टेक्स्ट या स्क्रीन की सामग्री नहीं पढ़ता, और कभी किसी कुंजी को रोकता नहीं.</string>
+  <string name="reminder_screen_near">स्क्रीन समय: आज %1$s बचा है.</string>
+  <string name="reminder_screen_full">आज की स्क्रीन समय सीमा पूरी हो गई.</string>
+  <string name="reminder_app_near">%1$s: आज %2$s बचा है.</string>
+  <string name="reminder_app_full">%1$s: आज की सीमा पूरी हो गई.</string>
+  <string name="reminder_bedtime">सोने का समय हो गया है. टीवी बंद करने पर विचार करें.</string>
+  <string name="reminder_duration_minutes">%1$d मिनट</string>
+  <string name="reminder_duration_hours">%1$d घंटा %2$d मिनट</string>
+</resources>

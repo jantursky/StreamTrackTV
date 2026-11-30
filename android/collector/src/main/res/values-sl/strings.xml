@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Števec daljinca StreamTrack TV</string>
+  <string name="key_press_service_description">Šteje pritiske na daljinca samo po razredih: D-Pad, izbira, nazaj, domov, predstavnost, glasnost ali drugo. Lahko prikaže kratek opomnik o omejitvi ali času spanja. Nikoli ne beleži, katera tipka je bila pritisnjena, nikoli ne bere besedila ali vsebine zaslona in nikoli ne blokira tipke.</string>
+  <string name="reminder_screen_near">Čas pred zaslonom: danes je ostalo še %1$s.</string>
+  <string name="reminder_screen_full">Današnja omejitev časa pred zaslonom je porabljena.</string>
+  <string name="reminder_app_near">%1$s: danes je ostalo še %2$s.</string>
+  <string name="reminder_app_full">%1$s: današnja omejitev je porabljena.</string>
+  <string name="reminder_bedtime">Čas je za spanje. Razmislite o izklopu televizorja.</string>
+  <string name="reminder_duration_minutes">%1$d min</string>
+  <string name="reminder_duration_hours">%1$d h %2$d min</string>
+</resources>

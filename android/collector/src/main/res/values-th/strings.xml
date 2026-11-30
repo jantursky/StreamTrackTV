@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">ตัวนับรีโมต StreamTrack TV</string>
+  <string name="key_press_service_description">นับการกดรีโมตตามประเภทปุ่มเท่านั้น: D-Pad, เลือก, ย้อนกลับ, หน้าแรก, สื่อ, ระดับเสียง หรืออื่น ๆ อาจแสดงการเตือนสั้น ๆ เกี่ยวกับขีดจำกัดหรือเวลาเข้านอน ไม่บันทึกว่ากดปุ่มใด ไม่อ่านข้อความหรือเนื้อหาบนหน้าจอ และไม่บล็อกปุ่มใด</string>
+  <string name="reminder_screen_near">เวลาหน้าจอ: วันนี้เหลือ %1$s</string>
+  <string name="reminder_screen_full">ใช้เวลาหน้าจอครบขีดจำกัดของวันนี้แล้ว</string>
+  <string name="reminder_app_near">%1$s: วันนี้เหลือ %2$s</string>
+  <string name="reminder_app_full">%1$s: ใช้ครบขีดจำกัดของวันนี้แล้ว</string>
+  <string name="reminder_bedtime">ถึงเวลาเข้านอนแล้ว ลองปิดทีวี</string>
+  <string name="reminder_duration_minutes">%1$d นาที</string>
+  <string name="reminder_duration_hours">%1$d ชม. %2$d นาที</string>
+</resources>

@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Azi</string>
+  <string name="nav_history">Istoric</string>
+  <string name="nav_setup">Configurare</string>
+  <string name="nav_privacy">Confidențialitate</string>
+  <string name="nav_settings">Setări</string>
+  <string name="nav_about">Despre</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Conectează-te la serverul tău</string>
+  <string name="pair_server_body">Introdu adresa aplicației web StreamTrack TV, de exemplu stats.example.com. Apasă butonul central pe câmp pentru a deschide tastatura.</string>
+  <string name="pair_server_label">Adresa serverului</string>
+  <string name="pair_server_invalid">Aceasta nu este o adresă de server validă.</string>
+  <string name="pair_server_invalid_https">Folosește o adresă https://.</string>
+  <string name="pair_continue">Continuă</string>
+  <string name="pair_code_title">Asociază acest televizor</string>
+  <string name="pair_code_body">Scanează codul cu telefonul sau deschide %1$s și introdu acest cod:</string>
+  <string name="pair_code_expires">Codul expiră în %1$s. Un cod nou apare automat.</string>
+  <string name="pair_code_waiting">Se așteaptă confirmarea…</string>
+  <string name="pair_requesting">Se cere un cod de la server…</string>
+  <string name="pair_qr_description">Cod QR care deschide pagina de asociere pentru codul %1$s</string>
+  <string name="pair_change_server">Schimbă serverul</string>
+  <string name="pair_retry">Încearcă din nou</string>
+  <string name="pair_failed_network">Serverul nu poate fi contactat. Verifică adresa și rețeaua televizorului.</string>
+  <string name="pair_failed_rate_limited">Serverul a cerut să încetinești. Încearcă din nou peste un minut.</string>
+  <string name="pair_failed_server">Serverul a avut o problemă. Încearcă din nou mai târziu.</string>
+  <string name="pair_failed_expired">Nimeni nu a confirmat un cod timp de o oră, așa că televizorul a încetat să mai ceară coduri noi. Începe din nou când ești gata.</string>
+  <string name="pair_failed_rejected">Serverul a refuzat cererea. Este acesta un server StreamTrack TV?</string>
+
+  <!-- Today -->
+  <string name="today_title">Azi</string>
+  <string name="today_screen_time">Timp de ecran</string>
+  <string name="today_key_presses">Apăsări pe telecomandă</string>
+  <string name="today_sync">Sincronizare</string>
+  <string name="today_top_apps">Aplicații de top</string>
+  <string name="today_no_apps">Azi nu a fost înregistrat încă timp în aplicații.</string>
+  <string name="today_by_hour">Ore active</string>
+  <string name="today_no_windows">Nu există încă ore active.</string>
+  <string name="today_windows">Activ: %1$s</string>
+  <string name="today_goals">Limite zilnice</string>
+  <string name="today_no_goals">Nu sunt setate limite. Adaugă-le în Setări.</string>
+  <string name="today_insights">Săptămâna aceasta</string>
+  <string name="today_no_insights">Săptămâna aceasta nu au fost sesiuni lungi și televizorul nu a rămas pornit.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s timp de %2$d oră la rând, %3$s</item>
+    <item quantity="few">%1$s timp de %2$d ore la rând, %3$s</item>
+    <item quantity="other">%1$s timp de %2$d de ore la rând, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Ecran pornit fără folosirea telecomenzii timp de %1$d oră, %2$s</item>
+    <item quantity="few">Ecran pornit fără folosirea telecomenzii timp de %1$d ore, %2$s</item>
+    <item quantity="other">Ecran pornit fără folosirea telecomenzii timp de %1$d de ore, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Configurarea nu este terminată: %1$d pas este încă deschis. Deschide Configurare.</item>
+    <item quantity="few">Configurarea nu este terminată: %1$d pași sunt încă deschiși. Deschide Configurare.</item>
+    <item quantity="other">Configurarea nu este terminată: %1$d de pași sunt încă deschiși. Deschide Configurare.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d la sută</item>
+    <item quantity="few">%1$d la sută</item>
+    <item quantity="other">%1$d la sută</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Ecran pornit %1$s, activ %2$s</string>
+  <string name="a11y_hourly_none">Ecran pornit %1$s, fără ore active</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Istoric</string>
+  <string name="history_range_day">Zi</string>
+  <string name="history_range_week">7 zile</string>
+  <string name="history_range_month">30 de zile</string>
+  <string name="history_previous">Ziua anterioară</string>
+  <string name="history_next">Ziua următoare</string>
+  <string name="history_today">Azi</string>
+  <string name="history_foreground">Timp în aplicații</string>
+  <string name="history_by_hour">Pe ore</string>
+  <string name="history_by_day">Pe zile</string>
+  <string name="history_legend">Ecran pornit · timp în aplicații</string>
+  <string name="history_apps">Aplicații</string>
+  <string name="history_filter_hint">Alege o aplicație pentru a vedea doar timpul ei.</string>
+  <string name="history_filtered">Se afișează doar %1$s</string>
+  <string name="history_clear_filter">Arată toate aplicațiile</string>
+  <string name="history_keys">Apăsări pe telecomandă după tastă</string>
+  <string name="history_no_keys">Nu există apăsări pe telecomandă în acest interval.</string>
+  <string name="history_empty">Nu s-a înregistrat nimic în acest interval. Treci la altă zi.</string>
+  <string name="history_yesterday">Ieri</string>
+  <string name="history_this_week">Săptămâna aceasta</string>
+  <string name="history_last_week">Săptămâna trecută</string>
+  <string name="history_this_month">Luna aceasta</string>
+  <string name="history_last_month">Luna trecută</string>
+  <string name="history_previous_week">Săptămâna anterioară</string>
+  <string name="history_next_week">Săptămâna următoare</string>
+  <string name="history_previous_month">Luna anterioară</string>
+  <string name="history_next_month">Luna următoare</string>
+  <string name="history_compare_title">Comparat cu perioada dinainte</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Repere</string>
+  <string name="history_daily_average">Media zilnică</string>
+  <string name="history_busiest_day">Cea mai încărcată zi</string>
+  <string name="history_peak_hour">Ora de vârf</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Zile</string>
+  <string name="history_days_hint">Alege o zi pentru a o deschide.</string>
+  <string name="history_day_row">%1$s: ecran %2$s, aplicații %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Introdu PIN-ul</string>
+  <string name="pin_lock_hint">StreamTrack TV este blocat.</string>
+  <string name="pin_wrong">PIN greșit. Încearcă din nou.</string>
+  <string name="pin_wait">Prea multe încercări. Încearcă din nou peste %1$s.</string>
+  <string name="pin_too_short">Folosește de la 4 la 8 cifre.</string>
+  <string name="pin_mismatch">Cele două PIN-uri diferă. Începe din nou.</string>
+  <string name="pin_forgot">Ai uitat PIN-ul</string>
+  <string name="pin_flow_current">Introdu PIN-ul actual</string>
+  <string name="pin_flow_new">Alege un PIN nou</string>
+  <string name="pin_flow_repeat">Introdu din nou PIN-ul nou</string>
+  <string name="pin_flow_hint">De la 4 la 8 cifre. Folosește tastatura sau tastele numerice ale telecomenzii.</string>
+  <string name="pin_reset_title">Resetează PIN-ul</string>
+  <string name="pin_reset_requesting">Se cere un cod de la server…</string>
+  <string name="pin_reset_body">Scanează codul cu telefonul sau deschide pagina de resetare de pe site-ul tău StreamTrack TV și introdu codul. Autentifică-te cu contul cu care este asociat acest televizor.</string>
+  <string name="pin_reset_waiting">Se așteaptă confirmarea…</string>
+  <string name="pin_reset_qr_description">Cod QR care deschide pagina de resetare a PIN-ului pentru codul %1$s</string>
+  <string name="pin_reset_failed_unpaired">Acest televizor nu este asociat sau serverul nu îl mai cunoaște, deci nu poate cere o resetare. Ștergerea datelor aplicației din setările de sistem ale televizorului elimină PIN-ul.</string>
+  <string name="pin_reset_failed_network">Serverul nu poate fi contactat. Verifică conexiunea și încearcă din nou. PIN-ul nu s-a schimbat.</string>
+  <string name="pin_reset_failed_rate_limited">Serverul a cerut să încetinești. Încearcă din nou peste câteva minute.</string>
+  <string name="pin_reset_failed_server">Serverul a avut o problemă. Încearcă din nou mai târziu.</string>
+  <string name="pin_reset_failed_expired">Codul a expirat înainte să îl confirme cineva. PIN-ul nu s-a schimbat.</string>
+  <string name="settings_pin">Blocare cu PIN</string>
+  <string name="settings_pin_helper">Cere PIN-ul când aplicația se deschide sau revine.</string>
+  <string name="settings_pin_on">Activat</string>
+  <string name="settings_pin_change">Schimbă PIN-ul</string>
+  <string name="settings_pin_turn_off">Dezactivează PIN-ul</string>
+  <string name="goal_screen_time">Timp de ecran</string>
+  <string name="goal_progress">%1$s din %2$s</string>
+  <string name="goal_on_track">În limită</string>
+  <string name="goal_near_limit">Aproape de limită</string>
+  <string name="goal_exceeded">Peste limită</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Selectare</string>
+  <string name="key_class_back">Înapoi</string>
+  <string name="key_class_home">Acasă</string>
+  <string name="key_class_media">Media</string>
+  <string name="key_class_volume">Volum</string>
+  <string name="key_class_other">Altele</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Ultima sincronizare: %1$s</string>
+  <string name="sync_last_failed">Ultima încercare %1$s a eșuat: %2$s</string>
+  <string name="sync_never">Nesincronizat încă</string>
+  <string name="sync_next">Următoarea sincronizare: %1$s</string>
+  <string name="sync_next_unknown">Următoarea sincronizare: se așteaptă rețeaua</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d rând așteaptă încărcarea</item>
+    <item quantity="few">%1$d rânduri așteaptă încărcarea</item>
+    <item quantity="other">%1$d de rânduri așteaptă încărcarea</item>
+  </plurals>
+  <string name="sync_now">Sincronizează acum</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Configurare</string>
+  <string name="setup_body">StreamTrack TV are nevoie de trei permisiuni. Fiecare deschide ecranul de setări al televizorului. Revino aici când termini.</string>
+  <string name="setup_usage_title">Acces la utilizare</string>
+  <string name="setup_usage_body">Permite aplicației să citească cât timp stă fiecare aplicație în prim-plan și când este pornit ecranul.</string>
+  <string name="setup_accessibility_title">Contor telecomandă</string>
+  <string name="setup_accessibility_body">Un serviciu de accesibilitate care numără apăsările telecomenzii pe clase. Nu poate citi ecranul și nici ce tastezi.</string>
+  <string name="setup_battery_title">Optimizarea bateriei</string>
+  <string name="setup_battery_body">Menține sincronizarea orară activă cât timp televizorul este în standby.</string>
+  <string name="setup_done">Gata</string>
+  <string name="setup_needed">Necesar</string>
+  <string name="setup_open">Deschide setările</string>
+  <string name="setup_manual">Acest televizor nu are un ecran de setări pentru asta. Rulează comanda de mai jos de pe un computer cu adb, apoi revino:</string>
+  <string name="setup_qr_hint">Scanează codul cu telefonul pentru a copia comanda, apoi lipește-o într-un terminal.</string>
+  <string name="setup_qr_description">Cod QR cu comanda adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Confidențialitate</string>
+  <string name="privacy_collected_title">Ce se colectează</string>
+  <string name="privacy_collected_1">Timpul în prim-plan pe aplicație și pe oră, cu numele aplicației</string>
+  <string name="privacy_collected_2">Timpul cu ecranul pornit pe oră</string>
+  <string name="privacy_collected_3">Numărul de apăsări pe telecomandă pe oră și pe clasă de tastă</string>
+  <string name="privacy_collected_4">Fusul orar al televizorului</string>
+  <string name="privacy_collected_5">Evenimente de securitate: când se deschide aplicația, încercările cu PIN greșit și schimbările de PIN, cu ora</string>
+  <string name="privacy_never_title">Nu se colectează niciodată</string>
+  <string name="privacy_never_1">Ce tastă a fost apăsată, dincolo de clasa ei</string>
+  <string name="privacy_never_2">Textul pe care îl tastezi, parole sau căutări</string>
+  <string name="privacy_never_3">Conținutul ecranului, capturi de ecran sau titluri de ferestre</string>
+  <string name="privacy_never_4">Ce urmărești într-o aplicație: titluri, canale sau URL-uri</string>
+  <string name="privacy_never_5">Locație, microfon, cameră, contacte sau conturi</string>
+  <string name="privacy_never_6">ID-uri de publicitate sau orice date pentru terți</string>
+  <string name="privacy_never_7">PIN-ul tău sau orice cifră tastată pe ecranul de blocare</string>
+  <string name="privacy_payload_title">Următoarea încărcare</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Acesta este JSON-ul exact pe care îl trimite următoarea sincronizare serverului tău, %1$d rând. Marca de timp se stabilește la trimitere.</item>
+    <item quantity="few">Acesta este JSON-ul exact pe care îl trimite următoarea sincronizare serverului tău, %1$d rânduri. Marca de timp se stabilește la trimitere.</item>
+    <item quantity="other">Acesta este JSON-ul exact pe care îl trimite următoarea sincronizare serverului tău, %1$d de rânduri. Marca de timp se stabilește la trimitere.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Serverul a refuzat %1$d rând de unul singur. A fost pus deoparte și se trimite din nou doar dacă i se schimbă valoarea.</item>
+    <item quantity="few">Serverul a refuzat %1$d rânduri unul câte unul. Au fost puse deoparte și se trimit din nou doar dacă li se schimbă valorile.</item>
+    <item quantity="other">Serverul a refuzat %1$d de rânduri unul câte unul. Au fost puse deoparte și se trimit din nou doar dacă li se schimbă valorile.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Nimic nu așteaptă să fie încărcat.</string>
+  <string name="privacy_events_title">Evenimente de securitate în așteptare</string>
+  <string name="privacy_events_empty">Niciun eveniment de securitate nu așteaptă să fie încărcat.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d eveniment de securitate așteaptă. Exact asta va primi serverul:</item>
+    <item quantity="few">%1$d evenimente de securitate așteaptă. Exact asta va primi serverul:</item>
+    <item quantity="other">%1$d de evenimente de securitate așteaptă. Exact asta va primi serverul:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Setări</string>
+  <string name="settings_interval">Interval de sincronizare</string>
+  <string name="settings_interval_helper">Cât de des încarcă televizorul datele. Apasă pentru a schimba.</string>
+  <string name="settings_screen_limit">Limita zilnică de timp de ecran</string>
+  <string name="settings_off">Oprit</string>
+  <string name="settings_theme">Temă</string>
+  <string name="settings_theme_dark">Întunecată</string>
+  <string name="settings_theme_light">Luminoasă</string>
+  <string name="settings_language">Limbă</string>
+  <string name="settings_language_system">Implicit sistem</string>
+  <string name="settings_server">Server</string>
+  <string name="settings_server_helper">Schimbarea serverului anulează asocierea televizorului.</string>
+  <string name="settings_apps">Aplicații</string>
+  <string name="settings_apps_helper">Exclude aplicații din urmărire sau setează o limită zilnică pe aplicație.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d exclusă</item>
+    <item quantity="few">%1$d excluse</item>
+    <item quantity="other">%1$d de excluse</item>
+  </plurals>
+  <string name="settings_unpair">Anulează asocierea televizorului</string>
+  <string name="settings_unpair_helper">Oprește sincronizarea. Datele locale rămân pe televizor.</string>
+  <string name="settings_delete">Șterge datele locale</string>
+  <string name="settings_delete_helper">Elimină toate orele stocate pe acest televizor. Datele aflate deja pe serverul tău rămân acolo.</string>
+  <string name="settings_demo">Încarcă săptămâna demo</string>
+  <string name="settings_demo_helper">Doar în versiunile de depanare: înlocuiește datele locale cu o săptămână generată.</string>
+  <string name="settings_run">Rulează</string>
+  <string name="confirm_unpair_title">Anulezi asocierea televizorului?</string>
+  <string name="confirm_unpair_body">Televizorul oprește sincronizarea și afișează ecranul de asociere. Pentru a-l asocia din nou ai nevoie de un cod nou de la server.</string>
+  <string name="confirm_delete_title">Ștergi datele locale?</string>
+  <string name="confirm_delete_body">Toate orele de utilizare, numărătorile de taste și numele aplicațiilor stocate pe acest televizor sunt eliminate. Acțiunea nu poate fi anulată.</string>
+  <string name="confirm_server_title">Schimbi serverul?</string>
+  <string name="confirm_server_body">Asocierea acestui televizor cu %1$s va fi anulată.</string>
+  <string name="confirm_yes">Confirmă</string>
+  <string name="confirm_cancel">Anulează</string>
+  <string name="apps_title">Aplicații</string>
+  <string name="apps_body">Aplicațiile excluse nu sunt niciodată înregistrate sau încărcate, iar orele lor stocate pe acest televizor sunt eliminate.</string>
+  <string name="apps_tracked">Urmărite</string>
+  <string name="apps_excluded">Excluse</string>
+  <string name="apps_limit">Limită: %1$s</string>
+  <string name="apps_empty">Nu a fost văzută nicio aplicație încă.</string>
+  <string name="back">Înapoi</string>
+  <string name="settings_on">Activat</string>
+  <string name="settings_weekend_value">Valoare pentru weekend</string>
+  <string name="settings_bedtime">Ora de culcare</string>
+  <string name="settings_bedtime_helper">Memento cât timp televizorul este pornit în acest interval. Apasă pentru a seta începutul și sfârșitul.</string>
+  <string name="settings_bedtime_value">%1$s până la %2$s</string>
+  <string name="settings_reminders">Mementouri</string>
+  <string name="settings_reminders_helper">Un banner la 80%% și la 100%% dintr-o limită și la ora de culcare. Limitele rămân active când mementourile sunt oprite.</string>
+  <string name="entry_minutes_helper">Tastează minute de la 1 la 1440, apoi apasă bifa.</string>
+  <string name="entry_clock_helper">Tastează ora ca HHMM, de exemplu 2230, apoi apasă bifa.</string>
+  <string name="entry_error_minutes">Introdu de la 1 la 1440 de minute. Valoarea veche rămâne.</string>
+  <string name="entry_error_clock">Introdu o oră de la 0000 la 2359. Valoarea veche rămâne.</string>
+  <string name="entry_remove">Elimină</string>
+  <string name="settings_screen_limit_weekend">Limită de timp de ecran, weekend</string>
+  <string name="settings_weekend_value_set">Weekend: %1$s</string>
+  <string name="entry_app_limit">Limită %1$s</string>
+  <string name="entry_app_limit_weekend">Limită %1$s, weekend</string>
+  <string name="entry_bedtime_start">Ora de culcare începe</string>
+  <string name="entry_bedtime_end">Ora de culcare se termină</string>
+
+  <!-- About -->
+  <string name="about_title">Despre</string>
+  <string name="about_version">Versiunea %1$s (%2$d)</string>
+  <string name="about_body">Analiză de utilizare open-source pentru Android TV. Datele tale ajung doar la serverul cu care faci asocierea.</string>
+  <string name="about_license">Publicat sub licența MIT.</string>
+  <string name="about_fonts">Fonturi: Inter și Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Unde să păstreze StreamTrack datele tale?</string>
+  <string name="storage_body">Poți schimba asta mai târziu în Setări.</string>
+  <string name="storage_local">Doar pe acest televizor</string>
+  <string name="storage_local_body">Utilizarea rămâne pe acest televizor și nu se trimite nimic. Datele mai vechi de 365 de zile sunt șterse. Poți conecta un server mai târziu.</string>
+  <string name="storage_server">Trimite pe serverul meu</string>
+  <string name="storage_server_body">Televizorul încarcă totaluri orare pe serverul pe care l-ai configurat. Apoi îl asociezi cu televizorul.</string>
+  <string name="settings_connect">Conectează la un server</string>
+  <string name="settings_connect_helper">Încarcă datele acestui televizor pe serverul pe care l-ai configurat, apoi asociază televizorul cu el.</string>
+</resources>

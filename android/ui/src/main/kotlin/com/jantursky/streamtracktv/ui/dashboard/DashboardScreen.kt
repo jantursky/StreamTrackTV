@@ -40,6 +40,7 @@ import com.jantursky.streamtracktv.core.insights.GoalTarget
 import com.jantursky.streamtracktv.core.insights.HourRange
 import com.jantursky.streamtracktv.core.model.KeyClass
 import com.jantursky.streamtracktv.ui.R
+import com.jantursky.streamtracktv.ui.appLocale
 import com.jantursky.streamtracktv.ui.components.AppIcon
 import com.jantursky.streamtracktv.ui.components.Caption
 import com.jantursky.streamtracktv.ui.components.FocusSurface
@@ -104,7 +105,7 @@ private fun Header(model: DashboardModel, onSyncNow: () -> Unit, syncNow: FocusR
                 style = MaterialTheme.typography.displayMedium,
                 color = LocalPalette.current.ink,
             )
-            Caption(model.today.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.FULL)))
+            Caption(model.today.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.FULL).withLocale(appLocale())))
         }
         Spacer(Modifier.width(24.dp))
         PillButton(stringResource(R.string.sync_now), onSyncNow, Modifier.focusRequester(syncNow), primary = true)

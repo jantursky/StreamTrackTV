@@ -20,6 +20,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -56,6 +57,7 @@ class SettingsActions(
     val loadDemoWeek: (() -> Unit)?,
     val openPin: (PinFlowMode) -> Unit = {},
     val connectServer: () -> Unit = {},
+    val openLanguage: () -> Unit = {},
 )
 
 /** The entry screen before [edit] in the same flow, or null for the list it was opened from. */
@@ -71,6 +73,7 @@ fun SettingsRoute(viewModel: SettingsViewModel, graph: UiGraph, demoAvailable: B
     val model by viewModel.model.collectAsStateWithLifecycle()
     val current = model ?: return
     var showApps by rememberSaveable { mutableStateOf(false) }
+    var showLanguage by rememberSaveable { mutableStateOf(false) }
     var pinMode by rememberSaveable { mutableStateOf<PinFlowMode?>(null) }
     var edit by remember { mutableStateOf<SettingsEdit?>(null) }
     val activePin = pinMode
@@ -80,6 +83,16 @@ fun SettingsRoute(viewModel: SettingsViewModel, graph: UiGraph, demoAvailable: B
     } else if (activeEdit != null) {
         BackHandler { edit = previousEdit(activeEdit) }
         SettingsEditScreen(activeEdit, current.settings, viewModel) { edit = it }
+    } else if (showLanguage) {
+        BackHandler { showLanguage = false }
+        LanguageScreen(
+            selected = currentAppLanguageTag(),
+            onChoose = {
+                showLanguage = false
+                setAppLanguage(it)
+            },
+            onBack = { showLanguage = false },
+        )
     } else if (showApps) {
         BackHandler { showApps = false }
         AppsScreen(current.apps, graph.catalog, viewModel::toggleExcluded, { edit = SettingsEdit.AppLimit(it, false) }) {
@@ -100,6 +113,7 @@ fun SettingsRoute(viewModel: SettingsViewModel, graph: UiGraph, demoAvailable: B
                 loadDemoWeek = if (demoAvailable) viewModel::loadDemoWeek else null,
                 openPin = { pinMode = it },
                 connectServer = viewModel::connectServer,
+                openLanguage = { showLanguage = true },
             ),
         )
     }
@@ -244,6 +258,15 @@ fun SettingsScreen(model: SettingsModel, actions: SettingsActions) {
                     if (settings.lightTheme) R.string.settings_theme_light else R.string.settings_theme_dark,
                 ),
                 { actions.toggleTheme(settings.lightTheme) },
+            )
+        }
+        item {
+            val tag = currentAppLanguageTag()
+            OptionRow(
+                stringResource(R.string.settings_language),
+                APP_LANGUAGES.firstOrNull { matches(tag, it.tag) }?.nativeName
+                    ?: stringResource(R.string.settings_language_system),
+                actions.openLanguage,
             )
         }
         pinRows(model.pinEnabled, actions.openPin)

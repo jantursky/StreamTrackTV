@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Dnes</string>
+  <string name="nav_history">Historie</string>
+  <string name="nav_setup">Nastavení</string>
+  <string name="nav_privacy">Soukromí</string>
+  <string name="nav_settings">Nastavení</string>
+  <string name="nav_about">O aplikaci</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Připojení k serveru</string>
+  <string name="pair_server_body">Zadejte adresu webové aplikace StreamTrack TV, například stats.example.com. Stisknutím prostředního tlačítka na poli otevřete klávesnici.</string>
+  <string name="pair_server_label">Adresa serveru</string>
+  <string name="pair_server_invalid">Toto není platná adresa serveru.</string>
+  <string name="pair_server_invalid_https">Použijte adresu https://.</string>
+  <string name="pair_continue">Pokračovat</string>
+  <string name="pair_code_title">Spárování této televize</string>
+  <string name="pair_code_body">Naskenujte kód telefonem, nebo otevřete %1$s a zadejte tento kód:</string>
+  <string name="pair_code_expires">Kód vyprší za %1$s. Nový se zobrazí automaticky.</string>
+  <string name="pair_code_waiting">Čeká se na potvrzení…</string>
+  <string name="pair_requesting">Žádám server o kód…</string>
+  <string name="pair_qr_description">QR kód, který otevře stránku párování pro kód %1$s</string>
+  <string name="pair_change_server">Změnit server</string>
+  <string name="pair_retry">Zkusit znovu</string>
+  <string name="pair_failed_network">Server není dostupný. Zkontrolujte adresu a síť televize.</string>
+  <string name="pair_failed_rate_limited">Server žádá o zpomalení. Zkuste to znovu za minutu.</string>
+  <string name="pair_failed_server">Na serveru nastala chyba. Zkuste to později.</string>
+  <string name="pair_failed_expired">Hodinu nikdo nepotvrdil kód, proto televize přestala žádat o nové. Začněte znovu, až budete připraveni.</string>
+  <string name="pair_failed_rejected">Server požadavek odmítl. Je to server StreamTrack TV?</string>
+
+  <!-- Today -->
+  <string name="today_title">Dnes</string>
+  <string name="today_screen_time">Čas u obrazovky</string>
+  <string name="today_key_presses">Stisky ovladače</string>
+  <string name="today_sync">Synchronizace</string>
+  <string name="today_top_apps">Nejpoužívanější aplikace</string>
+  <string name="today_no_apps">Dnes zatím není zaznamenán žádný čas v aplikacích.</string>
+  <string name="today_by_hour">Aktivní hodiny</string>
+  <string name="today_no_windows">Zatím žádné aktivní hodiny.</string>
+  <string name="today_windows">Aktivní: %1$s</string>
+  <string name="today_goals">Denní limity</string>
+  <string name="today_no_goals">Žádné limity nejsou nastaveny. Přidejte je v Nastavení.</string>
+  <string name="today_insights">Tento týden</string>
+  <string name="today_no_insights">Tento týden žádné dlouhé relace ani zapomenutá zapnutá televize.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s %2$d hodinu v kuse, %3$s</item>
+    <item quantity="few">%1$s %2$d hodiny v kuse, %3$s</item>
+    <item quantity="other">%1$s %2$d hodin v kuse, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Obrazovka zapnutá bez použití ovladače %1$d hodinu, %2$s</item>
+    <item quantity="few">Obrazovka zapnutá bez použití ovladače %1$d hodiny, %2$s</item>
+    <item quantity="other">Obrazovka zapnutá bez použití ovladače %1$d hodin, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Nastavení není dokončeno: otevřený je ještě %1$d krok. Otevřete Nastavení.</item>
+    <item quantity="few">Nastavení není dokončeno: otevřené jsou ještě %1$d kroky. Otevřete Nastavení.</item>
+    <item quantity="other">Nastavení není dokončeno: otevřených je ještě %1$d kroků. Otevřete Nastavení.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d procento</item>
+    <item quantity="few">%1$d procenta</item>
+    <item quantity="other">%1$d procent</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Obrazovka zapnutá %1$s, aktivní %2$s</string>
+  <string name="a11y_hourly_none">Obrazovka zapnutá %1$s, žádné aktivní hodiny</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Historie</string>
+  <string name="history_range_day">Den</string>
+  <string name="history_range_week">7 dní</string>
+  <string name="history_range_month">30 dní</string>
+  <string name="history_previous">Předchozí den</string>
+  <string name="history_next">Další den</string>
+  <string name="history_today">Dnes</string>
+  <string name="history_foreground">Čas v aplikacích</string>
+  <string name="history_by_hour">Podle hodin</string>
+  <string name="history_by_day">Podle dnů</string>
+  <string name="history_legend">Obrazovka zapnutá · čas v aplikacích</string>
+  <string name="history_apps">Aplikace</string>
+  <string name="history_filter_hint">Vyberte aplikaci, aby se zobrazil jen její čas.</string>
+  <string name="history_filtered">Zobrazuje se jen %1$s</string>
+  <string name="history_clear_filter">Zobrazit všechny aplikace</string>
+  <string name="history_keys">Stisky ovladače podle tlačítka</string>
+  <string name="history_no_keys">V tomto období žádné stisky ovladače.</string>
+  <string name="history_empty">V tomto období nebylo nic zaznamenáno. Přejděte na jiný den.</string>
+  <string name="history_yesterday">Včera</string>
+  <string name="history_this_week">Tento týden</string>
+  <string name="history_last_week">Minulý týden</string>
+  <string name="history_this_month">Tento měsíc</string>
+  <string name="history_last_month">Minulý měsíc</string>
+  <string name="history_previous_week">Předchozí týden</string>
+  <string name="history_next_week">Další týden</string>
+  <string name="history_previous_month">Předchozí měsíc</string>
+  <string name="history_next_month">Další měsíc</string>
+  <string name="history_compare_title">Srovnání s předchozím obdobím</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Přehled</string>
+  <string name="history_daily_average">Denní průměr</string>
+  <string name="history_busiest_day">Nejvytíženější den</string>
+  <string name="history_peak_hour">Nejvytíženější hodina</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Dny</string>
+  <string name="history_days_hint">Vyberte den, aby se otevřel.</string>
+  <string name="history_day_row">%1$s: obrazovka %2$s, aplikace %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Zadejte PIN</string>
+  <string name="pin_lock_hint">StreamTrack TV je zamčený.</string>
+  <string name="pin_wrong">Nesprávný PIN. Zkuste to znovu.</string>
+  <string name="pin_wait">Příliš mnoho pokusů. Zkuste to znovu za %1$s.</string>
+  <string name="pin_too_short">Použijte 4 až 8 číslic.</string>
+  <string name="pin_mismatch">Oba PIN kódy se liší. Začněte znovu.</string>
+  <string name="pin_forgot">Zapomenutý PIN</string>
+  <string name="pin_flow_current">Zadejte aktuální PIN</string>
+  <string name="pin_flow_new">Zvolte nový PIN</string>
+  <string name="pin_flow_repeat">Zadejte nový PIN ještě jednou</string>
+  <string name="pin_flow_hint">4 až 8 číslic. Použijte klávesnici nebo číselná tlačítka na ovladači.</string>
+  <string name="pin_reset_title">Obnovení PIN</string>
+  <string name="pin_reset_requesting">Žádám server o kód…</string>
+  <string name="pin_reset_body">Naskenujte kód telefonem, nebo otevřete stránku obnovení na svém webu StreamTrack TV a zadejte kód. Přihlaste se účtem, se kterým je tato televize spárována.</string>
+  <string name="pin_reset_waiting">Čeká se na potvrzení…</string>
+  <string name="pin_reset_qr_description">QR kód, který otevře stránku obnovení PIN pro kód %1$s</string>
+  <string name="pin_reset_failed_unpaired">Tato televize není spárována, nebo ji server už nezná, proto nemůže požádat o obnovení. PIN odstraníte vymazáním dat aplikace v systémovém nastavení televize.</string>
+  <string name="pin_reset_failed_network">Server není dostupný. Zkontrolujte připojení a zkuste to znovu. PIN zůstal beze změny.</string>
+  <string name="pin_reset_failed_rate_limited">Server žádá o zpomalení. Zkuste to znovu za několik minut.</string>
+  <string name="pin_reset_failed_server">Na serveru nastala chyba. Zkuste to později.</string>
+  <string name="pin_reset_failed_expired">Kód vypršel dřív, než ho někdo potvrdil. PIN zůstal beze změny.</string>
+  <string name="settings_pin">Zámek PIN</string>
+  <string name="settings_pin_helper">Žádat PIN při otevření aplikace nebo při návratu do ní.</string>
+  <string name="settings_pin_on">Zapnuto</string>
+  <string name="settings_pin_change">Změnit PIN</string>
+  <string name="settings_pin_turn_off">Vypnout PIN</string>
+  <string name="goal_screen_time">Čas u obrazovky</string>
+  <string name="goal_progress">%1$s z %2$s</string>
+  <string name="goal_on_track">V normě</string>
+  <string name="goal_near_limit">Blízko limitu</string>
+  <string name="goal_exceeded">Nad limitem</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Výběr</string>
+  <string name="key_class_back">Zpět</string>
+  <string name="key_class_home">Domů</string>
+  <string name="key_class_media">Média</string>
+  <string name="key_class_volume">Hlasitost</string>
+  <string name="key_class_other">Jiné</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Poslední synchronizace: %1$s</string>
+  <string name="sync_last_failed">Poslední pokus %1$s selhal: %2$s</string>
+  <string name="sync_never">Zatím nesynchronizováno</string>
+  <string name="sync_next">Další synchronizace: %1$s</string>
+  <string name="sync_next_unknown">Další synchronizace: čeká se na síť</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d řádek čeká na odeslání</item>
+    <item quantity="few">%1$d řádky čekají na odeslání</item>
+    <item quantity="other">%1$d řádků čeká na odeslání</item>
+  </plurals>
+  <string name="sync_now">Synchronizovat teď</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Nastavení</string>
+  <string name="setup_body">StreamTrack TV potřebuje tři oprávnění. Každé otevře vlastní obrazovku nastavení televize; po dokončení se vraťte sem.</string>
+  <string name="setup_usage_title">Přístup k využití</string>
+  <string name="setup_usage_body">Umožní aplikaci číst, jak dlouho je každá aplikace v popředí a kdy je obrazovka zapnutá.</string>
+  <string name="setup_accessibility_title">Počítadlo ovladače</string>
+  <string name="setup_accessibility_body">Služba přístupnosti, která počítá stisky ovladače podle třídy. Nevidí obrazovku ani to, co píšete.</string>
+  <string name="setup_battery_title">Optimalizace baterie</string>
+  <string name="setup_battery_body">Udrží hodinovou synchronizaci v chodu, dokud je televize v pohotovostním režimu.</string>
+  <string name="setup_done">Hotovo</string>
+  <string name="setup_needed">Potřeba</string>
+  <string name="setup_open">Otevřít nastavení</string>
+  <string name="setup_manual">Tato televize pro to nemá obrazovku nastavení. Spusťte níže uvedený příkaz z počítače s adb a pak se vraťte:</string>
+  <string name="setup_qr_hint">Naskenujte kód telefonem, zkopírujte příkaz a vložte ho do terminálu.</string>
+  <string name="setup_qr_description">QR kód s příkazem adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Soukromí</string>
+  <string name="privacy_collected_title">Co se sbírá</string>
+  <string name="privacy_collected_1">Čas v popředí podle aplikace a hodiny, s názvem aplikace</string>
+  <string name="privacy_collected_2">Čas se zapnutou obrazovkou za hodinu</string>
+  <string name="privacy_collected_3">Počet stisků ovladače za hodinu a třídu tlačítka</string>
+  <string name="privacy_collected_4">Časové pásmo televize</string>
+  <string name="privacy_collected_5">Bezpečnostní události: otevření aplikace, nesprávné pokusy o PIN a změny PIN, s časem</string>
+  <string name="privacy_never_title">Nikdy se nesbírá</string>
+  <string name="privacy_never_1">Které tlačítko bylo stisknuto, nad rámec jeho třídy</string>
+  <string name="privacy_never_2">Text, který píšete, hesla nebo hledané výrazy</string>
+  <string name="privacy_never_3">Obsah obrazovky, snímky obrazovky nebo názvy oken</string>
+  <string name="privacy_never_4">Co sledujete v aplikaci: tituly, kanály nebo adresy URL</string>
+  <string name="privacy_never_5">Poloha, mikrofon, kamera, kontakty nebo účty</string>
+  <string name="privacy_never_6">Reklamní ID ani data pro třetí strany</string>
+  <string name="privacy_never_7">Váš PIN ani žádná číslice zadaná na zamčené obrazovce</string>
+  <string name="privacy_payload_title">Další odeslání</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Toto je přesný JSON, který další synchronizace pošle na váš server, %1$d řádek. Časové razítko se nastaví při odeslání.</item>
+    <item quantity="few">Toto je přesný JSON, který další synchronizace pošle na váš server, %1$d řádky. Časové razítko se nastaví při odeslání.</item>
+    <item quantity="other">Toto je přesný JSON, který další synchronizace pošle na váš server, %1$d řádků. Časové razítko se nastaví při odeslání.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Server samostatně odmítl %1$d řádek. Byl odložen a pošle se znovu, jen když se změní jeho hodnota.</item>
+    <item quantity="few">Server po jednom odmítl %1$d řádky. Byly odloženy a pošlou se znovu, jen když se změní jejich hodnoty.</item>
+    <item quantity="other">Server po jednom odmítl %1$d řádků. Byly odloženy a pošlou se znovu, jen když se změní jejich hodnoty.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Nic nečeká na odeslání.</string>
+  <string name="privacy_events_title">Čekající bezpečnostní události</string>
+  <string name="privacy_events_empty">Žádné bezpečnostní události nečekají na odeslání.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">Čeká %1$d bezpečnostní událost. Přesně toto server dostane:</item>
+    <item quantity="few">Čekají %1$d bezpečnostní události. Přesně toto server dostane:</item>
+    <item quantity="other">Čeká %1$d bezpečnostních událostí. Přesně toto server dostane:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Nastavení</string>
+  <string name="settings_interval">Interval synchronizace</string>
+  <string name="settings_interval_helper">Jak často televize odesílá data. Stisknutím změníte.</string>
+  <string name="settings_screen_limit">Denní limit času u obrazovky</string>
+  <string name="settings_off">Vypnuto</string>
+  <string name="settings_theme">Motiv</string>
+  <string name="settings_theme_dark">Tmavý</string>
+  <string name="settings_theme_light">Světlý</string>
+  <string name="settings_language">Jazyk</string>
+  <string name="settings_language_system">Výchozí podle systému</string>
+  <string name="settings_server">Server</string>
+  <string name="settings_server_helper">Změna serveru zruší spárování této televize.</string>
+  <string name="settings_apps">Aplikace</string>
+  <string name="settings_apps_helper">Vyloučte aplikace ze sledování nebo nastavte denní limit pro aplikaci.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d vyloučená</item>
+    <item quantity="few">%1$d vyloučené</item>
+    <item quantity="other">%1$d vyloučených</item>
+  </plurals>
+  <string name="settings_unpair">Zrušit spárování televize</string>
+  <string name="settings_unpair_helper">Zastaví synchronizaci. Místní data zůstanou v televizi.</string>
+  <string name="settings_delete">Smazat místní data</string>
+  <string name="settings_delete_helper">Odstraní všechny hodiny uložené v této televizi. Data už odeslaná na server tam zůstanou.</string>
+  <string name="settings_demo">Načíst ukázkový týden</string>
+  <string name="settings_demo_helper">Jen ladicí sestavení: nahradí místní data vygenerovaným týdnem.</string>
+  <string name="settings_run">Spustit</string>
+  <string name="confirm_unpair_title">Zrušit spárování televize?</string>
+  <string name="confirm_unpair_body">Televize přestane synchronizovat a zobrazí obrazovku párování. Pro nové spárování potřebujete nový kód ze svého serveru.</string>
+  <string name="confirm_delete_title">Smazat místní data?</string>
+  <string name="confirm_delete_body">Všechny hodiny využití, počty stisků a názvy aplikací uložené v této televizi se odstraní. Tuto akci nelze vrátit.</string>
+  <string name="confirm_server_title">Změnit server?</string>
+  <string name="confirm_server_body">Spárování této televize se serverem %1$s se zruší.</string>
+  <string name="confirm_yes">Potvrdit</string>
+  <string name="confirm_cancel">Zrušit</string>
+  <string name="apps_title">Aplikace</string>
+  <string name="apps_body">Vyloučené aplikace se nikdy nezaznamenávají ani neodesílají a jejich hodiny uložené v této televizi se odstraní.</string>
+  <string name="apps_tracked">Sledované</string>
+  <string name="apps_excluded">Vyloučené</string>
+  <string name="apps_limit">Limit: %1$s</string>
+  <string name="apps_empty">Zatím žádné aplikace.</string>
+  <string name="back">Zpět</string>
+  <string name="settings_on">Zapnuto</string>
+  <string name="settings_weekend_value">Hodnota na víkend</string>
+  <string name="settings_bedtime">Čas spánku</string>
+  <string name="settings_bedtime_helper">Připomínka, dokud je televize zapnutá v tomto čase. Stisknutím nastavíte začátek a konec.</string>
+  <string name="settings_bedtime_value">%1$s až %2$s</string>
+  <string name="settings_reminders">Připomínky</string>
+  <string name="settings_reminders_helper">Oznámení při 80 %% a 100 %% limitu a v čase spánku. Limity zůstanou zapnuté i po vypnutí.</string>
+  <string name="entry_minutes_helper">Zadejte minuty od 1 do 1440 a stiskněte zaškrtnutí.</string>
+  <string name="entry_clock_helper">Zadejte čas jako HHMM, například 2230, a stiskněte zaškrtnutí.</string>
+  <string name="entry_error_minutes">Zadejte 1 až 1440 minut. Původní hodnota zůstane.</string>
+  <string name="entry_error_clock">Zadejte čas od 0000 do 2359. Původní hodnota zůstane.</string>
+  <string name="entry_remove">Odstranit</string>
+  <string name="settings_screen_limit_weekend">Limit času u obrazovky, víkend</string>
+  <string name="settings_weekend_value_set">Víkend: %1$s</string>
+  <string name="entry_app_limit">Limit pro %1$s</string>
+  <string name="entry_app_limit_weekend">Limit pro %1$s, víkend</string>
+  <string name="entry_bedtime_start">Čas spánku začíná</string>
+  <string name="entry_bedtime_end">Čas spánku končí</string>
+
+  <!-- About -->
+  <string name="about_title">O aplikaci</string>
+  <string name="about_version">Verze %1$s (%2$d)</string>
+  <string name="about_body">Open-source analytika používání pro Android TV. Vaše data jdou jen na server, se kterým aplikaci spárujete.</string>
+  <string name="about_license">Vydáno pod licencí MIT.</string>
+  <string name="about_fonts">Písma: Inter a Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Kde má StreamTrack uchovávat vaše data?</string>
+  <string name="storage_body">Můžete to později změnit v Nastavení.</string>
+  <string name="storage_local">Uchovat jen v této televizi</string>
+  <string name="storage_local_body">Používání zůstane v této televizi a nic se neodesílá. Data starší než 365 dní se smažou. Server můžete připojit později.</string>
+  <string name="storage_server">Odesílat na můj server</string>
+  <string name="storage_server_body">Televize odesílá hodinové součty na server, který jste si nastavili. Televizi s ním spárujete v dalším kroku.</string>
+  <string name="settings_connect">Připojit k serveru</string>
+  <string name="settings_connect_helper">Odesílat data této televize na server, který jste si nastavili, a pak s ním televizi spárovat.</string>
+</resources>

@@ -22,6 +22,7 @@ import com.jantursky.streamtracktv.core.insights.stepPeriod
 import com.jantursky.streamtracktv.core.insights.totals
 import com.jantursky.streamtracktv.core.model.BucketSet
 import com.jantursky.streamtracktv.ui.UiGraph
+import com.jantursky.streamtracktv.ui.appLocale
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -34,10 +35,9 @@ import kotlinx.coroutines.flow.stateIn
 import java.time.DayOfWeek
 import java.time.LocalDate
 import java.time.temporal.WeekFields
-import java.util.Locale
 
 /** First day of the week in the TV's locale. */
-fun localeFirstDayOfWeek(): DayOfWeek = WeekFields.of(Locale.getDefault()).firstDayOfWeek
+fun localeFirstDayOfWeek(): DayOfWeek = WeekFields.of(appLocale()).firstDayOfWeek
 
 /**
  * What the History screen is looking at: an anchor day, a rolling [range] ending on it, or, when [unit] is set,

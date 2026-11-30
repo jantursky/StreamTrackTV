@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">StreamTrack TV nuotolinio valdymo skaitiklis</string>
+  <string name="key_press_service_description">Skaičiuoja nuotolinio valdymo paspaudimus tik pagal klasę: D-Pad, pasirinkti, atgal, pradžia, medija, garsumas ar kita. Gali parodyti trumpą priminimą apie limitą ar miego laiką. Niekada neįrašo, kuris klavišas paspaustas, niekada neskaito teksto ar ekrano turinio ir niekada neblokuoja klavišo.</string>
+  <string name="reminder_screen_near">Laikas prie ekrano: šiandien liko %1$s.</string>
+  <string name="reminder_screen_full">Šiandienos laiko prie ekrano limitas išnaudotas.</string>
+  <string name="reminder_app_near">%1$s: šiandien liko %2$s.</string>
+  <string name="reminder_app_full">%1$s: šiandienos limitas išnaudotas.</string>
+  <string name="reminder_bedtime">Miego laikas. Apsvarstykite galimybę išjungti televizorių.</string>
+  <string name="reminder_duration_minutes">%1$d min.</string>
+  <string name="reminder_duration_hours">%1$d val. %2$d min.</string>
+</resources>

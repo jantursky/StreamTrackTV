@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Ma</string>
+  <string name="nav_history">Előzmények</string>
+  <string name="nav_setup">Beállítás</string>
+  <string name="nav_privacy">Adatvédelem</string>
+  <string name="nav_settings">Beállítások</string>
+  <string name="nav_about">Névjegy</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Csatlakozás a szerverhez</string>
+  <string name="pair_server_body">Add meg a StreamTrack TV webalkalmazás címét, például stats.example.com. A billentyűzet megnyitásához nyomd meg a középső gombot a mezőn.</string>
+  <string name="pair_server_label">Szerver címe</string>
+  <string name="pair_server_invalid">Ez nem érvényes szervercím.</string>
+  <string name="pair_server_invalid_https">Használj https:// címet.</string>
+  <string name="pair_continue">Tovább</string>
+  <string name="pair_code_title">A tévé párosítása</string>
+  <string name="pair_code_body">Olvasd be a kódot a telefonoddal, vagy nyisd meg ezt: %1$s, és add meg ezt a kódot:</string>
+  <string name="pair_code_expires">A kód %1$s múlva lejár. Automatikusan megjelenik egy új.</string>
+  <string name="pair_code_waiting">Várakozás a megerősítésre…</string>
+  <string name="pair_requesting">Kód kérése a szervertől…</string>
+  <string name="pair_qr_description">QR-kód, amely megnyitja a párosítási oldalt a következő kódhoz: %1$s</string>
+  <string name="pair_change_server">Szerver módosítása</string>
+  <string name="pair_retry">Újra</string>
+  <string name="pair_failed_network">A szerver nem érhető el. Ellenőrizd a címet és a tévé hálózatát.</string>
+  <string name="pair_failed_rate_limited">A szerver lassításra kért. Próbáld újra egy perc múlva.</string>
+  <string name="pair_failed_server">A szerveren hiba történt. Próbáld újra később.</string>
+  <string name="pair_failed_expired">Egy órán át senki nem erősített meg kódot, ezért a tévé nem kér több újat. Kezdd újra, amikor készen állsz.</string>
+  <string name="pair_failed_rejected">A szerver elutasította a kérést. StreamTrack TV szerver ez?</string>
+
+  <!-- Today -->
+  <string name="today_title">Ma</string>
+  <string name="today_screen_time">Képernyőidő</string>
+  <string name="today_key_presses">Távirányító-gombnyomások</string>
+  <string name="today_sync">Szinkronizálás</string>
+  <string name="today_top_apps">Legtöbbet használt alkalmazások</string>
+  <string name="today_no_apps">Ma még nincs rögzített alkalmazásidő.</string>
+  <string name="today_by_hour">Aktív órák</string>
+  <string name="today_no_windows">Még nincsenek aktív órák.</string>
+  <string name="today_windows">Aktív: %1$s</string>
+  <string name="today_goals">Napi korlátok</string>
+  <string name="today_no_goals">Nincs beállított korlát. Add hozzá a Beállításokban.</string>
+  <string name="today_insights">Ezen a héten</string>
+  <string name="today_no_insights">Ezen a héten nem volt hosszú munkamenet, és nem maradt bekapcsolva a tévé.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s egyhuzamban %2$d órán át, %3$s</item>
+    <item quantity="other">%1$s egyhuzamban %2$d órán át, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Bekapcsolt képernyő távirányító-használat nélkül %1$d órán át, %2$s</item>
+    <item quantity="other">Bekapcsolt képernyő távirányító-használat nélkül %1$d órán át, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">A beállítás nem fejeződött be: %1$d lépés még hátravan. Nyisd meg a Beállítást.</item>
+    <item quantity="other">A beállítás nem fejeződött be: %1$d lépés még hátravan. Nyisd meg a Beállítást.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d százalék</item>
+    <item quantity="other">%1$d százalék</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Képernyő bekapcsolva: %1$s, aktív: %2$s</string>
+  <string name="a11y_hourly_none">Képernyő bekapcsolva: %1$s, nincs aktív óra</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Előzmények</string>
+  <string name="history_range_day">Nap</string>
+  <string name="history_range_week">7 nap</string>
+  <string name="history_range_month">30 nap</string>
+  <string name="history_previous">Előző nap</string>
+  <string name="history_next">Következő nap</string>
+  <string name="history_today">Ma</string>
+  <string name="history_foreground">Alkalmazásidő</string>
+  <string name="history_by_hour">Óránként</string>
+  <string name="history_by_day">Naponta</string>
+  <string name="history_legend">Képernyő bekapcsolva · alkalmazásidő</string>
+  <string name="history_apps">Alkalmazások</string>
+  <string name="history_filter_hint">Válassz egy alkalmazást, hogy csak az ő idejét lásd.</string>
+  <string name="history_filtered">Csak ezt mutatja: %1$s</string>
+  <string name="history_clear_filter">Összes alkalmazás mutatása</string>
+  <string name="history_keys">Távirányító-gombnyomások gombonként</string>
+  <string name="history_no_keys">Ebben az időszakban nincs gombnyomás.</string>
+  <string name="history_empty">Ebben az időszakban nem rögzítettünk semmit. Lépj másik napra.</string>
+  <string name="history_yesterday">Tegnap</string>
+  <string name="history_this_week">Ez a hét</string>
+  <string name="history_last_week">Múlt hét</string>
+  <string name="history_this_month">Ez a hónap</string>
+  <string name="history_last_month">Múlt hónap</string>
+  <string name="history_previous_week">Előző hét</string>
+  <string name="history_next_week">Következő hét</string>
+  <string name="history_previous_month">Előző hónap</string>
+  <string name="history_next_month">Következő hónap</string>
+  <string name="history_compare_title">Az előző időszakhoz képest</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Kiemelések</string>
+  <string name="history_daily_average">Napi átlag</string>
+  <string name="history_busiest_day">Legforgalmasabb nap</string>
+  <string name="history_peak_hour">Csúcsóra</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Napok</string>
+  <string name="history_days_hint">Válassz egy napot a megnyitásához.</string>
+  <string name="history_day_row">%1$s: képernyő %2$s, alkalmazások %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Add meg a PIN-kódot</string>
+  <string name="pin_lock_hint">A StreamTrack TV zárolva van.</string>
+  <string name="pin_wrong">Hibás PIN-kód. Próbáld újra.</string>
+  <string name="pin_wait">Túl sok próbálkozás. Próbáld újra %1$s múlva.</string>
+  <string name="pin_too_short">Legalább 4, legfeljebb 8 számjegyet használj.</string>
+  <string name="pin_mismatch">A két PIN-kód eltér. Kezdd újra.</string>
+  <string name="pin_forgot">Elfelejtett PIN-kód</string>
+  <string name="pin_flow_current">Add meg a jelenlegi PIN-kódot</string>
+  <string name="pin_flow_new">Válassz új PIN-kódot</string>
+  <string name="pin_flow_repeat">Add meg újra az új PIN-kódot</string>
+  <string name="pin_flow_hint">Legalább 4, legfeljebb 8 számjegy. Használd a számbillentyűzetet vagy a távirányító számgombjait.</string>
+  <string name="pin_reset_title">PIN-kód visszaállítása</string>
+  <string name="pin_reset_requesting">Kód kérése a szervertől…</string>
+  <string name="pin_reset_body">Olvasd be a kódot a telefonoddal, vagy nyisd meg a visszaállítási oldalt a StreamTrack TV webhelyen, és add meg a kódot. Jelentkezz be azzal a fiókkal, amellyel a tévé párosítva van.</string>
+  <string name="pin_reset_waiting">Várakozás a megerősítésre…</string>
+  <string name="pin_reset_qr_description">QR-kód, amely megnyitja a PIN-visszaállítási oldalt a következő kódhoz: %1$s</string>
+  <string name="pin_reset_failed_unpaired">Ez a tévé nincs párosítva, vagy a szerver már nem ismeri, ezért nem kérhet visszaállítást. Ha a tévé rendszerbeállításaiban törlöd az alkalmazás adatait, a PIN-kód megszűnik.</string>
+  <string name="pin_reset_failed_network">A szerver nem érhető el. Ellenőrizd a kapcsolatot, és próbáld újra. A PIN-kód nem változott.</string>
+  <string name="pin_reset_failed_rate_limited">A szerver lassításra kért. Próbáld újra néhány perc múlva.</string>
+  <string name="pin_reset_failed_server">A szerveren hiba történt. Próbáld újra később.</string>
+  <string name="pin_reset_failed_expired">A kód lejárt, mielőtt bárki megerősítette volna. A PIN-kód nem változott.</string>
+  <string name="settings_pin">PIN-zár</string>
+  <string name="settings_pin_helper">PIN-kódot kér, amikor az alkalmazás megnyílik vagy visszatér.</string>
+  <string name="settings_pin_on">Be</string>
+  <string name="settings_pin_change">PIN-kód módosítása</string>
+  <string name="settings_pin_turn_off">PIN-kód kikapcsolása</string>
+  <string name="goal_screen_time">Képernyőidő</string>
+  <string name="goal_progress">%1$s / %2$s</string>
+  <string name="goal_on_track">Rendben</string>
+  <string name="goal_near_limit">A korlát közelében</string>
+  <string name="goal_exceeded">Korlát felett</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Kiválasztás</string>
+  <string name="key_class_back">Vissza</string>
+  <string name="key_class_home">Kezdőlap</string>
+  <string name="key_class_media">Média</string>
+  <string name="key_class_volume">Hangerő</string>
+  <string name="key_class_other">Egyéb</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Utolsó szinkronizálás: %1$s</string>
+  <string name="sync_last_failed">A(z) %1$s próbálkozás sikertelen volt: %2$s</string>
+  <string name="sync_never">Még nem volt szinkronizálás</string>
+  <string name="sync_next">Következő szinkronizálás: %1$s</string>
+  <string name="sync_next_unknown">Következő szinkronizálás: hálózatra vár</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d sor vár feltöltésre</item>
+    <item quantity="other">%1$d sor vár feltöltésre</item>
+  </plurals>
+  <string name="sync_now">Szinkronizálás most</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Beállítás</string>
+  <string name="setup_body">A StreamTrack TV három engedélyt kér. Mindegyik a tévé saját beállítási képernyőjét nyitja meg. Ha végeztél, térj vissza ide.</string>
+  <string name="setup_usage_title">Használati hozzáférés</string>
+  <string name="setup_usage_body">Lehetővé teszi, hogy az alkalmazás olvassa, mennyi ideig van egy alkalmazás előtérben, és mikor be van kapcsolva a képernyő.</string>
+  <string name="setup_accessibility_title">Távirányító-számláló</string>
+  <string name="setup_accessibility_body">Kisegítő szolgáltatás, amely osztályonként számolja a távirányító gombnyomásait. Nem látja a képernyőt, és nem olvassa, mit írsz be.</string>
+  <string name="setup_battery_title">Akkumulátor-optimalizálás</string>
+  <string name="setup_battery_body">Készenléti módban is futtatja az óránkénti szinkronizálást.</string>
+  <string name="setup_done">Kész</string>
+  <string name="setup_needed">Szükséges</string>
+  <string name="setup_open">Beállítások megnyitása</string>
+  <string name="setup_manual">Ehhez a tévén nincs beállítási képernyő. Futtasd az alábbi parancsot egy adb-vel rendelkező számítógépről, majd térj vissza:</string>
+  <string name="setup_qr_hint">Olvasd be a kódot a telefonoddal a parancs másolásához, majd illeszd be egy terminálba.</string>
+  <string name="setup_qr_description">Az adb-parancsot tartalmazó QR-kód</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Adatvédelem</string>
+  <string name="privacy_collected_title">Mit gyűjtünk</string>
+  <string name="privacy_collected_1">Előtérben töltött idő alkalmazásonként és óránként, az alkalmazás nevével</string>
+  <string name="privacy_collected_2">Bekapcsolt képernyő ideje óránként</string>
+  <string name="privacy_collected_3">A távirányító gombnyomásainak száma óránként és gombosztályonként</string>
+  <string name="privacy_collected_4">A tévé időzónája</string>
+  <string name="privacy_collected_5">Biztonsági események: az alkalmazás megnyitása, hibás PIN-próbálkozások és PIN-módosítások, időponttal</string>
+  <string name="privacy_never_title">Soha nem gyűjtött adatok</string>
+  <string name="privacy_never_1">Melyik gombot nyomták meg, az osztályán túl</string>
+  <string name="privacy_never_2">Beírt szöveg, jelszavak vagy keresések</string>
+  <string name="privacy_never_3">Képernyőtartalom, képernyőképek vagy ablakcímek</string>
+  <string name="privacy_never_4">Mit nézel egy alkalmazáson belül: címek, csatornák vagy URL-ek</string>
+  <string name="privacy_never_5">Hely, mikrofon, kamera, névjegyek vagy fiókok</string>
+  <string name="privacy_never_6">Hirdetési azonosítók vagy bármilyen adat harmadik felek számára</string>
+  <string name="privacy_never_7">A PIN-kód vagy bármely számjegy, amelyet a zárolási képernyőn beírsz</string>
+  <string name="privacy_payload_title">Következő feltöltés</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Ez az a JSON, amelyet a következő szinkronizálás elküld a szerverednek, %1$d sor. Az időbélyeg küldéskor kerül beállításra.</item>
+    <item quantity="other">Ez az a JSON, amelyet a következő szinkronizálás elküld a szerverednek, %1$d sor. Az időbélyeg küldéskor kerül beállításra.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">A szerver %1$d sort külön elutasított. Félre lett téve, és csak akkor megy el újra, ha az értéke megváltozik.</item>
+    <item quantity="other">A szerver %1$d sort egyenként elutasított. Félre lettek téve, és csak akkor mennek el újra, ha az értékük megváltozik.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Semmi nem vár feltöltésre.</string>
+  <string name="privacy_events_title">Várakozó biztonsági események</string>
+  <string name="privacy_events_empty">Nincs feltöltésre váró biztonsági esemény.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d biztonsági esemény vár. Pontosan ezt kapja meg a szerver:</item>
+    <item quantity="other">%1$d biztonsági esemény vár. Pontosan ezt kapja meg a szerver:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Beállítások</string>
+  <string name="settings_interval">Szinkronizálási időköz</string>
+  <string name="settings_interval_helper">Milyen gyakran tölt fel a tévé. A módosításhoz nyomd meg.</string>
+  <string name="settings_screen_limit">Napi képernyőidő-korlát</string>
+  <string name="settings_off">Ki</string>
+  <string name="settings_theme">Téma</string>
+  <string name="settings_theme_dark">Sötét</string>
+  <string name="settings_theme_light">Világos</string>
+  <string name="settings_language">Nyelv</string>
+  <string name="settings_language_system">Rendszer alapértelmezése</string>
+  <string name="settings_server">Szerver</string>
+  <string name="settings_server_helper">A szerver módosítása megszünteti a tévé párosítását.</string>
+  <string name="settings_apps">Alkalmazások</string>
+  <string name="settings_apps_helper">Zárj ki alkalmazásokat a követésből, vagy állíts be napi korlátot alkalmazásonként.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d kizárva</item>
+    <item quantity="other">%1$d kizárva</item>
+  </plurals>
+  <string name="settings_unpair">A tévé párosításának megszüntetése</string>
+  <string name="settings_unpair_helper">Leállítja a szinkronizálást. A helyi adatok a tévén maradnak.</string>
+  <string name="settings_delete">Helyi adatok törlése</string>
+  <string name="settings_delete_helper">Eltávolítja a tévén tárolt összes órát. A szerveren már meglévő adatok ott maradnak.</string>
+  <string name="settings_demo">Demóhét betöltése</string>
+  <string name="settings_demo_helper">Csak hibakereső buildekben: a helyi adatokat egy generált héttel váltja fel.</string>
+  <string name="settings_run">Futtatás</string>
+  <string name="confirm_unpair_title">Megszünteted a tévé párosítását?</string>
+  <string name="confirm_unpair_body">A tévé leállítja a szinkronizálást, és a párosítási képernyőt mutatja. Az újrapároláshoz új kód kell a szerverről.</string>
+  <string name="confirm_delete_title">Törlöd a helyi adatokat?</string>
+  <string name="confirm_delete_body">A tévén tárolt összes használati óra, gombszám és alkalmazásnév törlődik. Ez nem vonható vissza.</string>
+  <string name="confirm_server_title">Módosítod a szervert?</string>
+  <string name="confirm_server_body">A tévé párosítása megszűnik ezzel: %1$s.</string>
+  <string name="confirm_yes">Megerősítés</string>
+  <string name="confirm_cancel">Mégse</string>
+  <string name="apps_title">Alkalmazások</string>
+  <string name="apps_body">A kizárt alkalmazásokat soha nem rögzítjük és nem töltjük fel, és a tévén tárolt óráik törlődnek.</string>
+  <string name="apps_tracked">Követett</string>
+  <string name="apps_excluded">Kizárt</string>
+  <string name="apps_limit">Korlát: %1$s</string>
+  <string name="apps_empty">Még nem látszik alkalmazás.</string>
+  <string name="back">Vissza</string>
+  <string name="settings_on">Be</string>
+  <string name="settings_weekend_value">Hétvégi érték</string>
+  <string name="settings_bedtime">Lefekvés ideje</string>
+  <string name="settings_bedtime_helper">Emlékeztető, amíg a tévé be van kapcsolva ebben az idősávban. A kezdet és a vég beállításához nyomd meg.</string>
+  <string name="settings_bedtime_value">%1$s és %2$s között</string>
+  <string name="settings_reminders">Emlékeztetők</string>
+  <string name="settings_reminders_helper">Szalagcím a korlát 80%%-ánál és 100%%-ánál, valamint lefekvéskor. Kikapcsolt emlékeztetőknél a korlátok érvényben maradnak.</string>
+  <string name="entry_minutes_helper">Írj be 1 és 1440 közötti percet, majd nyomd meg a pipát.</string>
+  <string name="entry_clock_helper">Írd be az időt ÓÓPP formában, például 2230, majd nyomd meg a pipát.</string>
+  <string name="entry_error_minutes">Adj meg 1 és 1440 közötti percet. A régi érték marad.</string>
+  <string name="entry_error_clock">Adj meg 0000 és 2359 közötti időt. A régi érték marad.</string>
+  <string name="entry_remove">Eltávolítás</string>
+  <string name="settings_screen_limit_weekend">Képernyőidő-korlát, hétvége</string>
+  <string name="settings_weekend_value_set">Hétvége: %1$s</string>
+  <string name="entry_app_limit">%1$s korlátja</string>
+  <string name="entry_app_limit_weekend">%1$s korlátja, hétvége</string>
+  <string name="entry_bedtime_start">A lefekvés kezdete</string>
+  <string name="entry_bedtime_end">A lefekvés vége</string>
+
+  <!-- About -->
+  <string name="about_title">Névjegy</string>
+  <string name="about_version">%1$s verzió (%2$d)</string>
+  <string name="about_body">Nyílt forráskódú használati statisztika Android TV-hez. Az adataid csak ahhoz a szerverhez kerülnek, amellyel párosítasz.</string>
+  <string name="about_license">MIT licenc alatt kiadva.</string>
+  <string name="about_fonts">Betűtípusok: Inter és Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Hol tárolja a StreamTrack az adataidat?</string>
+  <string name="storage_body">Ezt később módosíthatod a Beállításokban.</string>
+  <string name="storage_local">Csak ezen a tévén</string>
+  <string name="storage_local_body">A használati adatok ezen a tévén maradnak, és semmi nem megy el. A 365 napnál régebbi adatok törlődnek. Szervert később is csatlakoztathatsz.</string>
+  <string name="storage_server">Küldés a saját szerveremre</string>
+  <string name="storage_server_body">A tévé óránkénti összesítéseket tölt fel az általad beállított szerverre. Ezután párosítod vele a tévét.</string>
+  <string name="settings_connect">Csatlakozás szerverhez</string>
+  <string name="settings_connect_helper">Töltsd fel a tévé adatait az általad beállított szerverre, majd párosítsd vele a tévét.</string>
+</resources>

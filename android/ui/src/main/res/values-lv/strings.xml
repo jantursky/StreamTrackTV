@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Šodien</string>
+  <string name="nav_history">Vēsture</string>
+  <string name="nav_setup">Iestatīšana</string>
+  <string name="nav_privacy">Privātums</string>
+  <string name="nav_settings">Iestatījumi</string>
+  <string name="nav_about">Par lietotni</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Savienojieties ar savu serveri</string>
+  <string name="pair_server_body">Ievadiet sava StreamTrack TV tīmekļa lietotnes adresi, piemēram, stats.example.com. Nospiediet centrālo pogu uz lauka, lai atvērtu tastatūru.</string>
+  <string name="pair_server_label">Servera adrese</string>
+  <string name="pair_server_invalid">Šī nav derīga servera adrese.</string>
+  <string name="pair_server_invalid_https">Izmantojiet adresi ar https://.</string>
+  <string name="pair_continue">Turpināt</string>
+  <string name="pair_code_title">Savienojiet šo televizoru pārī</string>
+  <string name="pair_code_body">Skenējiet kodu ar tālruni vai atveriet %1$s un ievadiet šo kodu:</string>
+  <string name="pair_code_expires">Kods beigsies pēc %1$s. Jauns parādīsies automātiski.</string>
+  <string name="pair_code_waiting">Gaida apstiprinājumu…</string>
+  <string name="pair_requesting">Pieprasa kodu no servera…</string>
+  <string name="pair_qr_description">QR kods, kas atver savienošanas lapu kodam %1$s</string>
+  <string name="pair_change_server">Mainīt serveri</string>
+  <string name="pair_retry">Mēģināt vēlreiz</string>
+  <string name="pair_failed_network">Serveris nav sasniedzams. Pārbaudiet adresi un televizora tīklu.</string>
+  <string name="pair_failed_rate_limited">Serveris lūdza palēnināt tempu. Mēģiniet vēlreiz pēc minūtes.</string>
+  <string name="pair_failed_server">Serverim radās problēma. Mēģiniet vēlreiz vēlāk.</string>
+  <string name="pair_failed_expired">Stundu neviens neapstiprināja kodu, tāpēc televizors vairs nepieprasa jaunus. Sāciet no jauna, kad būsiet gatavs.</string>
+  <string name="pair_failed_rejected">Serveris noraidīja pieprasījumu. Vai šis ir StreamTrack TV serveris?</string>
+
+  <!-- Today -->
+  <string name="today_title">Šodien</string>
+  <string name="today_screen_time">Ekrāna laiks</string>
+  <string name="today_key_presses">Tālvadības pults nospiedumi</string>
+  <string name="today_sync">Sinhronizācija</string>
+  <string name="today_top_apps">Visbiežāk lietotās lietotnes</string>
+  <string name="today_no_apps">Šodien vēl nav reģistrēts lietotņu laiks.</string>
+  <string name="today_by_hour">Aktīvās stundas</string>
+  <string name="today_no_windows">Aktīvo stundu vēl nav.</string>
+  <string name="today_windows">Aktīvs: %1$s</string>
+  <string name="today_goals">Dienas ierobežojumi</string>
+  <string name="today_no_goals">Ierobežojumi nav iestatīti. Pievienojiet tos iestatījumos.</string>
+  <string name="today_insights">Šonedēļ</string>
+  <string name="today_no_insights">Šonedēļ nebija ilgu sesiju, un televizors netika atstāts ieslēgts.</string>
+  <plurals name="today_binge">
+    <item quantity="zero">%1$s %2$d stundu pēc kārtas, %3$s</item>
+    <item quantity="one">%1$s %2$d stundu pēc kārtas, %3$s</item>
+    <item quantity="other">%1$s %2$d stundas pēc kārtas, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="zero">Ekrāns ieslēgts bez tālvadības pults lietošanas %1$d stundu, %2$s</item>
+    <item quantity="one">Ekrāns ieslēgts bez tālvadības pults lietošanas %1$d stundu, %2$s</item>
+    <item quantity="other">Ekrāns ieslēgts bez tālvadības pults lietošanas %1$d stundas, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="zero">Iestatīšana nav pabeigta: vēl nav izpildīti %1$d soļu. Atveriet Iestatīšanu.</item>
+    <item quantity="one">Iestatīšana nav pabeigta: vēl nav izpildīts %1$d solis. Atveriet Iestatīšanu.</item>
+    <item quantity="other">Iestatīšana nav pabeigta: vēl nav izpildīti %1$d soļi. Atveriet Iestatīšanu.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="zero">%1$d procentu</item>
+    <item quantity="one">%1$d procents</item>
+    <item quantity="other">%1$d procenti</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Ekrāns ieslēgts %1$s, aktīvs %2$s</string>
+  <string name="a11y_hourly_none">Ekrāns ieslēgts %1$s, aktīvo stundu nav</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Vēsture</string>
+  <string name="history_range_day">Diena</string>
+  <string name="history_range_week">7 dienas</string>
+  <string name="history_range_month">30 dienas</string>
+  <string name="history_previous">Iepriekšējā diena</string>
+  <string name="history_next">Nākamā diena</string>
+  <string name="history_today">Šodien</string>
+  <string name="history_foreground">Lietotņu laiks</string>
+  <string name="history_by_hour">Pa stundām</string>
+  <string name="history_by_day">Pa dienām</string>
+  <string name="history_legend">Ekrāns ieslēgts · lietotņu laiks</string>
+  <string name="history_apps">Lietotnes</string>
+  <string name="history_filter_hint">Izvēlieties lietotni, lai redzētu tikai tās laiku.</string>
+  <string name="history_filtered">Rāda tikai: %1$s</string>
+  <string name="history_clear_filter">Rādīt visas lietotnes</string>
+  <string name="history_keys">Tālvadības pults nospiedumi pa pogām</string>
+  <string name="history_no_keys">Šajā periodā nav tālvadības pults nospiedumu.</string>
+  <string name="history_empty">Šajā periodā nekas netika reģistrēts. Pārejiet uz citu dienu.</string>
+  <string name="history_yesterday">Vakar</string>
+  <string name="history_this_week">Šī nedēļa</string>
+  <string name="history_last_week">Pagājusī nedēļa</string>
+  <string name="history_this_month">Šis mēnesis</string>
+  <string name="history_last_month">Pagājušais mēnesis</string>
+  <string name="history_previous_week">Iepriekšējā nedēļa</string>
+  <string name="history_next_week">Nākamā nedēļa</string>
+  <string name="history_previous_month">Iepriekšējais mēnesis</string>
+  <string name="history_next_month">Nākamais mēnesis</string>
+  <string name="history_compare_title">Salīdzinājumā ar iepriekšējo periodu</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Galvenais</string>
+  <string name="history_daily_average">Vidēji dienā</string>
+  <string name="history_busiest_day">Visaktīvākā diena</string>
+  <string name="history_peak_hour">Maksimuma stunda</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Dienas</string>
+  <string name="history_days_hint">Izvēlieties dienu, lai to atvērtu.</string>
+  <string name="history_day_row">%1$s: ekrāns %2$s, lietotnes %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Ievadiet savu PIN</string>
+  <string name="pin_lock_hint">StreamTrack TV ir bloķēta.</string>
+  <string name="pin_wrong">Nepareizs PIN. Mēģiniet vēlreiz.</string>
+  <string name="pin_wait">Pārāk daudz mēģinājumu. Mēģiniet vēlreiz pēc %1$s.</string>
+  <string name="pin_too_short">Izmantojiet no 4 līdz 8 cipariem.</string>
+  <string name="pin_mismatch">Abi PIN atšķiras. Sāciet no jauna.</string>
+  <string name="pin_forgot">Aizmirsts PIN</string>
+  <string name="pin_flow_current">Ievadiet pašreizējo PIN</string>
+  <string name="pin_flow_new">Izvēlieties jaunu PIN</string>
+  <string name="pin_flow_repeat">Ievadiet jauno PIN vēlreiz</string>
+  <string name="pin_flow_hint">No 4 līdz 8 cipariem. Izmantojiet tastatūru vai tālvadības pults ciparu taustiņus.</string>
+  <string name="pin_reset_title">Atiestatiet PIN</string>
+  <string name="pin_reset_requesting">Pieprasa kodu no servera…</string>
+  <string name="pin_reset_body">Skenējiet kodu ar tālruni vai atveriet atiestatīšanas lapu savā StreamTrack TV vietnē un ievadiet kodu. Pierakstieties ar kontu, ar kuru šis televizors ir savienots pārī.</string>
+  <string name="pin_reset_waiting">Gaida apstiprinājumu…</string>
+  <string name="pin_reset_qr_description">QR kods, kas atver PIN atiestatīšanas lapu kodam %1$s</string>
+  <string name="pin_reset_failed_unpaired">Šis televizors nav savienots pārī, vai serveris to vairs nepazīst, tāpēc tas nevar pieprasīt atiestatīšanu. Ja televizora sistēmas iestatījumos notīrāt lietotnes datus, PIN tiek noņemts.</string>
+  <string name="pin_reset_failed_network">Serveris nav sasniedzams. Pārbaudiet savienojumu un mēģiniet vēlreiz. PIN nav mainīts.</string>
+  <string name="pin_reset_failed_rate_limited">Serveris lūdza palēnināt tempu. Mēģiniet vēlreiz pēc dažām minūtēm.</string>
+  <string name="pin_reset_failed_server">Serverim radās problēma. Mēģiniet vēlreiz vēlāk.</string>
+  <string name="pin_reset_failed_expired">Kods beidzās, pirms kāds to apstiprināja. PIN nav mainīts.</string>
+  <string name="settings_pin">PIN bloķēšana</string>
+  <string name="settings_pin_helper">Prasa PIN, kad lietotne tiek atvērta vai atgriezta.</string>
+  <string name="settings_pin_on">Ieslēgts</string>
+  <string name="settings_pin_change">Mainīt PIN</string>
+  <string name="settings_pin_turn_off">Izslēgt PIN</string>
+  <string name="goal_screen_time">Ekrāna laiks</string>
+  <string name="goal_progress">%1$s no %2$s</string>
+  <string name="goal_on_track">Ierobežojuma robežās</string>
+  <string name="goal_near_limit">Tuvu ierobežojumam</string>
+  <string name="goal_exceeded">Pāri ierobežojumam</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Izvēle</string>
+  <string name="key_class_back">Atpakaļ</string>
+  <string name="key_class_home">Sākums</string>
+  <string name="key_class_media">Multivide</string>
+  <string name="key_class_volume">Skaļums</string>
+  <string name="key_class_other">Citi</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Pēdējā sinhronizācija: %1$s</string>
+  <string name="sync_last_failed">Pēdējais mēģinājums %1$s neizdevās: %2$s</string>
+  <string name="sync_never">Vēl nav sinhronizēts</string>
+  <string name="sync_next">Nākamā sinhronizācija: %1$s</string>
+  <string name="sync_next_unknown">Nākamā sinhronizācija: gaida tīklu</string>
+  <plurals name="sync_pending">
+    <item quantity="zero">%1$d rindu gaida augšupielādi</item>
+    <item quantity="one">%1$d rinda gaida augšupielādi</item>
+    <item quantity="other">%1$d rindas gaida augšupielādi</item>
+  </plurals>
+  <string name="sync_now">Sinhronizēt tagad</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Iestatīšana</string>
+  <string name="setup_body">StreamTrack TV nepieciešamas trīs atļaujas. Katra atver paša televizora iestatījumu ekrānu. Kad esat beidzis, atgriezieties šeit.</string>
+  <string name="setup_usage_title">Piekļuve lietojumam</string>
+  <string name="setup_usage_body">Ļauj lietotnei nolasīt, cik ilgi katra lietotne ir priekšplānā un kad ekrāns ir ieslēgts.</string>
+  <string name="setup_accessibility_title">Tālvadības pults skaitītājs</string>
+  <string name="setup_accessibility_body">Pieejamības pakalpojums, kas skaita tālvadības pults nospiedumus pa klasēm. Tas nevar lasīt ekrānu vai to, ko ievadāt.</string>
+  <string name="setup_battery_title">Akumulatora optimizācija</string>
+  <string name="setup_battery_body">Uztur stundas sinhronizāciju, kamēr televizors ir gaidstāvē.</string>
+  <string name="setup_done">Gatavs</string>
+  <string name="setup_needed">Nepieciešams</string>
+  <string name="setup_open">Atvērt iestatījumus</string>
+  <string name="setup_manual">Šim televizoram nav iestatījumu ekrāna šim nolūkam. Palaidiet tālāk norādīto komandu no datora ar adb un atgriezieties:</string>
+  <string name="setup_qr_hint">Skenējiet kodu ar tālruni, lai nokopētu komandu, un ielīmējiet to terminālī.</string>
+  <string name="setup_qr_description">QR kods ar adb komandu</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Privātums</string>
+  <string name="privacy_collected_title">Kas tiek vākts</string>
+  <string name="privacy_collected_1">Priekšplāna laiks pa lietotnēm un stundām, ar lietotnes nosaukumu</string>
+  <string name="privacy_collected_2">Ekrāna ieslēguma laiks pa stundām</string>
+  <string name="privacy_collected_3">Tālvadības pults nospiedumu skaits pa stundām un taustiņu klasēm</string>
+  <string name="privacy_collected_4">Televizora laika josla</string>
+  <string name="privacy_collected_5">Drošības notikumi: kad lietotne tiek atvērta, nepareizi PIN mēģinājumi un PIN izmaiņas, ar laiku</string>
+  <string name="privacy_never_title">Nekad netiek vākts</string>
+  <string name="privacy_never_1">Kurš taustiņš tika nospiests, ārpus tā klases</string>
+  <string name="privacy_never_2">Jūsu ievadītais teksts, paroles vai meklēšanas vaicājumi</string>
+  <string name="privacy_never_3">Ekrāna saturs, ekrānuzņēmumi vai logu nosaukumi</string>
+  <string name="privacy_never_4">Ko skatāties lietotnē: nosaukumi, kanāli vai URL</string>
+  <string name="privacy_never_5">Atrašanās vieta, mikrofons, kamera, kontaktpersonas vai konti</string>
+  <string name="privacy_never_6">Reklāmas ID vai jebkādi dati trešajām pusēm</string>
+  <string name="privacy_never_7">Jūsu PIN vai jebkurš cipars, kas ievadīts bloķēšanas ekrānā</string>
+  <string name="privacy_payload_title">Nākamā augšupielāde</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="zero">Šis ir precīzs JSON, ko nākamā sinhronizācija nosūta jūsu serverim, %1$d rindu. Laika zīmogs tiek iestatīts nosūtīšanas brīdī.</item>
+    <item quantity="one">Šis ir precīzs JSON, ko nākamā sinhronizācija nosūta jūsu serverim, %1$d rinda. Laika zīmogs tiek iestatīts nosūtīšanas brīdī.</item>
+    <item quantity="other">Šis ir precīzs JSON, ko nākamā sinhronizācija nosūta jūsu serverim, %1$d rindas. Laika zīmogs tiek iestatīts nosūtīšanas brīdī.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="zero">Serveris atsevišķi noraidīja %1$d rindu. Tās ir atliktas un tiek sūtītas atkārtoti tikai tad, ja mainās to vērtības.</item>
+    <item quantity="one">Serveris atsevišķi noraidīja %1$d rindu. Tā ir atlikta un tiek sūtīta atkārtoti tikai tad, ja mainās tās vērtība.</item>
+    <item quantity="other">Serveris atsevišķi noraidīja %1$d rindas. Tās ir atliktas un tiek sūtītas atkārtoti tikai tad, ja mainās to vērtības.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Nekas negaida augšupielādi.</string>
+  <string name="privacy_events_title">Gaidošie drošības notikumi</string>
+  <string name="privacy_events_empty">Neviens drošības notikums negaida augšupielādi.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="zero">%1$d drošības notikumu gaida. Tieši to saņems serveris:</item>
+    <item quantity="one">%1$d drošības notikums gaida. Tieši to saņems serveris:</item>
+    <item quantity="other">%1$d drošības notikumi gaida. Tieši to saņems serveris:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Iestatījumi</string>
+  <string name="settings_interval">Sinhronizācijas intervāls</string>
+  <string name="settings_interval_helper">Cik bieži televizors augšupielādē datus. Nospiediet, lai mainītu.</string>
+  <string name="settings_screen_limit">Dienas ekrāna laika ierobežojums</string>
+  <string name="settings_off">Izslēgts</string>
+  <string name="settings_theme">Motīvs</string>
+  <string name="settings_theme_dark">Tumšs</string>
+  <string name="settings_theme_light">Gaišs</string>
+  <string name="settings_language">Valoda</string>
+  <string name="settings_language_system">Sistēmas noklusējums</string>
+  <string name="settings_server">Serveris</string>
+  <string name="settings_server_helper">Mainot serveri, šī televizora savienojums pārī tiek pārtraukts.</string>
+  <string name="settings_apps">Lietotnes</string>
+  <string name="settings_apps_helper">Izslēdziet lietotnes no izsekošanas vai iestatiet dienas ierobežojumu katrai lietotnei.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="zero">%1$d izslēgtu</item>
+    <item quantity="one">%1$d izslēgta</item>
+    <item quantity="other">%1$d izslēgtas</item>
+  </plurals>
+  <string name="settings_unpair">Pārtraukt šī televizora savienojumu pārī</string>
+  <string name="settings_unpair_helper">Aptur sinhronizāciju. Vietējie dati paliek televizorā.</string>
+  <string name="settings_delete">Dzēst vietējos datus</string>
+  <string name="settings_delete_helper">Noņem visas šajā televizorā saglabātās stundas. Dati, kas jau ir jūsu serverī, tur paliek.</string>
+  <string name="settings_demo">Ielādēt demonstrācijas nedēļu</string>
+  <string name="settings_demo_helper">Tikai atkļūdošanas versijām: aizstāj vietējos datus ar ģenerētu nedēļu.</string>
+  <string name="settings_run">Palaist</string>
+  <string name="confirm_unpair_title">Pārtraukt televizora savienojumu pārī?</string>
+  <string name="confirm_unpair_body">Televizors pārtrauc sinhronizāciju un parāda savienošanas ekrānu. Lai savienotu atkārtoti, nepieciešams jauns kods no jūsu servera.</string>
+  <string name="confirm_delete_title">Dzēst vietējos datus?</string>
+  <string name="confirm_delete_body">Visas šajā televizorā saglabātās lietošanas stundas, taustiņu skaitītāji un lietotņu nosaukumi tiek noņemti. To nevar atsaukt.</string>
+  <string name="confirm_server_title">Mainīt serveri?</string>
+  <string name="confirm_server_body">Šī televizora savienojums pārī ar %1$s tiks pārtraukts.</string>
+  <string name="confirm_yes">Apstiprināt</string>
+  <string name="confirm_cancel">Atcelt</string>
+  <string name="apps_title">Lietotnes</string>
+  <string name="apps_body">Izslēgtās lietotnes nekad netiek reģistrētas vai augšupielādētas, un to šajā televizorā saglabātās stundas tiek noņemtas.</string>
+  <string name="apps_tracked">Izsekotās</string>
+  <string name="apps_excluded">Izslēgtās</string>
+  <string name="apps_limit">Ierobežojums: %1$s</string>
+  <string name="apps_empty">Vēl nav redzēta neviena lietotne.</string>
+  <string name="back">Atpakaļ</string>
+  <string name="settings_on">Ieslēgts</string>
+  <string name="settings_weekend_value">Nedēļas nogales vērtība</string>
+  <string name="settings_bedtime">Gulētiešanas laiks</string>
+  <string name="settings_bedtime_helper">Atgādinājums, kamēr televizors ir ieslēgts šajā laika logā. Nospiediet, lai iestatītu sākumu un beigas.</string>
+  <string name="settings_bedtime_value">%1$s līdz %2$s</string>
+  <string name="settings_reminders">Atgādinājumi</string>
+  <string name="settings_reminders_helper">Josla pie 80%% un 100%% no ierobežojuma un gulētiešanas laikā. Ierobežojumi paliek ieslēgti, kad atgādinājumi ir izslēgti.</string>
+  <string name="entry_minutes_helper">Ievadiet minūtes no 1 līdz 1440, pēc tam nospiediet atzīmi.</string>
+  <string name="entry_clock_helper">Ievadiet laiku kā HHMM, piemēram, 2230, pēc tam nospiediet atzīmi.</string>
+  <string name="entry_error_minutes">Ievadiet no 1 līdz 1440 minūtēm. Vecā vērtība paliek.</string>
+  <string name="entry_error_clock">Ievadiet laiku no 0000 līdz 2359. Vecā vērtība paliek.</string>
+  <string name="entry_remove">Noņemt</string>
+  <string name="settings_screen_limit_weekend">Ekrāna laika ierobežojums, nedēļas nogale</string>
+  <string name="settings_weekend_value_set">Nedēļas nogale: %1$s</string>
+  <string name="entry_app_limit">%1$s ierobežojums</string>
+  <string name="entry_app_limit_weekend">%1$s ierobežojums, nedēļas nogale</string>
+  <string name="entry_bedtime_start">Gulētiešanas laiks sākas</string>
+  <string name="entry_bedtime_end">Gulētiešanas laiks beidzas</string>
+
+  <!-- About -->
+  <string name="about_title">Par lietotni</string>
+  <string name="about_version">Versija %1$s (%2$d)</string>
+  <string name="about_body">Atvērtā koda lietojuma analīze Android TV. Jūsu dati nonāk tikai serverī, ar kuru savienojat pārī.</string>
+  <string name="about_license">Izdots ar MIT licenci.</string>
+  <string name="about_fonts">Fonti: Inter un Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Kur StreamTrack jāglabā jūsu dati?</string>
+  <string name="storage_body">To varēsiet mainīt vēlāk iestatījumos.</string>
+  <string name="storage_local">Tikai šajā televizorā</string>
+  <string name="storage_local_body">Lietojums paliek šajā televizorā, un nekas netiek sūtīts. Dati, kas vecāki par 365 dienām, tiek dzēsti. Serveri varēsiet pievienot vēlāk.</string>
+  <string name="storage_server">Sūtīt uz manu serveri</string>
+  <string name="storage_server_body">Televizors augšupielādē stundu kopsummas jūsu iestatītajā serverī. Pēc tam savienojat ar to televizoru pārī.</string>
+  <string name="settings_connect">Savienoties ar serveri</string>
+  <string name="settings_connect_helper">Augšupielādējiet šī televizora datus jūsu iestatītajā serverī, pēc tam savienojiet ar to televizoru pārī.</string>
+</resources>

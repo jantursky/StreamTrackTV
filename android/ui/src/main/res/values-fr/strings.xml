@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Aujourd\'hui</string>
+  <string name="nav_history">Historique</string>
+  <string name="nav_setup">Configuration</string>
+  <string name="nav_privacy">Confidentialité</string>
+  <string name="nav_settings">Paramètres</string>
+  <string name="nav_about">À propos</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Se connecter à votre serveur</string>
+  <string name="pair_server_body">Saisissez l\'adresse de votre application web StreamTrack TV, par exemple stats.example.com. Appuyez sur le bouton central du champ pour ouvrir le clavier.</string>
+  <string name="pair_server_label">Adresse du serveur</string>
+  <string name="pair_server_invalid">Cette adresse de serveur n\'est pas valide.</string>
+  <string name="pair_server_invalid_https">Utilisez une adresse https://.</string>
+  <string name="pair_continue">Continuer</string>
+  <string name="pair_code_title">Associer ce téléviseur</string>
+  <string name="pair_code_body">Scannez le code avec votre téléphone, ou ouvrez %1$s et saisissez ce code :</string>
+  <string name="pair_code_expires">Le code expire dans %1$s. Un nouveau s\'affiche automatiquement.</string>
+  <string name="pair_code_waiting">En attente de confirmation…</string>
+  <string name="pair_requesting">Demande d\'un code au serveur…</string>
+  <string name="pair_qr_description">QR code qui ouvre la page d\'association pour le code %1$s</string>
+  <string name="pair_change_server">Changer de serveur</string>
+  <string name="pair_retry">Réessayer</string>
+  <string name="pair_failed_network">Le serveur est inaccessible. Vérifiez l\'adresse et le réseau du téléviseur.</string>
+  <string name="pair_failed_rate_limited">Le serveur demande de ralentir. Réessayez dans une minute.</string>
+  <string name="pair_failed_server">Le serveur a rencontré un problème. Réessayez plus tard.</string>
+  <string name="pair_failed_expired">Personne n\'a confirmé de code pendant une heure, le téléviseur a donc cessé d\'en demander de nouveaux. Recommencez quand vous êtes prêt.</string>
+  <string name="pair_failed_rejected">Le serveur a refusé la demande. S\'agit-il d\'un serveur StreamTrack TV ?</string>
+
+  <!-- Today -->
+  <string name="today_title">Aujourd\'hui</string>
+  <string name="today_screen_time">Temps d\'écran</string>
+  <string name="today_key_presses">Appuis sur la télécommande</string>
+  <string name="today_sync">Synchronisation</string>
+  <string name="today_top_apps">Applications les plus utilisées</string>
+  <string name="today_no_apps">Aucun temps d\'application enregistré aujourd\'hui pour l\'instant.</string>
+  <string name="today_by_hour">Heures actives</string>
+  <string name="today_no_windows">Aucune heure active pour l\'instant.</string>
+  <string name="today_windows">Actif : %1$s</string>
+  <string name="today_goals">Limites quotidiennes</string>
+  <string name="today_no_goals">Aucune limite définie. Ajoutez-en dans les Paramètres.</string>
+  <string name="today_insights">Cette semaine</string>
+  <string name="today_no_insights">Aucune longue session et aucun téléviseur resté allumé cette semaine.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s pendant %2$d heure d\'affilée, %3$s</item>
+    <item quantity="many">%1$s pendant %2$d d\'heures d\'affilée, %3$s</item>
+    <item quantity="other">%1$s pendant %2$d heures d\'affilée, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Écran allumé sans utilisation de la télécommande pendant %1$d heure, %2$s</item>
+    <item quantity="many">Écran allumé sans utilisation de la télécommande pendant %1$d d\'heures, %2$s</item>
+    <item quantity="other">Écran allumé sans utilisation de la télécommande pendant %1$d heures, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">La configuration n\'est pas terminée : %1$d étape reste ouverte. Ouvrez la configuration.</item>
+    <item quantity="many">La configuration n\'est pas terminée : %1$d d\'étapes restent ouvertes. Ouvrez la configuration.</item>
+    <item quantity="other">La configuration n\'est pas terminée : %1$d étapes restent ouvertes. Ouvrez la configuration.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d pour cent</item>
+    <item quantity="many">%1$d pour cent</item>
+    <item quantity="other">%1$d pour cent</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Écran allumé %1$s, actif %2$s</string>
+  <string name="a11y_hourly_none">Écran allumé %1$s, aucune heure active</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Historique</string>
+  <string name="history_range_day">Jour</string>
+  <string name="history_range_week">7 jours</string>
+  <string name="history_range_month">30 jours</string>
+  <string name="history_previous">Jour précédent</string>
+  <string name="history_next">Jour suivant</string>
+  <string name="history_today">Aujourd\'hui</string>
+  <string name="history_foreground">Temps d\'application</string>
+  <string name="history_by_hour">Par heure</string>
+  <string name="history_by_day">Par jour</string>
+  <string name="history_legend">Écran allumé · temps d\'application</string>
+  <string name="history_apps">Applications</string>
+  <string name="history_filter_hint">Sélectionnez une application pour ne voir que son temps.</string>
+  <string name="history_filtered">Affichage de %1$s uniquement</string>
+  <string name="history_clear_filter">Afficher toutes les applications</string>
+  <string name="history_keys">Appuis sur la télécommande par touche</string>
+  <string name="history_no_keys">Aucun appui sur la télécommande sur cette période.</string>
+  <string name="history_empty">Rien n\'a été enregistré sur cette période. Passez à un autre jour.</string>
+  <string name="history_yesterday">Hier</string>
+  <string name="history_this_week">Cette semaine</string>
+  <string name="history_last_week">La semaine dernière</string>
+  <string name="history_this_month">Ce mois-ci</string>
+  <string name="history_last_month">Le mois dernier</string>
+  <string name="history_previous_week">Semaine précédente</string>
+  <string name="history_next_week">Semaine suivante</string>
+  <string name="history_previous_month">Mois précédent</string>
+  <string name="history_next_month">Mois suivant</string>
+  <string name="history_compare_title">Comparé à la période précédente</string>
+  <string name="history_compare_value">%1$s : %2$s</string>
+  <string name="history_highlights">Points marquants</string>
+  <string name="history_daily_average">Moyenne quotidienne</string>
+  <string name="history_busiest_day">Jour le plus chargé</string>
+  <string name="history_peak_hour">Heure de pointe</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Jours</string>
+  <string name="history_days_hint">Sélectionnez un jour pour l\'ouvrir.</string>
+  <string name="history_day_row">%1$s : écran %2$s, applications %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Saisissez votre code PIN</string>
+  <string name="pin_lock_hint">StreamTrack TV est verrouillé.</string>
+  <string name="pin_wrong">Code PIN incorrect. Réessayez.</string>
+  <string name="pin_wait">Trop de tentatives. Réessayez dans %1$s.</string>
+  <string name="pin_too_short">Utilisez 4 à 8 chiffres.</string>
+  <string name="pin_mismatch">Les deux codes PIN diffèrent. Recommencez.</string>
+  <string name="pin_forgot">Code PIN oublié</string>
+  <string name="pin_flow_current">Saisissez votre code PIN actuel</string>
+  <string name="pin_flow_new">Choisissez un nouveau code PIN</string>
+  <string name="pin_flow_repeat">Saisissez à nouveau le nouveau code PIN</string>
+  <string name="pin_flow_hint">4 à 8 chiffres. Utilisez le pavé ou les touches numériques de votre télécommande.</string>
+  <string name="pin_reset_title">Réinitialiser votre code PIN</string>
+  <string name="pin_reset_requesting">Demande d\'un code au serveur…</string>
+  <string name="pin_reset_body">Scannez le code avec votre téléphone, ou ouvrez la page de réinitialisation sur votre site StreamTrack TV et saisissez le code. Connectez-vous avec le compte auquel ce téléviseur est associé.</string>
+  <string name="pin_reset_waiting">En attente de confirmation…</string>
+  <string name="pin_reset_qr_description">QR code qui ouvre la page de réinitialisation du code PIN pour le code %1$s</string>
+  <string name="pin_reset_failed_unpaired">Ce téléviseur n\'est pas associé, ou le serveur ne le connaît plus, il ne peut donc pas demander de réinitialisation. Effacer les données de l\'application dans les paramètres système du téléviseur supprime le code PIN.</string>
+  <string name="pin_reset_failed_network">Le serveur est inaccessible. Vérifiez la connexion et réessayez. Votre code PIN n\'a pas changé.</string>
+  <string name="pin_reset_failed_rate_limited">Le serveur demande de ralentir. Réessayez dans quelques minutes.</string>
+  <string name="pin_reset_failed_server">Le serveur a rencontré un problème. Réessayez plus tard.</string>
+  <string name="pin_reset_failed_expired">Le code a expiré avant que quelqu\'un le confirme. Votre code PIN n\'a pas changé.</string>
+  <string name="settings_pin">Verrouillage par PIN</string>
+  <string name="settings_pin_helper">Demander un code PIN à l\'ouverture de l\'application ou à son retour.</string>
+  <string name="settings_pin_on">Activé</string>
+  <string name="settings_pin_change">Changer le code PIN</string>
+  <string name="settings_pin_turn_off">Désactiver le code PIN</string>
+  <string name="goal_screen_time">Temps d\'écran</string>
+  <string name="goal_progress">%1$s sur %2$s</string>
+  <string name="goal_on_track">Dans la limite</string>
+  <string name="goal_near_limit">Proche de la limite</string>
+  <string name="goal_exceeded">Limite dépassée</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Sélection</string>
+  <string name="key_class_back">Retour</string>
+  <string name="key_class_home">Accueil</string>
+  <string name="key_class_media">Média</string>
+  <string name="key_class_volume">Volume</string>
+  <string name="key_class_other">Autre</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Dernière synchronisation : %1$s</string>
+  <string name="sync_last_failed">La dernière tentative %1$s a échoué : %2$s</string>
+  <string name="sync_never">Pas encore synchronisé</string>
+  <string name="sync_next">Prochaine synchronisation : %1$s</string>
+  <string name="sync_next_unknown">Prochaine synchronisation : en attente du réseau</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d ligne en attente d\'envoi</item>
+    <item quantity="many">%1$d de lignes en attente d\'envoi</item>
+    <item quantity="other">%1$d lignes en attente d\'envoi</item>
+  </plurals>
+  <string name="sync_now">Synchroniser maintenant</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Configuration</string>
+  <string name="setup_body">StreamTrack TV a besoin de trois autorisations. Chacune ouvre l\'écran de paramètres du téléviseur ; revenez ici ensuite.</string>
+  <string name="setup_usage_title">Accès à l\'utilisation</string>
+  <string name="setup_usage_body">Permet à l\'application de lire la durée de chaque application au premier plan et les moments où l\'écran est allumé.</string>
+  <string name="setup_accessibility_title">Compteur de télécommande</string>
+  <string name="setup_accessibility_body">Un service d\'accessibilité qui compte les appuis sur la télécommande par classe. Il ne peut lire ni l\'écran ni ce que vous saisissez.</string>
+  <string name="setup_battery_title">Optimisation de la batterie</string>
+  <string name="setup_battery_body">Maintient la synchronisation horaire pendant que le téléviseur est en veille.</string>
+  <string name="setup_done">Terminé</string>
+  <string name="setup_needed">Requis</string>
+  <string name="setup_open">Ouvrir les paramètres</string>
+  <string name="setup_manual">Ce téléviseur n\'a pas d\'écran de paramètres pour cela. Exécutez la commande ci-dessous depuis un ordinateur avec adb, puis revenez :</string>
+  <string name="setup_qr_hint">Scannez le code avec votre téléphone pour copier la commande, puis collez-la dans un terminal.</string>
+  <string name="setup_qr_description">QR code contenant la commande adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Confidentialité</string>
+  <string name="privacy_collected_title">Ce qui est collecté</string>
+  <string name="privacy_collected_1">Durée au premier plan par application et par heure, avec le nom de l\'application</string>
+  <string name="privacy_collected_2">Durée d\'écran allumé par heure</string>
+  <string name="privacy_collected_3">Nombre d\'appuis sur la télécommande par heure et par classe de touche</string>
+  <string name="privacy_collected_4">Le fuseau horaire du téléviseur</string>
+  <string name="privacy_collected_5">Événements de sécurité : ouverture de l\'application, codes PIN erronés et changements de code PIN, avec l\'heure</string>
+  <string name="privacy_never_title">Jamais collecté</string>
+  <string name="privacy_never_1">La touche pressée, au-delà de sa classe</string>
+  <string name="privacy_never_2">Le texte saisi, les mots de passe ou les recherches</string>
+  <string name="privacy_never_3">Le contenu de l\'écran, les captures d\'écran ou les titres de fenêtres</string>
+  <string name="privacy_never_4">Ce que vous regardez dans une application : titres, chaînes ou URL</string>
+  <string name="privacy_never_5">Position, micro, caméra, contacts ou comptes</string>
+  <string name="privacy_never_6">Identifiants publicitaires ou données destinées à des tiers</string>
+  <string name="privacy_never_7">Votre code PIN ou tout chiffre saisi sur l\'écran de verrouillage</string>
+  <string name="privacy_payload_title">Prochain envoi</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Voici le JSON exact que la prochaine synchronisation envoie à votre serveur, %1$d ligne. L\'horodatage est défini à l\'envoi.</item>
+    <item quantity="many">Voici le JSON exact que la prochaine synchronisation envoie à votre serveur, %1$d de lignes. L\'horodatage est défini à l\'envoi.</item>
+    <item quantity="other">Voici le JSON exact que la prochaine synchronisation envoie à votre serveur, %1$d lignes. L\'horodatage est défini à l\'envoi.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Le serveur a refusé %1$d ligne individuellement. Elle a été mise de côté et n\'est renvoyée que si sa valeur change.</item>
+    <item quantity="many">Le serveur a refusé %1$d de lignes une par une. Elles ont été mises de côté et ne sont renvoyées que si leurs valeurs changent.</item>
+    <item quantity="other">Le serveur a refusé %1$d lignes une par une. Elles ont été mises de côté et ne sont renvoyées que si leurs valeurs changent.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Rien n\'attend d\'être envoyé.</string>
+  <string name="privacy_events_title">Événements de sécurité en attente</string>
+  <string name="privacy_events_empty">Aucun événement de sécurité n\'attend d\'être envoyé.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d événement de sécurité est en attente. Voici exactement ce que le serveur recevra :</item>
+    <item quantity="many">%1$d d\'événements de sécurité sont en attente. Voici exactement ce que le serveur recevra :</item>
+    <item quantity="other">%1$d événements de sécurité sont en attente. Voici exactement ce que le serveur recevra :</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Paramètres</string>
+  <string name="settings_interval">Intervalle de synchronisation</string>
+  <string name="settings_interval_helper">Fréquence d\'envoi des données par le téléviseur. Appuyez pour modifier.</string>
+  <string name="settings_screen_limit">Limite quotidienne de temps d\'écran</string>
+  <string name="settings_off">Désactivé</string>
+  <string name="settings_theme">Thème</string>
+  <string name="settings_theme_dark">Sombre</string>
+  <string name="settings_theme_light">Clair</string>
+  <string name="settings_language">Langue</string>
+  <string name="settings_language_system">Par défaut du système</string>
+  <string name="settings_server">Serveur</string>
+  <string name="settings_server_helper">Changer de serveur dissocie ce téléviseur.</string>
+  <string name="settings_apps">Applications</string>
+  <string name="settings_apps_helper">Excluez des applications du suivi ou définissez une limite quotidienne par application.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d exclue</item>
+    <item quantity="many">%1$d d\'exclues</item>
+    <item quantity="other">%1$d exclues</item>
+  </plurals>
+  <string name="settings_unpair">Dissocier ce téléviseur</string>
+  <string name="settings_unpair_helper">Arrête la synchronisation. Les données locales restent sur le téléviseur.</string>
+  <string name="settings_delete">Supprimer les données locales</string>
+  <string name="settings_delete_helper">Supprime toutes les heures stockées sur ce téléviseur. Les données déjà sur votre serveur y restent.</string>
+  <string name="settings_demo">Charger la semaine de démonstration</string>
+  <string name="settings_demo_helper">Versions de débogage uniquement : remplace les données locales par une semaine générée.</string>
+  <string name="settings_run">Lancer</string>
+  <string name="confirm_unpair_title">Dissocier ce téléviseur ?</string>
+  <string name="confirm_unpair_body">Le téléviseur arrête de synchroniser et affiche l\'écran d\'association. Pour l\'associer à nouveau, il vous faut un nouveau code de votre serveur.</string>
+  <string name="confirm_delete_title">Supprimer les données locales ?</string>
+  <string name="confirm_delete_body">Toutes les heures d\'utilisation, tous les compteurs de touches et tous les noms d\'applications stockés sur ce téléviseur sont supprimés. Cette action est irréversible.</string>
+  <string name="confirm_server_title">Changer de serveur ?</string>
+  <string name="confirm_server_body">Ce téléviseur sera dissocié de %1$s.</string>
+  <string name="confirm_yes">Confirmer</string>
+  <string name="confirm_cancel">Annuler</string>
+  <string name="apps_title">Applications</string>
+  <string name="apps_body">Les applications exclues ne sont jamais enregistrées ni envoyées, et leurs heures stockées sur ce téléviseur sont supprimées.</string>
+  <string name="apps_tracked">Suivies</string>
+  <string name="apps_excluded">Exclues</string>
+  <string name="apps_limit">Limite : %1$s</string>
+  <string name="apps_empty">Aucune application vue pour l\'instant.</string>
+  <string name="back">Retour</string>
+  <string name="settings_on">Activé</string>
+  <string name="settings_weekend_value">Valeur du week-end</string>
+  <string name="settings_bedtime">Heure du coucher</string>
+  <string name="settings_bedtime_helper">Rappel lorsque le téléviseur est allumé dans cette plage. Appuyez pour définir le début et la fin.</string>
+  <string name="settings_bedtime_value">%1$s à %2$s</string>
+  <string name="settings_reminders">Rappels</string>
+  <string name="settings_reminders_helper">Une bannière à 80 %% et 100 %% d\'une limite, et à l\'heure du coucher. Les limites restent actives quand les rappels sont désactivés.</string>
+  <string name="entry_minutes_helper">Saisissez des minutes de 1 à 1440, puis appuyez sur la coche.</string>
+  <string name="entry_clock_helper">Saisissez l\'heure au format HHMM, par exemple 2230, puis appuyez sur la coche.</string>
+  <string name="entry_error_minutes">Saisissez de 1 à 1440 minutes. L\'ancienne valeur est conservée.</string>
+  <string name="entry_error_clock">Saisissez une heure de 0000 à 2359. L\'ancienne valeur est conservée.</string>
+  <string name="entry_remove">Supprimer</string>
+  <string name="settings_screen_limit_weekend">Limite de temps d\'écran, week-end</string>
+  <string name="settings_weekend_value_set">Week-end : %1$s</string>
+  <string name="entry_app_limit">Limite de %1$s</string>
+  <string name="entry_app_limit_weekend">Limite de %1$s, week-end</string>
+  <string name="entry_bedtime_start">Début de l\'heure du coucher</string>
+  <string name="entry_bedtime_end">Fin de l\'heure du coucher</string>
+
+  <!-- About -->
+  <string name="about_title">À propos</string>
+  <string name="about_version">Version %1$s (%2$d)</string>
+  <string name="about_body">Analyse d\'utilisation open source pour Android TV. Vos données vont uniquement au serveur que vous associez.</string>
+  <string name="about_license">Publié sous licence MIT.</string>
+  <string name="about_fonts">Polices : Inter et Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Où StreamTrack doit-il conserver vos données ?</string>
+  <string name="storage_body">Vous pourrez le modifier plus tard dans les Paramètres.</string>
+  <string name="storage_local">Les garder sur ce téléviseur uniquement</string>
+  <string name="storage_local_body">L\'utilisation reste sur ce téléviseur et rien n\'est envoyé. Les données de plus de 365 jours sont supprimées. Vous pourrez connecter un serveur plus tard.</string>
+  <string name="storage_server">Les envoyer à mon serveur</string>
+  <string name="storage_server_body">Le téléviseur envoie des totaux horaires au serveur que vous avez configuré. Vous y associez ensuite le téléviseur.</string>
+  <string name="settings_connect">Se connecter à un serveur</string>
+  <string name="settings_connect_helper">Envoyer les données de ce téléviseur au serveur que vous avez configuré, puis y associer le téléviseur.</string>
+</resources>

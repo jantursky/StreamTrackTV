@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">आज</string>
+  <string name="nav_history">इतिहास</string>
+  <string name="nav_setup">सेटअप</string>
+  <string name="nav_privacy">गोपनीयता</string>
+  <string name="nav_settings">सेटिंग</string>
+  <string name="nav_about">परिचय</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">अपने सर्वर से कनेक्ट करें</string>
+  <string name="pair_server_body">अपने StreamTrack TV वेब ऐप का पता डालें, जैसे stats.example.com. कीबोर्ड खोलने के लिए फ़ील्ड पर बीच वाला बटन दबाएं.</string>
+  <string name="pair_server_label">सर्वर का पता</string>
+  <string name="pair_server_invalid">यह सही सर्वर पता नहीं है.</string>
+  <string name="pair_server_invalid_https">https:// वाला पता इस्तेमाल करें.</string>
+  <string name="pair_continue">जारी रखें</string>
+  <string name="pair_code_title">इस टीवी को पेयर करें</string>
+  <string name="pair_code_body">अपने फ़ोन से QR कोड स्कैन करें, या %1$s खोलकर यह कोड डालें:</string>
+  <string name="pair_code_expires">कोड %1$s में समाप्त हो जाएगा. नया कोड अपने आप दिखेगा.</string>
+  <string name="pair_code_waiting">पुष्टि का इंतज़ार है…</string>
+  <string name="pair_requesting">सर्वर से कोड मांगा जा रहा है…</string>
+  <string name="pair_qr_description">कोड %1$s के लिए पेयरिंग पेज खोलने वाला QR कोड</string>
+  <string name="pair_change_server">सर्वर बदलें</string>
+  <string name="pair_retry">फिर कोशिश करें</string>
+  <string name="pair_failed_network">सर्वर तक नहीं पहुंचा जा सका. पता और टीवी का नेटवर्क जांचें.</string>
+  <string name="pair_failed_rate_limited">सर्वर ने रुकने को कहा. एक मिनट बाद फिर कोशिश करें.</string>
+  <string name="pair_failed_server">सर्वर में समस्या आई. बाद में फिर कोशिश करें.</string>
+  <string name="pair_failed_expired">एक घंटे तक किसी ने कोड की पुष्टि नहीं की, इसलिए टीवी ने नए कोड मांगना बंद कर दिया. तैयार होने पर फिर से शुरू करें.</string>
+  <string name="pair_failed_rejected">सर्वर ने अनुरोध अस्वीकार कर दिया. क्या यह StreamTrack TV सर्वर है?</string>
+
+  <!-- Today -->
+  <string name="today_title">आज</string>
+  <string name="today_screen_time">स्क्रीन समय</string>
+  <string name="today_key_presses">रिमोट प्रेस</string>
+  <string name="today_sync">सिंक</string>
+  <string name="today_top_apps">सबसे ज़्यादा इस्तेमाल हुए ऐप</string>
+  <string name="today_no_apps">आज अभी तक किसी ऐप का समय दर्ज नहीं हुआ.</string>
+  <string name="today_by_hour">सक्रिय घंटे</string>
+  <string name="today_no_windows">अभी कोई सक्रिय घंटा नहीं है.</string>
+  <string name="today_windows">सक्रिय: %1$s</string>
+  <string name="today_goals">रोज़ की सीमाएं</string>
+  <string name="today_no_goals">कोई सीमा तय नहीं है. सेटिंग में जोड़ें.</string>
+  <string name="today_insights">इस सप्ताह</string>
+  <string name="today_no_insights">इस सप्ताह कोई लंबा सत्र नहीं रहा और टीवी चालू छोड़ा नहीं गया.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s लगातार %2$d घंटे, %3$s</item>
+    <item quantity="other">%1$s लगातार %2$d घंटे, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">%1$d घंटे तक स्क्रीन चालू रही और रिमोट इस्तेमाल नहीं हुआ, %2$s</item>
+    <item quantity="other">%1$d घंटे तक स्क्रीन चालू रही और रिमोट इस्तेमाल नहीं हुआ, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">सेटअप पूरा नहीं हुआ: %1$d चरण अभी बाकी है. सेटअप खोलें.</item>
+    <item quantity="other">सेटअप पूरा नहीं हुआ: %1$d चरण अभी बाकी हैं. सेटअप खोलें.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d प्रतिशत</item>
+    <item quantity="other">%1$d प्रतिशत</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">स्क्रीन चालू %1$s, सक्रिय %2$s</string>
+  <string name="a11y_hourly_none">स्क्रीन चालू %1$s, कोई सक्रिय घंटा नहीं</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">इतिहास</string>
+  <string name="history_range_day">दिन</string>
+  <string name="history_range_week">7 दिन</string>
+  <string name="history_range_month">30 दिन</string>
+  <string name="history_previous">पिछला दिन</string>
+  <string name="history_next">अगला दिन</string>
+  <string name="history_today">आज</string>
+  <string name="history_foreground">ऐप समय</string>
+  <string name="history_by_hour">घंटे के अनुसार</string>
+  <string name="history_by_day">दिन के अनुसार</string>
+  <string name="history_legend">स्क्रीन चालू · ऐप समय</string>
+  <string name="history_apps">ऐप</string>
+  <string name="history_filter_hint">सिर्फ़ किसी ऐप का समय देखने के लिए उसे चुनें.</string>
+  <string name="history_filtered">सिर्फ़ %1$s दिख रहा है</string>
+  <string name="history_clear_filter">सभी ऐप दिखाएं</string>
+  <string name="history_keys">कुंजी के अनुसार रिमोट प्रेस</string>
+  <string name="history_no_keys">इस अवधि में कोई रिमोट प्रेस नहीं है.</string>
+  <string name="history_empty">इस अवधि में कुछ दर्ज नहीं हुआ. किसी और दिन पर जाएं.</string>
+  <string name="history_yesterday">कल</string>
+  <string name="history_this_week">इस सप्ताह</string>
+  <string name="history_last_week">पिछला सप्ताह</string>
+  <string name="history_this_month">इस महीने</string>
+  <string name="history_last_month">पिछला महीना</string>
+  <string name="history_previous_week">पिछला सप्ताह</string>
+  <string name="history_next_week">अगला सप्ताह</string>
+  <string name="history_previous_month">पिछला महीना</string>
+  <string name="history_next_month">अगला महीना</string>
+  <string name="history_compare_title">पिछली अवधि से तुलना</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">मुख्य बातें</string>
+  <string name="history_daily_average">रोज़ का औसत</string>
+  <string name="history_busiest_day">सबसे व्यस्त दिन</string>
+  <string name="history_peak_hour">सबसे व्यस्त घंटा</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">दिन</string>
+  <string name="history_days_hint">किसी दिन को खोलने के लिए उसे चुनें.</string>
+  <string name="history_day_row">%1$s: स्क्रीन %2$s, ऐप %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">अपना PIN डालें</string>
+  <string name="pin_lock_hint">StreamTrack TV लॉक है.</string>
+  <string name="pin_wrong">PIN गलत है. फिर कोशिश करें.</string>
+  <string name="pin_wait">बहुत ज़्यादा कोशिशें हुईं. %1$s बाद फिर कोशिश करें.</string>
+  <string name="pin_too_short">4 से 8 अंक इस्तेमाल करें.</string>
+  <string name="pin_mismatch">दोनों PIN अलग हैं. फिर से शुरू करें.</string>
+  <string name="pin_forgot">PIN भूल गए</string>
+  <string name="pin_flow_current">अपना मौजूदा PIN डालें</string>
+  <string name="pin_flow_new">नया PIN चुनें</string>
+  <string name="pin_flow_repeat">नया PIN फिर से डालें</string>
+  <string name="pin_flow_hint">4 से 8 अंक. कीपैड या रिमोट की नंबर कुंजियां इस्तेमाल करें.</string>
+  <string name="pin_reset_title">PIN रीसेट करें</string>
+  <string name="pin_reset_requesting">सर्वर से कोड मांगा जा रहा है…</string>
+  <string name="pin_reset_body">अपने फ़ोन से QR कोड स्कैन करें, या अपनी StreamTrack TV साइट पर रीसेट पेज खोलकर कोड डालें. उसी खाते से साइन इन करें जिससे यह टीवी पेयर है.</string>
+  <string name="pin_reset_waiting">पुष्टि का इंतज़ार है…</string>
+  <string name="pin_reset_qr_description">कोड %1$s के लिए PIN रीसेट पेज खोलने वाला QR कोड</string>
+  <string name="pin_reset_failed_unpaired">यह टीवी पेयर नहीं है, या सर्वर अब इसे नहीं पहचानता, इसलिए यह रीसेट नहीं मांग सकता. टीवी की सिस्टम सेटिंग में ऐप का डेटा साफ़ करने पर PIN हट जाता है.</string>
+  <string name="pin_reset_failed_network">सर्वर तक नहीं पहुंचा जा सका. कनेक्शन जांचकर फिर कोशिश करें. आपका PIN नहीं बदला है.</string>
+  <string name="pin_reset_failed_rate_limited">सर्वर ने रुकने को कहा. कुछ मिनट बाद फिर कोशिश करें.</string>
+  <string name="pin_reset_failed_server">सर्वर में समस्या आई. बाद में फिर कोशिश करें.</string>
+  <string name="pin_reset_failed_expired">किसी के पुष्टि करने से पहले कोड समाप्त हो गया. आपका PIN नहीं बदला है.</string>
+  <string name="settings_pin">PIN लॉक</string>
+  <string name="settings_pin_helper">ऐप खुलने या वापस आने पर PIN मांगें.</string>
+  <string name="settings_pin_on">चालू</string>
+  <string name="settings_pin_change">PIN बदलें</string>
+  <string name="settings_pin_turn_off">PIN बंद करें</string>
+  <string name="goal_screen_time">स्क्रीन समय</string>
+  <string name="goal_progress">%2$s में से %1$s</string>
+  <string name="goal_on_track">सीमा के अंदर</string>
+  <string name="goal_near_limit">सीमा के पास</string>
+  <string name="goal_exceeded">सीमा से ऊपर</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">चुनें</string>
+  <string name="key_class_back">वापस</string>
+  <string name="key_class_home">होम</string>
+  <string name="key_class_media">मीडिया</string>
+  <string name="key_class_volume">आवाज़</string>
+  <string name="key_class_other">अन्य</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">आखिरी सिंक: %1$s</string>
+  <string name="sync_last_failed">%1$s की आखिरी कोशिश विफल रही: %2$s</string>
+  <string name="sync_never">अभी तक सिंक नहीं हुआ</string>
+  <string name="sync_next">अगला सिंक: %1$s</string>
+  <string name="sync_next_unknown">अगला सिंक: नेटवर्क का इंतज़ार</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d पंक्ति अपलोड के इंतज़ार में</item>
+    <item quantity="other">%1$d पंक्तियां अपलोड के इंतज़ार में</item>
+  </plurals>
+  <string name="sync_now">अभी सिंक करें</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">सेटअप</string>
+  <string name="setup_body">StreamTrack TV को तीन अनुमतियां चाहिए. हर एक टीवी की अपनी सेटिंग स्क्रीन खोलती है. काम पूरा होने पर यहां वापस आएं.</string>
+  <string name="setup_usage_title">उपयोग की पहुंच</string>
+  <string name="setup_usage_body">ऐप को यह पढ़ने देता है कि हर ऐप कितनी देर फ़ोरग्राउंड में रहा, और स्क्रीन कब चालू थी.</string>
+  <string name="setup_accessibility_title">रिमोट काउंटर</string>
+  <string name="setup_accessibility_body">एक एक्सेसिबिलिटी सेवा जो रिमोट प्रेस को वर्ग के अनुसार गिनती है. यह स्क्रीन या आपके टाइप किए को नहीं पढ़ सकती.</string>
+  <string name="setup_battery_title">बैटरी ऑप्टिमाइज़ेशन</string>
+  <string name="setup_battery_body">टीवी के स्टैंडबाय में रहने पर भी हर घंटे का सिंक चलता रखता है.</string>
+  <string name="setup_done">हो गया</string>
+  <string name="setup_needed">ज़रूरी</string>
+  <string name="setup_open">सेटिंग खोलें</string>
+  <string name="setup_manual">इस टीवी में इसके लिए सेटिंग स्क्रीन नहीं है. नीचे दिया कमांड adb वाले कंप्यूटर से चलाएं, फिर यहां वापस आएं:</string>
+  <string name="setup_qr_hint">कमांड कॉपी करने के लिए फ़ोन से QR कोड स्कैन करें, फिर उसे टर्मिनल में पेस्ट करें.</string>
+  <string name="setup_qr_description">adb कमांड वाला QR कोड</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">गोपनीयता</string>
+  <string name="privacy_collected_title">क्या इकट्ठा होता है</string>
+  <string name="privacy_collected_1">हर ऐप और घंटे के हिसाब से फ़ोरग्राउंड समय, ऐप के नाम के साथ</string>
+  <string name="privacy_collected_2">हर घंटे का स्क्रीन चालू रहने का समय</string>
+  <string name="privacy_collected_3">हर घंटे और कुंजी वर्ग के हिसाब से रिमोट प्रेस की संख्या</string>
+  <string name="privacy_collected_4">टीवी का टाइम ज़ोन</string>
+  <string name="privacy_collected_5">सुरक्षा घटनाएं: ऐप कब खुला, गलत PIN की कोशिशें और PIN बदलाव, समय के साथ</string>
+  <string name="privacy_never_title">कभी इकट्ठा नहीं होता</string>
+  <string name="privacy_never_1">वर्ग के अलावा कौन सी कुंजी दबाई गई</string>
+  <string name="privacy_never_2">आपका टाइप किया टेक्स्ट, पासवर्ड या खोज</string>
+  <string name="privacy_never_3">स्क्रीन की सामग्री, स्क्रीनशॉट या विंडो के शीर्षक</string>
+  <string name="privacy_never_4">ऐप के अंदर आप क्या देखते हैं: शीर्षक, चैनल या URL</string>
+  <string name="privacy_never_5">लोकेशन, माइक्रोफ़ोन, कैमरा, संपर्क या खाते</string>
+  <string name="privacy_never_6">विज्ञापन ID या तीसरे पक्ष के लिए कोई भी डेटा</string>
+  <string name="privacy_never_7">आपका PIN या लॉक स्क्रीन पर टाइप किया कोई भी अंक</string>
+  <string name="privacy_payload_title">अगला अपलोड</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">अगला सिंक आपके सर्वर को यही JSON भेजेगा, %1$d पंक्ति. समय की मोहर भेजते समय लगती है.</item>
+    <item quantity="other">अगला सिंक आपके सर्वर को यही JSON भेजेगा, %1$d पंक्तियां. समय की मोहर भेजते समय लगती है.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">सर्वर ने %1$d पंक्ति खुद अस्वीकार की. उसे अलग रखा गया है और उसका मान बदलने पर ही दोबारा भेजा जाएगा.</item>
+    <item quantity="other">सर्वर ने %1$d पंक्तियां एक-एक करके अस्वीकार कीं. उन्हें अलग रखा गया है और उनके मान बदलने पर ही दोबारा भेजा जाएगा.</item>
+  </plurals>
+  <string name="privacy_payload_empty">अपलोड के लिए कुछ भी इंतज़ार में नहीं है.</string>
+  <string name="privacy_events_title">इंतज़ार में सुरक्षा घटनाएं</string>
+  <string name="privacy_events_empty">अपलोड के इंतज़ार में कोई सुरक्षा घटना नहीं है.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d सुरक्षा घटना इंतज़ार में है. सर्वर को ठीक यही मिलेगा:</item>
+    <item quantity="other">%1$d सुरक्षा घटनाएं इंतज़ार में हैं. सर्वर को ठीक यही मिलेगा:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">सेटिंग</string>
+  <string name="settings_interval">सिंक अंतराल</string>
+  <string name="settings_interval_helper">टीवी कितनी बार अपलोड करता है. बदलने के लिए दबाएं.</string>
+  <string name="settings_screen_limit">रोज़ की स्क्रीन समय सीमा</string>
+  <string name="settings_off">बंद</string>
+  <string name="settings_theme">थीम</string>
+  <string name="settings_theme_dark">गहरा</string>
+  <string name="settings_theme_light">हल्का</string>
+  <string name="settings_language">भाषा</string>
+  <string name="settings_language_system">सिस्टम डिफ़ॉल्ट</string>
+  <string name="settings_server">सर्वर</string>
+  <string name="settings_server_helper">सर्वर बदलने पर यह टीवी अनपेयर हो जाता है.</string>
+  <string name="settings_apps">ऐप</string>
+  <string name="settings_apps_helper">ऐप को ट्रैकिंग से बाहर रखें या हर ऐप की रोज़ की सीमा तय करें.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d बाहर</item>
+    <item quantity="other">%1$d बाहर</item>
+  </plurals>
+  <string name="settings_unpair">इस टीवी को अनपेयर करें</string>
+  <string name="settings_unpair_helper">सिंक बंद करता है. स्थानीय डेटा टीवी पर रहता है.</string>
+  <string name="settings_delete">स्थानीय डेटा हटाएं</string>
+  <string name="settings_delete_helper">इस टीवी पर सहेजे सभी घंटे हटा देता है. आपके सर्वर पर पहले से मौजूद डेटा वहीं रहता है.</string>
+  <string name="settings_demo">डेमो सप्ताह लोड करें</string>
+  <string name="settings_demo_helper">सिर्फ़ डीबग बिल्ड: स्थानीय डेटा को बनाए गए एक सप्ताह से बदल देता है.</string>
+  <string name="settings_run">चलाएं</string>
+  <string name="confirm_unpair_title">इस टीवी को अनपेयर करें?</string>
+  <string name="confirm_unpair_body">टीवी सिंक करना बंद कर देगा और पेयरिंग स्क्रीन दिखाएगा. दोबारा पेयर करने के लिए आपको अपने सर्वर से नया कोड चाहिए होगा.</string>
+  <string name="confirm_delete_title">स्थानीय डेटा हटाएं?</string>
+  <string name="confirm_delete_body">इस टीवी पर सहेजे सभी उपयोग के घंटे, कुंजी की गिनती और ऐप के नाम हटा दिए जाएंगे. इसे वापस नहीं किया जा सकता.</string>
+  <string name="confirm_server_title">सर्वर बदलें?</string>
+  <string name="confirm_server_body">यह टीवी %1$s से अनपेयर हो जाएगा.</string>
+  <string name="confirm_yes">पुष्टि करें</string>
+  <string name="confirm_cancel">रद्द करें</string>
+  <string name="apps_title">ऐप</string>
+  <string name="apps_body">बाहर रखे गए ऐप कभी दर्ज या अपलोड नहीं होते, और इस टीवी पर उनके सहेजे घंटे हटा दिए जाते हैं.</string>
+  <string name="apps_tracked">ट्रैक हो रहे</string>
+  <string name="apps_excluded">बाहर रखे गए</string>
+  <string name="apps_limit">सीमा: %1$s</string>
+  <string name="apps_empty">अभी तक कोई ऐप नहीं दिखा.</string>
+  <string name="back">वापस</string>
+  <string name="settings_on">चालू</string>
+  <string name="settings_weekend_value">सप्ताहांत का मान</string>
+  <string name="settings_bedtime">सोने का समय</string>
+  <string name="settings_bedtime_helper">इस अवधि में टीवी चालू रहने पर याद दिलाता है. शुरू और अंत का समय तय करने के लिए दबाएं.</string>
+  <string name="settings_bedtime_value">%1$s से %2$s</string>
+  <string name="settings_reminders">रिमाइंडर</string>
+  <string name="settings_reminders_helper">सीमा के 80%% और 100%% पर और सोने के समय एक बैनर दिखता है. बंद करने पर भी सीमाएं चालू रहती हैं.</string>
+  <string name="entry_minutes_helper">1 से 1440 तक मिनट टाइप करें, फिर सही का निशान दबाएं.</string>
+  <string name="entry_clock_helper">समय HHMM रूप में टाइप करें, जैसे 2230, फिर सही का निशान दबाएं.</string>
+  <string name="entry_error_minutes">1 से 1440 मिनट डालें. पुराना मान बना रहेगा.</string>
+  <string name="entry_error_clock">0000 से 2359 के बीच का समय डालें. पुराना मान बना रहेगा.</string>
+  <string name="entry_remove">हटाएं</string>
+  <string name="settings_screen_limit_weekend">स्क्रीन समय सीमा, सप्ताहांत</string>
+  <string name="settings_weekend_value_set">सप्ताहांत: %1$s</string>
+  <string name="entry_app_limit">%1$s की सीमा</string>
+  <string name="entry_app_limit_weekend">%1$s की सीमा, सप्ताहांत</string>
+  <string name="entry_bedtime_start">सोने का समय शुरू</string>
+  <string name="entry_bedtime_end">सोने का समय खत्म</string>
+
+  <!-- About -->
+  <string name="about_title">परिचय</string>
+  <string name="about_version">संस्करण %1$s (%2$d)</string>
+  <string name="about_body">Android TV के लिए ओपन-सोर्स उपयोग विश्लेषण. आपका डेटा सिर्फ़ उसी सर्वर पर जाता है जिससे आप पेयर करते हैं.</string>
+  <string name="about_license">MIT लाइसेंस के तहत जारी.</string>
+  <string name="about_fonts">फ़ॉन्ट: Inter और Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">StreamTrack आपका डेटा कहां रखे?</string>
+  <string name="storage_body">आप इसे बाद में सेटिंग में बदल सकते हैं.</string>
+  <string name="storage_local">सिर्फ़ इस टीवी पर रखें</string>
+  <string name="storage_local_body">उपयोग इसी टीवी पर रहता है और कुछ भेजा नहीं जाता. 365 दिन से पुराना डेटा हटा दिया जाता है. आप सर्वर बाद में जोड़ सकते हैं.</string>
+  <string name="storage_server">मेरे सर्वर पर भेजें</string>
+  <string name="storage_server_body">टीवी हर घंटे के कुल आंकड़े आपके बनाए सर्वर पर अपलोड करता है. अगले चरण में आप टीवी को उससे पेयर करते हैं.</string>
+  <string name="settings_connect">सर्वर से कनेक्ट करें</string>
+  <string name="settings_connect_helper">इस टीवी का डेटा आपके बनाए सर्वर पर अपलोड करें, फिर टीवी को उससे पेयर करें.</string>
+</resources>

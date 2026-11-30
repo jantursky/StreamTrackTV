@@ -50,3 +50,17 @@ class FormatTest {
         assertEquals("Di. 21:00", formatDayHour(tuesday, 21, Locale.GERMANY))
     }
 }
+
+class AppLocaleTest {
+    @Test
+    fun `dates follow the first device language the app ships`() {
+        assertEquals(Locale.forLanguageTag("sk-SK"), appLocale(listOf(Locale.forLanguageTag("sk-SK"), Locale.forLanguageTag("en-US"))))
+        assertEquals(Locale.forLanguageTag("en-GB"), appLocale(listOf(Locale.forLanguageTag("en-GB"))))
+    }
+
+    @Test
+    fun `an unsupported device language falls back to US English`() {
+        assertEquals(Locale.US, appLocale(listOf(Locale.forLanguageTag("ka-GE"))))
+        assertEquals(Locale.US, appLocale(emptyList()))
+    }
+}

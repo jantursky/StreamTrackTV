@@ -43,6 +43,7 @@ import com.jantursky.streamtracktv.core.insights.PeriodUnit
 import com.jantursky.streamtracktv.core.insights.QuickPeriod
 import com.jantursky.streamtracktv.ui.R
 import com.jantursky.streamtracktv.ui.UiGraph
+import com.jantursky.streamtracktv.ui.appLocale
 import com.jantursky.streamtracktv.ui.components.AppIcon
 import com.jantursky.streamtracktv.ui.components.Caption
 import com.jantursky.streamtracktv.ui.components.FocusSurface
@@ -220,7 +221,7 @@ private fun nextLabel(unit: PeriodUnit?): Int =
 
 @Composable
 private fun rangeLabel(history: HistoryModel): String {
-    val format = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
+    val format = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(appLocale())
     return if (history.from == history.to) {
         history.to.format(format)
     } else {
@@ -303,7 +304,7 @@ private fun formatDelta(delta: Delta, format: (Long) -> String): String {
 @Composable
 private fun HighlightsCard(highlights: Highlights) {
     val palette = LocalPalette.current
-    val dateFormat = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
+    val dateFormat = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(appLocale())
     FocusSurface(onClick = null, modifier = Modifier.fillMaxWidth().testTag(HISTORY_HIGHLIGHTS_TAG)) {
         SectionTitle(stringResource(R.string.history_highlights))
         val rows =
@@ -335,7 +336,7 @@ private fun DaysHeader() {
 @Composable
 private fun DayRow(point: HistoryPoint, actions: HistoryActions) {
     val palette = LocalPalette.current
-    val date = point.day.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM))
+    val date = point.day.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(appLocale()))
     val description =
         stringResource(R.string.history_day_row, date, formatDuration(point.screenOnMs), formatDuration(point.foregroundMs))
     FocusSurface(

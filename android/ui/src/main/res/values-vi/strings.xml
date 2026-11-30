@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Hôm nay</string>
+  <string name="nav_history">Lịch sử</string>
+  <string name="nav_setup">Thiết lập</string>
+  <string name="nav_privacy">Quyền riêng tư</string>
+  <string name="nav_settings">Cài đặt</string>
+  <string name="nav_about">Giới thiệu</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Kết nối với máy chủ của bạn</string>
+  <string name="pair_server_body">Nhập địa chỉ ứng dụng web StreamTrack TV của bạn, ví dụ stats.example.com. Nhấn nút giữa trên ô nhập để mở bàn phím.</string>
+  <string name="pair_server_label">Địa chỉ máy chủ</string>
+  <string name="pair_server_invalid">Đây không phải là địa chỉ máy chủ hợp lệ.</string>
+  <string name="pair_server_invalid_https">Hãy dùng địa chỉ bắt đầu bằng https://.</string>
+  <string name="pair_continue">Tiếp tục</string>
+  <string name="pair_code_title">Ghép nối TV này</string>
+  <string name="pair_code_body">Quét mã QR bằng điện thoại, hoặc mở %1$s và nhập mã này:</string>
+  <string name="pair_code_expires">Mã hết hạn sau %1$s. Mã mới sẽ tự xuất hiện.</string>
+  <string name="pair_code_waiting">Đang chờ xác nhận…</string>
+  <string name="pair_requesting">Đang xin mã từ máy chủ…</string>
+  <string name="pair_qr_description">Mã QR mở trang ghép nối cho mã %1$s</string>
+  <string name="pair_change_server">Đổi máy chủ</string>
+  <string name="pair_retry">Thử lại</string>
+  <string name="pair_failed_network">Không thể kết nối tới máy chủ. Hãy kiểm tra địa chỉ và mạng của TV.</string>
+  <string name="pair_failed_rate_limited">Máy chủ yêu cầu chậm lại. Hãy thử lại sau một phút.</string>
+  <string name="pair_failed_server">Máy chủ gặp sự cố. Hãy thử lại sau.</string>
+  <string name="pair_failed_expired">Suốt một giờ không có ai xác nhận mã, nên TV đã ngừng xin mã mới. Hãy bắt đầu lại khi bạn sẵn sàng.</string>
+  <string name="pair_failed_rejected">Máy chủ đã từ chối yêu cầu. Đây có phải là máy chủ StreamTrack TV không?</string>
+
+  <!-- Today -->
+  <string name="today_title">Hôm nay</string>
+  <string name="today_screen_time">Thời gian màn hình</string>
+  <string name="today_key_presses">Lượt bấm điều khiển</string>
+  <string name="today_sync">Đồng bộ</string>
+  <string name="today_top_apps">Ứng dụng dùng nhiều nhất</string>
+  <string name="today_no_apps">Hôm nay chưa ghi nhận thời gian ứng dụng nào.</string>
+  <string name="today_by_hour">Giờ hoạt động</string>
+  <string name="today_no_windows">Chưa có giờ hoạt động.</string>
+  <string name="today_windows">Hoạt động: %1$s</string>
+  <string name="today_goals">Giới hạn hằng ngày</string>
+  <string name="today_no_goals">Chưa đặt giới hạn. Hãy thêm trong Cài đặt.</string>
+  <string name="today_insights">Tuần này</string>
+  <string name="today_no_insights">Tuần này không có phiên dài và không có TV nào bị để bật.</string>
+  <plurals name="today_binge">
+    <item quantity="other">%1$s trong %2$d giờ liên tục, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="other">Màn hình bật nhưng không dùng điều khiển trong %1$d giờ, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="other">Thiết lập chưa xong: còn %1$d bước chưa làm. Hãy mở Thiết lập.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="other">%1$d phần trăm</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Màn hình bật %1$s, hoạt động %2$s</string>
+  <string name="a11y_hourly_none">Màn hình bật %1$s, không có giờ hoạt động</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Lịch sử</string>
+  <string name="history_range_day">Ngày</string>
+  <string name="history_range_week">7 ngày</string>
+  <string name="history_range_month">30 ngày</string>
+  <string name="history_previous">Ngày trước</string>
+  <string name="history_next">Ngày sau</string>
+  <string name="history_today">Hôm nay</string>
+  <string name="history_foreground">Thời gian ứng dụng</string>
+  <string name="history_by_hour">Theo giờ</string>
+  <string name="history_by_day">Theo ngày</string>
+  <string name="history_legend">Màn hình bật · thời gian ứng dụng</string>
+  <string name="history_apps">Ứng dụng</string>
+  <string name="history_filter_hint">Chọn một ứng dụng để chỉ xem thời gian của nó.</string>
+  <string name="history_filtered">Chỉ hiển thị %1$s</string>
+  <string name="history_clear_filter">Hiện tất cả ứng dụng</string>
+  <string name="history_keys">Lượt bấm điều khiển theo phím</string>
+  <string name="history_no_keys">Không có lượt bấm điều khiển nào trong khoảng này.</string>
+  <string name="history_empty">Không có gì được ghi nhận trong khoảng này. Hãy chuyển sang ngày khác.</string>
+  <string name="history_yesterday">Hôm qua</string>
+  <string name="history_this_week">Tuần này</string>
+  <string name="history_last_week">Tuần trước</string>
+  <string name="history_this_month">Tháng này</string>
+  <string name="history_last_month">Tháng trước</string>
+  <string name="history_previous_week">Tuần trước đó</string>
+  <string name="history_next_week">Tuần sau</string>
+  <string name="history_previous_month">Tháng trước đó</string>
+  <string name="history_next_month">Tháng sau</string>
+  <string name="history_compare_title">So với giai đoạn trước</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Điểm nổi bật</string>
+  <string name="history_daily_average">Trung bình mỗi ngày</string>
+  <string name="history_busiest_day">Ngày dùng nhiều nhất</string>
+  <string name="history_peak_hour">Giờ cao điểm</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Các ngày</string>
+  <string name="history_days_hint">Chọn một ngày để mở.</string>
+  <string name="history_day_row">%1$s: màn hình %2$s, ứng dụng %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Nhập mã PIN của bạn</string>
+  <string name="pin_lock_hint">StreamTrack TV đang bị khóa.</string>
+  <string name="pin_wrong">Sai mã PIN. Hãy thử lại.</string>
+  <string name="pin_wait">Thử quá nhiều lần. Hãy thử lại sau %1$s.</string>
+  <string name="pin_too_short">Hãy dùng từ 4 đến 8 chữ số.</string>
+  <string name="pin_mismatch">Hai mã PIN không khớp. Hãy bắt đầu lại.</string>
+  <string name="pin_forgot">Quên mã PIN</string>
+  <string name="pin_flow_current">Nhập mã PIN hiện tại</string>
+  <string name="pin_flow_new">Chọn mã PIN mới</string>
+  <string name="pin_flow_repeat">Nhập lại mã PIN mới</string>
+  <string name="pin_flow_hint">4 đến 8 chữ số. Dùng bàn phím số hoặc các phím số trên điều khiển.</string>
+  <string name="pin_reset_title">Đặt lại mã PIN</string>
+  <string name="pin_reset_requesting">Đang xin mã từ máy chủ…</string>
+  <string name="pin_reset_body">Quét mã QR bằng điện thoại, hoặc mở trang đặt lại trên trang StreamTrack TV của bạn và nhập mã. Đăng nhập bằng tài khoản đã ghép nối với TV này.</string>
+  <string name="pin_reset_waiting">Đang chờ xác nhận…</string>
+  <string name="pin_reset_qr_description">Mã QR mở trang đặt lại PIN cho mã %1$s</string>
+  <string name="pin_reset_failed_unpaired">TV này chưa được ghép nối, hoặc máy chủ không còn nhận ra nó, nên không thể yêu cầu đặt lại. Xóa dữ liệu của ứng dụng trong cài đặt hệ thống của TV sẽ gỡ mã PIN.</string>
+  <string name="pin_reset_failed_network">Không thể kết nối tới máy chủ. Hãy kiểm tra kết nối rồi thử lại. Mã PIN của bạn không đổi.</string>
+  <string name="pin_reset_failed_rate_limited">Máy chủ yêu cầu chậm lại. Hãy thử lại sau vài phút.</string>
+  <string name="pin_reset_failed_server">Máy chủ gặp sự cố. Hãy thử lại sau.</string>
+  <string name="pin_reset_failed_expired">Mã đã hết hạn trước khi có ai xác nhận. Mã PIN của bạn không đổi.</string>
+  <string name="settings_pin">Khóa PIN</string>
+  <string name="settings_pin_helper">Hỏi mã PIN khi ứng dụng mở hoặc quay lại.</string>
+  <string name="settings_pin_on">Bật</string>
+  <string name="settings_pin_change">Đổi mã PIN</string>
+  <string name="settings_pin_turn_off">Tắt mã PIN</string>
+  <string name="goal_screen_time">Thời gian màn hình</string>
+  <string name="goal_progress">%1$s trên %2$s</string>
+  <string name="goal_on_track">Trong giới hạn</string>
+  <string name="goal_near_limit">Gần giới hạn</string>
+  <string name="goal_exceeded">Vượt giới hạn</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Chọn</string>
+  <string name="key_class_back">Quay lại</string>
+  <string name="key_class_home">Màn hình chính</string>
+  <string name="key_class_media">Phương tiện</string>
+  <string name="key_class_volume">Âm lượng</string>
+  <string name="key_class_other">Khác</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Đồng bộ gần nhất: %1$s</string>
+  <string name="sync_last_failed">Lần thử %1$s gần nhất thất bại: %2$s</string>
+  <string name="sync_never">Chưa đồng bộ</string>
+  <string name="sync_next">Đồng bộ tiếp theo: %1$s</string>
+  <string name="sync_next_unknown">Đồng bộ tiếp theo: đang chờ mạng</string>
+  <plurals name="sync_pending">
+    <item quantity="other">%1$d dòng đang chờ tải lên</item>
+  </plurals>
+  <string name="sync_now">Đồng bộ ngay</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Thiết lập</string>
+  <string name="setup_body">StreamTrack TV cần ba quyền. Mỗi quyền mở màn hình cài đặt riêng của TV; hãy quay lại đây khi xong.</string>
+  <string name="setup_usage_title">Quyền truy cập mức sử dụng</string>
+  <string name="setup_usage_body">Cho phép ứng dụng đọc thời gian mỗi ứng dụng chạy ở nền trước và thời điểm màn hình bật.</string>
+  <string name="setup_accessibility_title">Bộ đếm điều khiển</string>
+  <string name="setup_accessibility_body">Một dịch vụ trợ năng đếm lượt bấm điều khiển theo nhóm. Nó không thể đọc màn hình hay nội dung bạn nhập.</string>
+  <string name="setup_battery_title">Tối ưu hóa pin</string>
+  <string name="setup_battery_body">Giữ việc đồng bộ mỗi giờ chạy khi TV ở chế độ chờ.</string>
+  <string name="setup_done">Xong</string>
+  <string name="setup_needed">Cần thiết</string>
+  <string name="setup_open">Mở cài đặt</string>
+  <string name="setup_manual">TV này không có màn hình cài đặt cho mục này. Hãy chạy lệnh bên dưới từ máy tính có adb, rồi quay lại đây:</string>
+  <string name="setup_qr_hint">Quét mã QR bằng điện thoại để sao chép lệnh, rồi dán vào terminal.</string>
+  <string name="setup_qr_description">Mã QR chứa lệnh adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Quyền riêng tư</string>
+  <string name="privacy_collected_title">Dữ liệu được thu thập</string>
+  <string name="privacy_collected_1">Thời gian ở nền trước theo từng ứng dụng và giờ, kèm tên ứng dụng</string>
+  <string name="privacy_collected_2">Thời gian bật màn hình theo giờ</string>
+  <string name="privacy_collected_3">Số lượt bấm điều khiển theo giờ và nhóm phím</string>
+  <string name="privacy_collected_4">Múi giờ của TV</string>
+  <string name="privacy_collected_5">Sự kiện bảo mật: lúc mở ứng dụng, lần nhập sai PIN và thay đổi PIN, kèm thời gian</string>
+  <string name="privacy_never_title">Không bao giờ thu thập</string>
+  <string name="privacy_never_1">Phím cụ thể nào được bấm, ngoài nhóm của nó</string>
+  <string name="privacy_never_2">Văn bản bạn nhập, mật khẩu hoặc từ khóa tìm kiếm</string>
+  <string name="privacy_never_3">Nội dung màn hình, ảnh chụp màn hình hoặc tiêu đề cửa sổ</string>
+  <string name="privacy_never_4">Nội dung bạn xem trong ứng dụng: tiêu đề, kênh hoặc URL</string>
+  <string name="privacy_never_5">Vị trí, micrô, camera, danh bạ hoặc tài khoản</string>
+  <string name="privacy_never_6">ID quảng cáo hoặc bất kỳ dữ liệu nào cho bên thứ ba</string>
+  <string name="privacy_never_7">Mã PIN của bạn hoặc bất kỳ chữ số nào bạn nhập trên màn hình khóa</string>
+  <string name="privacy_payload_title">Lần tải lên tiếp theo</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="other">Đây là đúng JSON mà lần đồng bộ tiếp theo gửi tới máy chủ của bạn, %1$d dòng. Dấu thời gian được đặt khi gửi.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="other">Máy chủ đã từ chối riêng %1$d dòng. Các dòng này được để riêng và chỉ gửi lại nếu giá trị thay đổi.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Không có gì đang chờ tải lên.</string>
+  <string name="privacy_events_title">Sự kiện bảo mật đang chờ</string>
+  <string name="privacy_events_empty">Không có sự kiện bảo mật nào đang chờ tải lên.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="other">Có %1$d sự kiện bảo mật đang chờ. Đây chính xác là những gì máy chủ sẽ nhận:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Cài đặt</string>
+  <string name="settings_interval">Chu kỳ đồng bộ</string>
+  <string name="settings_interval_helper">Tần suất TV tải lên. Nhấn để thay đổi.</string>
+  <string name="settings_screen_limit">Giới hạn thời gian màn hình mỗi ngày</string>
+  <string name="settings_off">Tắt</string>
+  <string name="settings_theme">Giao diện</string>
+  <string name="settings_theme_dark">Tối</string>
+  <string name="settings_theme_light">Sáng</string>
+  <string name="settings_language">Ngôn ngữ</string>
+  <string name="settings_language_system">Mặc định hệ thống</string>
+  <string name="settings_server">Máy chủ</string>
+  <string name="settings_server_helper">Đổi máy chủ sẽ hủy ghép nối TV này.</string>
+  <string name="settings_apps">Ứng dụng</string>
+  <string name="settings_apps_helper">Loại ứng dụng khỏi việc theo dõi hoặc đặt giới hạn mỗi ngày cho từng ứng dụng.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="other">%1$d bị loại</item>
+  </plurals>
+  <string name="settings_unpair">Hủy ghép nối TV này</string>
+  <string name="settings_unpair_helper">Dừng đồng bộ. Dữ liệu cục bộ vẫn ở trên TV.</string>
+  <string name="settings_delete">Xóa dữ liệu cục bộ</string>
+  <string name="settings_delete_helper">Xóa mọi giờ đã lưu trên TV này. Dữ liệu đã có trên máy chủ của bạn vẫn còn đó.</string>
+  <string name="settings_demo">Tải tuần demo</string>
+  <string name="settings_demo_helper">Chỉ bản gỡ lỗi: thay dữ liệu cục bộ bằng một tuần dữ liệu được tạo.</string>
+  <string name="settings_run">Chạy</string>
+  <string name="confirm_unpair_title">Hủy ghép nối TV này?</string>
+  <string name="confirm_unpair_body">TV ngừng đồng bộ và hiển thị màn hình ghép nối. Để ghép nối lại, bạn cần một mã mới từ máy chủ của mình.</string>
+  <string name="confirm_delete_title">Xóa dữ liệu cục bộ?</string>
+  <string name="confirm_delete_body">Mọi giờ sử dụng, số lần bấm phím và tên ứng dụng lưu trên TV này sẽ bị xóa. Không thể hoàn tác.</string>
+  <string name="confirm_server_title">Đổi máy chủ?</string>
+  <string name="confirm_server_body">TV này sẽ bị hủy ghép nối với %1$s.</string>
+  <string name="confirm_yes">Xác nhận</string>
+  <string name="confirm_cancel">Hủy</string>
+  <string name="apps_title">Ứng dụng</string>
+  <string name="apps_body">Ứng dụng bị loại sẽ không bao giờ được ghi nhận hay tải lên, và các giờ đã lưu của chúng trên TV này sẽ bị xóa.</string>
+  <string name="apps_tracked">Đang theo dõi</string>
+  <string name="apps_excluded">Bị loại</string>
+  <string name="apps_limit">Giới hạn: %1$s</string>
+  <string name="apps_empty">Chưa thấy ứng dụng nào.</string>
+  <string name="back">Quay lại</string>
+  <string name="settings_on">Bật</string>
+  <string name="settings_weekend_value">Giá trị cuối tuần</string>
+  <string name="settings_bedtime">Giờ đi ngủ</string>
+  <string name="settings_bedtime_helper">Nhắc nhở khi TV bật trong khung giờ này. Nhấn để đặt giờ bắt đầu và kết thúc.</string>
+  <string name="settings_bedtime_value">%1$s đến %2$s</string>
+  <string name="settings_reminders">Nhắc nhở</string>
+  <string name="settings_reminders_helper">Một biểu ngữ ở mức 80%% và 100%% của giới hạn, và vào giờ đi ngủ. Giới hạn vẫn bật khi tắt mục này.</string>
+  <string name="entry_minutes_helper">Nhập số phút từ 1 đến 1440, rồi nhấn dấu tích.</string>
+  <string name="entry_clock_helper">Nhập giờ theo dạng HHMM, ví dụ 2230, rồi nhấn dấu tích.</string>
+  <string name="entry_error_minutes">Hãy nhập từ 1 đến 1440 phút. Giá trị cũ được giữ nguyên.</string>
+  <string name="entry_error_clock">Hãy nhập giờ từ 0000 đến 2359. Giá trị cũ được giữ nguyên.</string>
+  <string name="entry_remove">Xóa</string>
+  <string name="settings_screen_limit_weekend">Giới hạn thời gian màn hình, cuối tuần</string>
+  <string name="settings_weekend_value_set">Cuối tuần: %1$s</string>
+  <string name="entry_app_limit">Giới hạn %1$s</string>
+  <string name="entry_app_limit_weekend">Giới hạn %1$s, cuối tuần</string>
+  <string name="entry_bedtime_start">Giờ đi ngủ bắt đầu</string>
+  <string name="entry_bedtime_end">Giờ đi ngủ kết thúc</string>
+
+  <!-- About -->
+  <string name="about_title">Giới thiệu</string>
+  <string name="about_version">Phiên bản %1$s (%2$d)</string>
+  <string name="about_body">Phân tích mức sử dụng mã nguồn mở cho Android TV. Dữ liệu của bạn chỉ đi tới máy chủ mà bạn ghép nối.</string>
+  <string name="about_license">Phát hành theo Giấy phép MIT.</string>
+  <string name="about_fonts">Phông chữ: Inter và Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">StreamTrack nên lưu dữ liệu của bạn ở đâu?</string>
+  <string name="storage_body">Bạn có thể đổi lại trong Cài đặt.</string>
+  <string name="storage_local">Chỉ giữ trên TV này</string>
+  <string name="storage_local_body">Mức sử dụng ở lại trên TV này và không gửi gì cả. Dữ liệu cũ hơn 365 ngày sẽ bị xóa. Bạn có thể kết nối máy chủ sau.</string>
+  <string name="storage_server">Gửi tới máy chủ của tôi</string>
+  <string name="storage_server_body">TV tải tổng số theo giờ lên máy chủ bạn đã thiết lập. Tiếp theo bạn ghép nối TV với máy chủ đó.</string>
+  <string name="settings_connect">Kết nối với máy chủ</string>
+  <string name="settings_connect_helper">Tải dữ liệu của TV này lên máy chủ bạn đã thiết lập, rồi ghép nối TV với máy chủ đó.</string>
+</resources>

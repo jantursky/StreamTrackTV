@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Danes</string>
+  <string name="nav_history">Zgodovina</string>
+  <string name="nav_setup">Nastavitev</string>
+  <string name="nav_privacy">Zasebnost</string>
+  <string name="nav_settings">Nastavitve</string>
+  <string name="nav_about">O aplikaciji</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Povezava s strežnikom</string>
+  <string name="pair_server_body">Vnesite naslov spletne aplikacije StreamTrack TV, na primer stats.example.com. Pritisnite sredinsko tipko na polju, da odprete tipkovnico.</string>
+  <string name="pair_server_label">Naslov strežnika</string>
+  <string name="pair_server_invalid">To ni veljaven naslov strežnika.</string>
+  <string name="pair_server_invalid_https">Uporabite naslov https://.</string>
+  <string name="pair_continue">Naprej</string>
+  <string name="pair_code_title">Seznanite ta televizor</string>
+  <string name="pair_code_body">Skenirajte kodo s telefonom ali odprite %1$s in vnesite to kodo:</string>
+  <string name="pair_code_expires">Koda poteče čez %1$s. Nova se prikaže samodejno.</string>
+  <string name="pair_code_waiting">Čakanje na potrditev…</string>
+  <string name="pair_requesting">Zahtevanje kode od strežnika…</string>
+  <string name="pair_qr_description">Koda QR, ki odpre stran za seznanitev za kodo %1$s</string>
+  <string name="pair_change_server">Zamenjaj strežnik</string>
+  <string name="pair_retry">Poskusi znova</string>
+  <string name="pair_failed_network">Strežnik ni dosegljiv. Preverite naslov in omrežje televizorja.</string>
+  <string name="pair_failed_rate_limited">Strežnik je zahteval upočasnitev. Poskusite znova čez minuto.</string>
+  <string name="pair_failed_server">Strežnik ima težavo. Poskusite znova pozneje.</string>
+  <string name="pair_failed_expired">Nihče ni potrdil kode eno uro, zato televizor ne zahteva več novih. Začnite znova, ko boste pripravljeni.</string>
+  <string name="pair_failed_rejected">Strežnik je zavrnil zahtevo. Je to strežnik StreamTrack TV?</string>
+
+  <!-- Today -->
+  <string name="today_title">Danes</string>
+  <string name="today_screen_time">Čas pred zaslonom</string>
+  <string name="today_key_presses">Pritiski na daljinca</string>
+  <string name="today_sync">Sinhronizacija</string>
+  <string name="today_top_apps">Najpogostejše aplikacije</string>
+  <string name="today_no_apps">Danes še ni zabeleženega časa v aplikacijah.</string>
+  <string name="today_by_hour">Aktivne ure</string>
+  <string name="today_no_windows">Še ni aktivnih ur.</string>
+  <string name="today_windows">Aktivno: %1$s</string>
+  <string name="today_goals">Dnevne omejitve</string>
+  <string name="today_no_goals">Ni nastavljenih omejitev. Dodajte jih v Nastavitvah.</string>
+  <string name="today_insights">Ta teden</string>
+  <string name="today_no_insights">Ta teden ni bilo dolgih sej in televizor ni ostal prižgan.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s %2$d uro zapored, %3$s</item>
+    <item quantity="two">%1$s %2$d uri zapored, %3$s</item>
+    <item quantity="few">%1$s %2$d ure zapored, %3$s</item>
+    <item quantity="other">%1$s %2$d ur zapored, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Zaslon prižgan brez uporabe daljinca %1$d uro, %2$s</item>
+    <item quantity="two">Zaslon prižgan brez uporabe daljinca %1$d uri, %2$s</item>
+    <item quantity="few">Zaslon prižgan brez uporabe daljinca %1$d ure, %2$s</item>
+    <item quantity="other">Zaslon prižgan brez uporabe daljinca %1$d ur, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Nastavitev ni končana: %1$d korak je še odprt. Odprite Nastavitev.</item>
+    <item quantity="two">Nastavitev ni končana: %1$d koraka sta še odprta. Odprite Nastavitev.</item>
+    <item quantity="few">Nastavitev ni končana: %1$d koraki so še odprti. Odprite Nastavitev.</item>
+    <item quantity="other">Nastavitev ni končana: %1$d korakov je še odprtih. Odprite Nastavitev.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d odstotek</item>
+    <item quantity="two">%1$d odstotka</item>
+    <item quantity="few">%1$d odstotki</item>
+    <item quantity="other">%1$d odstotkov</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Zaslon prižgan %1$s, aktivno %2$s</string>
+  <string name="a11y_hourly_none">Zaslon prižgan %1$s, brez aktivnih ur</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Zgodovina</string>
+  <string name="history_range_day">Dan</string>
+  <string name="history_range_week">7 dni</string>
+  <string name="history_range_month">30 dni</string>
+  <string name="history_previous">Prejšnji dan</string>
+  <string name="history_next">Naslednji dan</string>
+  <string name="history_today">Danes</string>
+  <string name="history_foreground">Čas v aplikacijah</string>
+  <string name="history_by_hour">Po urah</string>
+  <string name="history_by_day">Po dnevih</string>
+  <string name="history_legend">Zaslon prižgan · čas v aplikacijah</string>
+  <string name="history_apps">Aplikacije</string>
+  <string name="history_filter_hint">Izberite aplikacijo, da vidite samo njen čas.</string>
+  <string name="history_filtered">Prikazano samo: %1$s</string>
+  <string name="history_clear_filter">Pokaži vse aplikacije</string>
+  <string name="history_keys">Pritiski na daljinca po tipkah</string>
+  <string name="history_no_keys">V tem obdobju ni pritiskov na daljinca.</string>
+  <string name="history_empty">V tem obdobju ni nič zabeleženega. Premaknite se na drug dan.</string>
+  <string name="history_yesterday">Včeraj</string>
+  <string name="history_this_week">Ta teden</string>
+  <string name="history_last_week">Prejšnji teden</string>
+  <string name="history_this_month">Ta mesec</string>
+  <string name="history_last_month">Prejšnji mesec</string>
+  <string name="history_previous_week">Prejšnji teden</string>
+  <string name="history_next_week">Naslednji teden</string>
+  <string name="history_previous_month">Prejšnji mesec</string>
+  <string name="history_next_month">Naslednji mesec</string>
+  <string name="history_compare_title">V primerjavi s prejšnjim obdobjem</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Poudarki</string>
+  <string name="history_daily_average">Dnevno povprečje</string>
+  <string name="history_busiest_day">Najbolj obremenjen dan</string>
+  <string name="history_peak_hour">Najbolj obremenjena ura</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Dnevi</string>
+  <string name="history_days_hint">Izberite dan, da ga odprete.</string>
+  <string name="history_day_row">%1$s: zaslon %2$s, aplikacije %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Vnesite PIN</string>
+  <string name="pin_lock_hint">StreamTrack TV je zaklenjen.</string>
+  <string name="pin_wrong">Napačen PIN. Poskusite znova.</string>
+  <string name="pin_wait">Preveč poskusov. Poskusite znova čez %1$s.</string>
+  <string name="pin_too_short">Uporabite od 4 do 8 številk.</string>
+  <string name="pin_mismatch">Oba PIN-a se razlikujeta. Začnite znova.</string>
+  <string name="pin_forgot">Pozabljen PIN</string>
+  <string name="pin_flow_current">Vnesite trenutni PIN</string>
+  <string name="pin_flow_new">Izberite nov PIN</string>
+  <string name="pin_flow_repeat">Ponovno vnesite nov PIN</string>
+  <string name="pin_flow_hint">Od 4 do 8 številk. Uporabite tipkovnico ali številčne tipke na daljincu.</string>
+  <string name="pin_reset_title">Ponastavite PIN</string>
+  <string name="pin_reset_requesting">Zahtevanje kode od strežnika…</string>
+  <string name="pin_reset_body">Skenirajte kodo s telefonom ali odprite stran za ponastavitev na svojem spletnem mestu StreamTrack TV in vnesite kodo. Prijavite se z računom, s katerim je ta televizor seznanjen.</string>
+  <string name="pin_reset_waiting">Čakanje na potrditev…</string>
+  <string name="pin_reset_qr_description">Koda QR, ki odpre stran za ponastavitev PIN-a za kodo %1$s</string>
+  <string name="pin_reset_failed_unpaired">Ta televizor ni seznanjen ali ga strežnik ne pozna več, zato ne more zahtevati ponastavitve. Če v sistemskih nastavitvah televizorja izbrišete podatke aplikacije, se PIN odstrani.</string>
+  <string name="pin_reset_failed_network">Strežnik ni dosegljiv. Preverite povezavo in poskusite znova. PIN ni spremenjen.</string>
+  <string name="pin_reset_failed_rate_limited">Strežnik je zahteval upočasnitev. Poskusite znova čez nekaj minut.</string>
+  <string name="pin_reset_failed_server">Strežnik ima težavo. Poskusite znova pozneje.</string>
+  <string name="pin_reset_failed_expired">Koda je potekla, preden jo je kdo potrdil. PIN ni spremenjen.</string>
+  <string name="settings_pin">Zaklep s PIN-om</string>
+  <string name="settings_pin_helper">Zahteva PIN, ko se aplikacija odpre ali vrne.</string>
+  <string name="settings_pin_on">Vklopljeno</string>
+  <string name="settings_pin_change">Spremeni PIN</string>
+  <string name="settings_pin_turn_off">Izklopi PIN</string>
+  <string name="goal_screen_time">Čas pred zaslonom</string>
+  <string name="goal_progress">%1$s od %2$s</string>
+  <string name="goal_on_track">V mejah</string>
+  <string name="goal_near_limit">Blizu omejitve</string>
+  <string name="goal_exceeded">Nad omejitvijo</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Izbira</string>
+  <string name="key_class_back">Nazaj</string>
+  <string name="key_class_home">Domov</string>
+  <string name="key_class_media">Predstavnost</string>
+  <string name="key_class_volume">Glasnost</string>
+  <string name="key_class_other">Drugo</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Zadnja sinhronizacija: %1$s</string>
+  <string name="sync_last_failed">Zadnji poskus %1$s ni uspel: %2$s</string>
+  <string name="sync_never">Še ni sinhronizirano</string>
+  <string name="sync_next">Naslednja sinhronizacija: %1$s</string>
+  <string name="sync_next_unknown">Naslednja sinhronizacija: čaka na omrežje</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d vrstica čaka na nalaganje</item>
+    <item quantity="two">%1$d vrstici čakata na nalaganje</item>
+    <item quantity="few">%1$d vrstice čakajo na nalaganje</item>
+    <item quantity="other">%1$d vrstic čaka na nalaganje</item>
+  </plurals>
+  <string name="sync_now">Sinhroniziraj zdaj</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Nastavitev</string>
+  <string name="setup_body">StreamTrack TV potrebuje tri dovoljenja. Vsako odpre zaslon z nastavitvami samega televizorja. Ko končate, se vrnite sem.</string>
+  <string name="setup_usage_title">Dostop do uporabe</string>
+  <string name="setup_usage_body">Aplikaciji omogoči branje, kako dolgo je vsaka aplikacija v ospredju in kdaj je zaslon prižgan.</string>
+  <string name="setup_accessibility_title">Števec daljinca</string>
+  <string name="setup_accessibility_body">Storitev dostopnosti, ki šteje pritiske na daljinca po razredih. Ne more brati zaslona ali tega, kar vnašate.</string>
+  <string name="setup_battery_title">Optimizacija baterije</string>
+  <string name="setup_battery_body">Ohranja urno sinhronizacijo, medtem ko je televizor v pripravljenosti.</string>
+  <string name="setup_done">Končano</string>
+  <string name="setup_needed">Potrebno</string>
+  <string name="setup_open">Odpri nastavitve</string>
+  <string name="setup_manual">Ta televizor za to nima zaslona z nastavitvami. Zaženite spodnji ukaz z računalnika z adb in se nato vrnite:</string>
+  <string name="setup_qr_hint">Skenirajte kodo s telefonom, da kopirate ukaz, nato ga prilepite v terminal.</string>
+  <string name="setup_qr_description">Koda QR z ukazom adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Zasebnost</string>
+  <string name="privacy_collected_title">Kaj se zbira</string>
+  <string name="privacy_collected_1">Čas v ospredju po aplikaciji in uri, z imenom aplikacije</string>
+  <string name="privacy_collected_2">Čas prižganega zaslona po uri</string>
+  <string name="privacy_collected_3">Število pritiskov na daljinca po uri in razredu tipke</string>
+  <string name="privacy_collected_4">Časovni pas televizorja</string>
+  <string name="privacy_collected_5">Varnostni dogodki: kdaj je aplikacija odprta, napačni poskusi PIN-a in spremembe PIN-a, s časom</string>
+  <string name="privacy_never_title">Nikoli se ne zbira</string>
+  <string name="privacy_never_1">Katera tipka je bila pritisnjena, razen njenega razreda</string>
+  <string name="privacy_never_2">Besedilo, ki ga vnašate, gesla ali iskanja</string>
+  <string name="privacy_never_3">Vsebina zaslona, posnetki zaslona ali naslovi oken</string>
+  <string name="privacy_never_4">Kaj gledate znotraj aplikacije: naslovi, kanali ali URL-ji</string>
+  <string name="privacy_never_5">Lokacija, mikrofon, kamera, stiki ali računi</string>
+  <string name="privacy_never_6">Oglasni ID-ji ali kakršni koli podatki za tretje osebe</string>
+  <string name="privacy_never_7">Vaš PIN ali katera koli številka, vnesena na zaklenjenem zaslonu</string>
+  <string name="privacy_payload_title">Naslednje nalaganje</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">To je natančen JSON, ki ga naslednja sinhronizacija pošlje vašemu strežniku, %1$d vrstica. Časovni žig se nastavi ob pošiljanju.</item>
+    <item quantity="two">To je natančen JSON, ki ga naslednja sinhronizacija pošlje vašemu strežniku, %1$d vrstici. Časovni žig se nastavi ob pošiljanju.</item>
+    <item quantity="few">To je natančen JSON, ki ga naslednja sinhronizacija pošlje vašemu strežniku, %1$d vrstice. Časovni žig se nastavi ob pošiljanju.</item>
+    <item quantity="other">To je natančen JSON, ki ga naslednja sinhronizacija pošlje vašemu strežniku, %1$d vrstic. Časovni žig se nastavi ob pošiljanju.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Strežnik je samostojno zavrnil %1$d vrstico. Odložena je in se ponovno pošlje le, če se spremeni njena vrednost.</item>
+    <item quantity="two">Strežnik je eno za drugo zavrnil %1$d vrstici. Odloženi sta in se ponovno pošljeta le, če se spremenita njuni vrednosti.</item>
+    <item quantity="few">Strežnik je eno za drugo zavrnil %1$d vrstice. Odložene so in se ponovno pošljejo le, če se spremenijo njihove vrednosti.</item>
+    <item quantity="other">Strežnik je eno za drugo zavrnil %1$d vrstic. Odložene so in se ponovno pošljejo le, če se spremenijo njihove vrednosti.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Nič ne čaka na nalaganje.</string>
+  <string name="privacy_events_title">Varnostni dogodki v čakanju</string>
+  <string name="privacy_events_empty">Noben varnostni dogodek ne čaka na nalaganje.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d varnostni dogodek čaka. Točno to bo prejel strežnik:</item>
+    <item quantity="two">%1$d varnostna dogodka čakata. Točno to bo prejel strežnik:</item>
+    <item quantity="few">%1$d varnostni dogodki čakajo. Točno to bo prejel strežnik:</item>
+    <item quantity="other">%1$d varnostnih dogodkov čaka. Točno to bo prejel strežnik:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Nastavitve</string>
+  <string name="settings_interval">Interval sinhronizacije</string>
+  <string name="settings_interval_helper">Kako pogosto televizor nalaga podatke. Pritisnite za spremembo.</string>
+  <string name="settings_screen_limit">Dnevna omejitev časa pred zaslonom</string>
+  <string name="settings_off">Izklopljeno</string>
+  <string name="settings_theme">Tema</string>
+  <string name="settings_theme_dark">Temna</string>
+  <string name="settings_theme_light">Svetla</string>
+  <string name="settings_language">Jezik</string>
+  <string name="settings_language_system">Sistemsko privzeto</string>
+  <string name="settings_server">Strežnik</string>
+  <string name="settings_server_helper">Zamenjava strežnika prekine seznanitev tega televizorja.</string>
+  <string name="settings_apps">Aplikacije</string>
+  <string name="settings_apps_helper">Izključite aplikacije iz sledenja ali nastavite dnevno omejitev za posamezno aplikacijo.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d izključena</item>
+    <item quantity="two">%1$d izključeni</item>
+    <item quantity="few">%1$d izključene</item>
+    <item quantity="other">%1$d izključenih</item>
+  </plurals>
+  <string name="settings_unpair">Prekini seznanitev televizorja</string>
+  <string name="settings_unpair_helper">Ustavi sinhronizacijo. Lokalni podatki ostanejo na televizorju.</string>
+  <string name="settings_delete">Izbriši lokalne podatke</string>
+  <string name="settings_delete_helper">Odstrani vse ure, shranjene na tem televizorju. Podatki, ki so že na vašem strežniku, tam ostanejo.</string>
+  <string name="settings_demo">Naloži demo teden</string>
+  <string name="settings_demo_helper">Samo za razhroščevalne različice: lokalne podatke zamenja z ustvarjenim tednom.</string>
+  <string name="settings_run">Zaženi</string>
+  <string name="confirm_unpair_title">Prekiniti seznanitev televizorja?</string>
+  <string name="confirm_unpair_body">Televizor preneha sinhronizirati in pokaže zaslon za seznanitev. Za ponovno seznanitev potrebujete novo kodo s strežnika.</string>
+  <string name="confirm_delete_title">Izbrisati lokalne podatke?</string>
+  <string name="confirm_delete_body">Vse ure uporabe, števci tipk in imena aplikacij, shranjeni na tem televizorju, se odstranijo. Tega ni mogoče razveljaviti.</string>
+  <string name="confirm_server_title">Zamenjati strežnik?</string>
+  <string name="confirm_server_body">Seznanitev tega televizorja z %1$s bo prekinjena.</string>
+  <string name="confirm_yes">Potrdi</string>
+  <string name="confirm_cancel">Prekliči</string>
+  <string name="apps_title">Aplikacije</string>
+  <string name="apps_body">Izključene aplikacije se nikoli ne beležijo ali nalagajo, njihove shranjene ure na tem televizorju pa se odstranijo.</string>
+  <string name="apps_tracked">Sledene</string>
+  <string name="apps_excluded">Izključene</string>
+  <string name="apps_limit">Omejitev: %1$s</string>
+  <string name="apps_empty">Še ni bilo videnih aplikacij.</string>
+  <string name="back">Nazaj</string>
+  <string name="settings_on">Vklopljeno</string>
+  <string name="settings_weekend_value">Vrednost za vikend</string>
+  <string name="settings_bedtime">Čas spanja</string>
+  <string name="settings_bedtime_helper">Opomnik, medtem ko je televizor prižgan znotraj tega okna. Pritisnite, da nastavite začetek in konec.</string>
+  <string name="settings_bedtime_value">%1$s do %2$s</string>
+  <string name="settings_reminders">Opomniki</string>
+  <string name="settings_reminders_helper">Pasica pri 80%% in 100%% omejitve ter ob času spanja. Omejitve ostanejo vklopljene, ko so opomniki izklopljeni.</string>
+  <string name="entry_minutes_helper">Vnesite minute od 1 do 1440, nato pritisnite kljukico.</string>
+  <string name="entry_clock_helper">Vnesite čas kot HHMM, na primer 2230, nato pritisnite kljukico.</string>
+  <string name="entry_error_minutes">Vnesite od 1 do 1440 minut. Stara vrednost ostane.</string>
+  <string name="entry_error_clock">Vnesite čas od 0000 do 2359. Stara vrednost ostane.</string>
+  <string name="entry_remove">Odstrani</string>
+  <string name="settings_screen_limit_weekend">Omejitev časa pred zaslonom, vikend</string>
+  <string name="settings_weekend_value_set">Vikend: %1$s</string>
+  <string name="entry_app_limit">Omejitev za %1$s</string>
+  <string name="entry_app_limit_weekend">Omejitev za %1$s, vikend</string>
+  <string name="entry_bedtime_start">Čas spanja se začne</string>
+  <string name="entry_bedtime_end">Čas spanja se konča</string>
+
+  <!-- About -->
+  <string name="about_title">O aplikaciji</string>
+  <string name="about_version">Različica %1$s (%2$d)</string>
+  <string name="about_body">Analitika uporabe z odprto kodo za Android TV. Vaši podatki gredo samo na strežnik, s katerim se seznanite.</string>
+  <string name="about_license">Objavljeno pod licenco MIT.</string>
+  <string name="about_fonts">Pisave: Inter in Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Kje naj StreamTrack hrani vaše podatke?</string>
+  <string name="storage_body">To lahko pozneje spremenite v Nastavitvah.</string>
+  <string name="storage_local">Samo na tem televizorju</string>
+  <string name="storage_local_body">Uporaba ostane na tem televizorju in nič se ne pošilja. Podatki, starejši od 365 dni, se izbrišejo. Strežnik lahko povežete pozneje.</string>
+  <string name="storage_server">Pošiljaj na moj strežnik</string>
+  <string name="storage_server_body">Televizor nalaga urne vsote na strežnik, ki ste ga nastavili. Nato z njim seznanite televizor.</string>
+  <string name="settings_connect">Poveži s strežnikom</string>
+  <string name="settings_connect_helper">Naložite podatke tega televizorja na strežnik, ki ste ga nastavili, nato z njim seznanite televizor.</string>
+</resources>

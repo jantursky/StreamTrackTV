@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Šiandien</string>
+  <string name="nav_history">Istorija</string>
+  <string name="nav_setup">Sąranka</string>
+  <string name="nav_privacy">Privatumas</string>
+  <string name="nav_settings">Nustatymai</string>
+  <string name="nav_about">Apie</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Prisijunkite prie savo serverio</string>
+  <string name="pair_server_body">Įveskite savo StreamTrack TV žiniatinklio programos adresą, pavyzdžiui, stats.example.com. Paspauskite centrinį mygtuką ant lauko, kad atsidarytų klaviatūra.</string>
+  <string name="pair_server_label">Serverio adresas</string>
+  <string name="pair_server_invalid">Tai nėra tinkamas serverio adresas.</string>
+  <string name="pair_server_invalid_https">Naudokite https:// adresą.</string>
+  <string name="pair_continue">Tęsti</string>
+  <string name="pair_code_title">Susiekite šį televizorių</string>
+  <string name="pair_code_body">Nuskaitykite kodą telefonu arba atidarykite %1$s ir įveskite šį kodą:</string>
+  <string name="pair_code_expires">Kodas baigs galioti po %1$s. Naujas atsiras automatiškai.</string>
+  <string name="pair_code_waiting">Laukiama patvirtinimo…</string>
+  <string name="pair_requesting">Prašoma kodo iš serverio…</string>
+  <string name="pair_qr_description">QR kodas, atidarantis susiejimo puslapį kodui %1$s</string>
+  <string name="pair_change_server">Keisti serverį</string>
+  <string name="pair_retry">Bandyti dar kartą</string>
+  <string name="pair_failed_network">Serveris nepasiekiamas. Patikrinkite adresą ir televizoriaus tinklą.</string>
+  <string name="pair_failed_rate_limited">Serveris paprašė sulėtinti. Pabandykite dar kartą po minutės.</string>
+  <string name="pair_failed_server">Serveryje įvyko klaida. Pabandykite vėliau.</string>
+  <string name="pair_failed_expired">Valandą niekas nepatvirtino kodo, todėl televizorius nebeprašo naujų. Pradėkite iš naujo, kai būsite pasiruošę.</string>
+  <string name="pair_failed_rejected">Serveris atmetė užklausą. Ar tai StreamTrack TV serveris?</string>
+
+  <!-- Today -->
+  <string name="today_title">Šiandien</string>
+  <string name="today_screen_time">Laikas prie ekrano</string>
+  <string name="today_key_presses">Nuotolinio valdymo paspaudimai</string>
+  <string name="today_sync">Sinchronizavimas</string>
+  <string name="today_top_apps">Dažniausios programos</string>
+  <string name="today_no_apps">Šiandien dar neužfiksuota programų laiko.</string>
+  <string name="today_by_hour">Aktyvios valandos</string>
+  <string name="today_no_windows">Aktyvių valandų dar nėra.</string>
+  <string name="today_windows">Aktyvu: %1$s</string>
+  <string name="today_goals">Dienos limitai</string>
+  <string name="today_no_goals">Limitų nenustatyta. Pridėkite juos nustatymuose.</string>
+  <string name="today_insights">Šią savaitę</string>
+  <string name="today_no_insights">Šią savaitę nebuvo ilgų sesijų ir televizorius neliko įjungtas.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s %2$d valandą iš eilės, %3$s</item>
+    <item quantity="few">%1$s %2$d valandas iš eilės, %3$s</item>
+    <item quantity="many">%1$s %2$d valandos iš eilės, %3$s</item>
+    <item quantity="other">%1$s %2$d valandų iš eilės, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Ekranas įjungtas be nuotolinio valdymo naudojimo %1$d valandą, %2$s</item>
+    <item quantity="few">Ekranas įjungtas be nuotolinio valdymo naudojimo %1$d valandas, %2$s</item>
+    <item quantity="many">Ekranas įjungtas be nuotolinio valdymo naudojimo %1$d valandos, %2$s</item>
+    <item quantity="other">Ekranas įjungtas be nuotolinio valdymo naudojimo %1$d valandų, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Sąranka nebaigta: %1$d žingsnis dar neatliktas. Atidarykite Sąranką.</item>
+    <item quantity="few">Sąranka nebaigta: %1$d žingsniai dar neatlikti. Atidarykite Sąranką.</item>
+    <item quantity="many">Sąranka nebaigta: %1$d žingsnio dar neatlikta. Atidarykite Sąranką.</item>
+    <item quantity="other">Sąranka nebaigta: %1$d žingsnių dar neatlikta. Atidarykite Sąranką.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d procentas</item>
+    <item quantity="few">%1$d procentai</item>
+    <item quantity="many">%1$d procento</item>
+    <item quantity="other">%1$d procentų</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Ekranas įjungtas %1$s, aktyvu %2$s</string>
+  <string name="a11y_hourly_none">Ekranas įjungtas %1$s, aktyvių valandų nėra</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Istorija</string>
+  <string name="history_range_day">Diena</string>
+  <string name="history_range_week">7 dienos</string>
+  <string name="history_range_month">30 dienų</string>
+  <string name="history_previous">Ankstesnė diena</string>
+  <string name="history_next">Kita diena</string>
+  <string name="history_today">Šiandien</string>
+  <string name="history_foreground">Programų laikas</string>
+  <string name="history_by_hour">Pagal valandas</string>
+  <string name="history_by_day">Pagal dienas</string>
+  <string name="history_legend">Ekranas įjungtas · programų laikas</string>
+  <string name="history_apps">Programos</string>
+  <string name="history_filter_hint">Pasirinkite programą, kad matytumėte tik jos laiką.</string>
+  <string name="history_filtered">Rodoma tik: %1$s</string>
+  <string name="history_clear_filter">Rodyti visas programas</string>
+  <string name="history_keys">Nuotolinio valdymo paspaudimai pagal klavišą</string>
+  <string name="history_no_keys">Šiame laikotarpyje paspaudimų nėra.</string>
+  <string name="history_empty">Šiame laikotarpyje nieko neužfiksuota. Pereikite į kitą dieną.</string>
+  <string name="history_yesterday">Vakar</string>
+  <string name="history_this_week">Ši savaitė</string>
+  <string name="history_last_week">Praėjusi savaitė</string>
+  <string name="history_this_month">Šis mėnuo</string>
+  <string name="history_last_month">Praėjęs mėnuo</string>
+  <string name="history_previous_week">Ankstesnė savaitė</string>
+  <string name="history_next_week">Kita savaitė</string>
+  <string name="history_previous_month">Ankstesnis mėnuo</string>
+  <string name="history_next_month">Kitas mėnuo</string>
+  <string name="history_compare_title">Palyginti su ankstesniu laikotarpiu</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Svarbiausia</string>
+  <string name="history_daily_average">Dienos vidurkis</string>
+  <string name="history_busiest_day">Intensyviausia diena</string>
+  <string name="history_peak_hour">Piko valanda</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Dienos</string>
+  <string name="history_days_hint">Pasirinkite dieną, kad ją atidarytumėte.</string>
+  <string name="history_day_row">%1$s: ekranas %2$s, programos %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Įveskite savo PIN</string>
+  <string name="pin_lock_hint">StreamTrack TV užrakinta.</string>
+  <string name="pin_wrong">Neteisingas PIN. Bandykite dar kartą.</string>
+  <string name="pin_wait">Per daug bandymų. Bandykite dar kartą po %1$s.</string>
+  <string name="pin_too_short">Naudokite nuo 4 iki 8 skaitmenų.</string>
+  <string name="pin_mismatch">Abu PIN skiriasi. Pradėkite iš naujo.</string>
+  <string name="pin_forgot">Pamiršau PIN</string>
+  <string name="pin_flow_current">Įveskite dabartinį PIN</string>
+  <string name="pin_flow_new">Pasirinkite naują PIN</string>
+  <string name="pin_flow_repeat">Dar kartą įveskite naują PIN</string>
+  <string name="pin_flow_hint">Nuo 4 iki 8 skaitmenų. Naudokite klaviatūrą arba nuotolinio valdymo skaičių klavišus.</string>
+  <string name="pin_reset_title">Atkurkite PIN</string>
+  <string name="pin_reset_requesting">Prašoma kodo iš serverio…</string>
+  <string name="pin_reset_body">Nuskaitykite kodą telefonu arba atidarykite atkūrimo puslapį savo StreamTrack TV svetainėje ir įveskite kodą. Prisijunkite paskyra, su kuria susietas šis televizorius.</string>
+  <string name="pin_reset_waiting">Laukiama patvirtinimo…</string>
+  <string name="pin_reset_qr_description">QR kodas, atidarantis PIN atkūrimo puslapį kodui %1$s</string>
+  <string name="pin_reset_failed_unpaired">Šis televizorius nesusietas arba serveris jo nebepažįsta, todėl negali paprašyti atkūrimo. Išvalius programos duomenis televizoriaus sistemos nustatymuose, PIN pašalinamas.</string>
+  <string name="pin_reset_failed_network">Serveris nepasiekiamas. Patikrinkite ryšį ir bandykite dar kartą. PIN nepakeistas.</string>
+  <string name="pin_reset_failed_rate_limited">Serveris paprašė sulėtinti. Pabandykite dar kartą po kelių minučių.</string>
+  <string name="pin_reset_failed_server">Serveryje įvyko klaida. Pabandykite vėliau.</string>
+  <string name="pin_reset_failed_expired">Kodas nustojo galioti, kol niekas jo nepatvirtino. PIN nepakeistas.</string>
+  <string name="settings_pin">PIN užraktas</string>
+  <string name="settings_pin_helper">Prašo PIN, kai programa atidaroma arba grįžtama į ją.</string>
+  <string name="settings_pin_on">Įjungta</string>
+  <string name="settings_pin_change">Keisti PIN</string>
+  <string name="settings_pin_turn_off">Išjungti PIN</string>
+  <string name="goal_screen_time">Laikas prie ekrano</string>
+  <string name="goal_progress">%1$s iš %2$s</string>
+  <string name="goal_on_track">Neviršija limito</string>
+  <string name="goal_near_limit">Arti limito</string>
+  <string name="goal_exceeded">Viršytas limitas</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Pasirinkti</string>
+  <string name="key_class_back">Atgal</string>
+  <string name="key_class_home">Pradžia</string>
+  <string name="key_class_media">Medija</string>
+  <string name="key_class_volume">Garsumas</string>
+  <string name="key_class_other">Kita</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Paskutinis sinchronizavimas: %1$s</string>
+  <string name="sync_last_failed">Paskutinis bandymas %1$s nepavyko: %2$s</string>
+  <string name="sync_never">Dar nesinchronizuota</string>
+  <string name="sync_next">Kitas sinchronizavimas: %1$s</string>
+  <string name="sync_next_unknown">Kitas sinchronizavimas: laukiama tinklo</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d eilutė laukia įkėlimo</item>
+    <item quantity="few">%1$d eilutės laukia įkėlimo</item>
+    <item quantity="many">%1$d eilutės laukia įkėlimo</item>
+    <item quantity="other">%1$d eilučių laukia įkėlimo</item>
+  </plurals>
+  <string name="sync_now">Sinchronizuoti dabar</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Sąranka</string>
+  <string name="setup_body">StreamTrack TV reikia trijų leidimų. Kiekvienas atidaro paties televizoriaus nustatymų ekraną. Baigę grįžkite čia.</string>
+  <string name="setup_usage_title">Prieiga prie naudojimo</string>
+  <string name="setup_usage_body">Leidžia programai skaityti, kiek laiko kiekviena programa veikia priekiniame plane ir kada ekranas įjungtas.</string>
+  <string name="setup_accessibility_title">Nuotolinio valdymo skaitiklis</string>
+  <string name="setup_accessibility_body">Pritaikymo neįgaliesiems paslauga, skaičiuojanti nuotolinio valdymo paspaudimus pagal klasę. Ji negali skaityti ekrano ar to, ką įvedate.</string>
+  <string name="setup_battery_title">Baterijos optimizavimas</string>
+  <string name="setup_battery_body">Palaiko valandinį sinchronizavimą, kol televizorius budėjimo režimu.</string>
+  <string name="setup_done">Atlikta</string>
+  <string name="setup_needed">Reikalinga</string>
+  <string name="setup_open">Atidaryti nustatymus</string>
+  <string name="setup_manual">Šis televizorius neturi tam skirto nustatymų ekrano. Paleiskite toliau pateiktą komandą iš kompiuterio su adb ir grįžkite:</string>
+  <string name="setup_qr_hint">Nuskaitykite kodą telefonu, kad nukopijuotumėte komandą, tada įklijuokite ją į terminalą.</string>
+  <string name="setup_qr_description">QR kodas su adb komanda</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Privatumas</string>
+  <string name="privacy_collected_title">Kas renkama</string>
+  <string name="privacy_collected_1">Laikas priekiniame plane pagal programą ir valandą, su programos pavadinimu</string>
+  <string name="privacy_collected_2">Ekrano įjungimo laikas per valandą</string>
+  <string name="privacy_collected_3">Nuotolinio valdymo paspaudimų skaičius per valandą ir pagal klavišo klasę</string>
+  <string name="privacy_collected_4">Televizoriaus laiko juosta</string>
+  <string name="privacy_collected_5">Saugumo įvykiai: kada programa atidaryta, neteisingi PIN bandymai ir PIN pakeitimai, su laiku</string>
+  <string name="privacy_never_title">Niekada nerenkama</string>
+  <string name="privacy_never_1">Kuris klavišas paspaustas, be jo klasės</string>
+  <string name="privacy_never_2">Jūsų įvestas tekstas, slaptažodžiai ar paieškos užklausos</string>
+  <string name="privacy_never_3">Ekrano turinys, ekrano nuotraukos ar langų pavadinimai</string>
+  <string name="privacy_never_4">Ką žiūrite programoje: pavadinimai, kanalai ar URL</string>
+  <string name="privacy_never_5">Vieta, mikrofonas, kamera, kontaktai ar paskyros</string>
+  <string name="privacy_never_6">Reklamos ID ar bet kokie duomenys trečiosioms šalims</string>
+  <string name="privacy_never_7">Jūsų PIN ar bet kuris skaitmuo, įvestas užrakto ekrane</string>
+  <string name="privacy_payload_title">Kitas įkėlimas</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Tai tiksli JSON, kurią kitas sinchronizavimas išsiųs jūsų serveriui, %1$d eilutė. Laiko žymė nustatoma siunčiant.</item>
+    <item quantity="few">Tai tiksli JSON, kurią kitas sinchronizavimas išsiųs jūsų serveriui, %1$d eilutės. Laiko žymė nustatoma siunčiant.</item>
+    <item quantity="many">Tai tiksli JSON, kurią kitas sinchronizavimas išsiųs jūsų serveriui, %1$d eilutės. Laiko žymė nustatoma siunčiant.</item>
+    <item quantity="other">Tai tiksli JSON, kurią kitas sinchronizavimas išsiųs jūsų serveriui, %1$d eilučių. Laiko žymė nustatoma siunčiant.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Serveris pats atmetė %1$d eilutę. Ji atidėta ir siunčiama iš naujo tik pasikeitus jos reikšmei.</item>
+    <item quantity="few">Serveris po vieną atmetė %1$d eilutes. Jos atidėtos ir siunčiamos iš naujo tik pasikeitus jų reikšmėms.</item>
+    <item quantity="many">Serveris po vieną atmetė %1$d eilutės. Jos atidėtos ir siunčiamos iš naujo tik pasikeitus jų reikšmėms.</item>
+    <item quantity="other">Serveris po vieną atmetė %1$d eilučių. Jos atidėtos ir siunčiamos iš naujo tik pasikeitus jų reikšmėms.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Nieko nelaukia įkėlimo.</string>
+  <string name="privacy_events_title">Laukiantys saugumo įvykiai</string>
+  <string name="privacy_events_empty">Jokių saugumo įvykių nelaukia įkėlimo.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d saugumo įvykis laukia. Būtent tai gaus serveris:</item>
+    <item quantity="few">%1$d saugumo įvykiai laukia. Būtent tai gaus serveris:</item>
+    <item quantity="many">%1$d saugumo įvykio laukia. Būtent tai gaus serveris:</item>
+    <item quantity="other">%1$d saugumo įvykių laukia. Būtent tai gaus serveris:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Nustatymai</string>
+  <string name="settings_interval">Sinchronizavimo intervalas</string>
+  <string name="settings_interval_helper">Kaip dažnai televizorius įkelia duomenis. Paspauskite, kad pakeistumėte.</string>
+  <string name="settings_screen_limit">Dienos laiko prie ekrano limitas</string>
+  <string name="settings_off">Išjungta</string>
+  <string name="settings_theme">Tema</string>
+  <string name="settings_theme_dark">Tamsi</string>
+  <string name="settings_theme_light">Šviesi</string>
+  <string name="settings_language">Kalba</string>
+  <string name="settings_language_system">Sistemos numatytoji</string>
+  <string name="settings_server">Serveris</string>
+  <string name="settings_server_helper">Pakeitus serverį, šio televizoriaus susiejimas nutraukiamas.</string>
+  <string name="settings_apps">Programos</string>
+  <string name="settings_apps_helper">Pašalinkite programas iš sekimo arba nustatykite dienos limitą kiekvienai programai.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d išskirta</item>
+    <item quantity="few">%1$d išskirtos</item>
+    <item quantity="many">%1$d išskirtos</item>
+    <item quantity="other">%1$d išskirtų</item>
+  </plurals>
+  <string name="settings_unpair">Nutraukti šio televizoriaus susiejimą</string>
+  <string name="settings_unpair_helper">Sustabdo sinchronizavimą. Vietiniai duomenys lieka televizoriuje.</string>
+  <string name="settings_delete">Ištrinti vietinius duomenis</string>
+  <string name="settings_delete_helper">Pašalina visas šiame televizoriuje saugomas valandas. Jūsų serveryje jau esantys duomenys ten ir lieka.</string>
+  <string name="settings_demo">Įkelti demonstracinę savaitę</string>
+  <string name="settings_demo_helper">Tik derinimo versijoms: pakeičia vietinius duomenis sugeneruota savaite.</string>
+  <string name="settings_run">Vykdyti</string>
+  <string name="confirm_unpair_title">Nutraukti šio televizoriaus susiejimą?</string>
+  <string name="confirm_unpair_body">Televizorius nustoja sinchronizuoti ir rodo susiejimo ekraną. Norėdami susieti iš naujo, iš serverio gausite naują kodą.</string>
+  <string name="confirm_delete_title">Ištrinti vietinius duomenis?</string>
+  <string name="confirm_delete_body">Visos šiame televizoriuje saugomos naudojimo valandos, klavišų skaičiai ir programų pavadinimai pašalinami. To atšaukti negalima.</string>
+  <string name="confirm_server_title">Keisti serverį?</string>
+  <string name="confirm_server_body">Šio televizoriaus susiejimas su %1$s bus nutrauktas.</string>
+  <string name="confirm_yes">Patvirtinti</string>
+  <string name="confirm_cancel">Atšaukti</string>
+  <string name="apps_title">Programos</string>
+  <string name="apps_body">Išskirtos programos niekada neįrašomos ir neįkeliamos, o jų šiame televizoriuje saugomos valandos pašalinamos.</string>
+  <string name="apps_tracked">Stebimos</string>
+  <string name="apps_excluded">Išskirtos</string>
+  <string name="apps_limit">Limitas: %1$s</string>
+  <string name="apps_empty">Dar nematyta jokių programų.</string>
+  <string name="back">Atgal</string>
+  <string name="settings_on">Įjungta</string>
+  <string name="settings_weekend_value">Savaitgalio reikšmė</string>
+  <string name="settings_bedtime">Miego laikas</string>
+  <string name="settings_bedtime_helper">Priminimas, kol televizorius įjungtas šiuo laikotarpiu. Paspauskite, kad nustatytumėte pradžią ir pabaigą.</string>
+  <string name="settings_bedtime_value">%1$s iki %2$s</string>
+  <string name="settings_reminders">Priminimai</string>
+  <string name="settings_reminders_helper">Juosta pasiekus 80%% ir 100%% limito bei miego laiku. Limitai lieka įjungti, kai priminimai išjungti.</string>
+  <string name="entry_minutes_helper">Įveskite minutes nuo 1 iki 1440, tada paspauskite varnelę.</string>
+  <string name="entry_clock_helper">Įveskite laiką kaip HHMM, pavyzdžiui, 2230, tada paspauskite varnelę.</string>
+  <string name="entry_error_minutes">Įveskite nuo 1 iki 1440 minučių. Sena reikšmė lieka.</string>
+  <string name="entry_error_clock">Įveskite laiką nuo 0000 iki 2359. Sena reikšmė lieka.</string>
+  <string name="entry_remove">Pašalinti</string>
+  <string name="settings_screen_limit_weekend">Laiko prie ekrano limitas, savaitgalis</string>
+  <string name="settings_weekend_value_set">Savaitgalis: %1$s</string>
+  <string name="entry_app_limit">%1$s limitas</string>
+  <string name="entry_app_limit_weekend">%1$s limitas, savaitgalis</string>
+  <string name="entry_bedtime_start">Miego laikas prasideda</string>
+  <string name="entry_bedtime_end">Miego laikas baigiasi</string>
+
+  <!-- About -->
+  <string name="about_title">Apie</string>
+  <string name="about_version">Versija %1$s (%2$d)</string>
+  <string name="about_body">Atvirojo kodo naudojimo analizė, skirta Android TV. Jūsų duomenys keliauja tik į serverį, su kuriuo susiejate.</string>
+  <string name="about_license">Išleista pagal MIT licenciją.</string>
+  <string name="about_fonts">Šriftai: Inter ir Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Kur StreamTrack turėtų laikyti jūsų duomenis?</string>
+  <string name="storage_body">Tai galėsite pakeisti vėliau nustatymuose.</string>
+  <string name="storage_local">Tik šiame televizoriuje</string>
+  <string name="storage_local_body">Naudojimo duomenys lieka šiame televizoriuje ir niekas nesiunčiama. Senesni nei 365 dienų duomenys ištrinami. Serverį galėsite prijungti vėliau.</string>
+  <string name="storage_server">Siųsti į mano serverį</string>
+  <string name="storage_server_body">Televizorius įkelia valandines sumas į jūsų paruoštą serverį. Tada su juo susiejate televizorių.</string>
+  <string name="settings_connect">Prisijungti prie serverio</string>
+  <string name="settings_connect_helper">Įkelkite šio televizoriaus duomenis į jūsų paruoštą serverį, tada susiekite su juo televizorių.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">StreamTrack TV-afstandsbedieningsteller</string>
+  <string name="key_press_service_description">Telt afstandsbedieningsdrukken alleen per klasse: D-Pad, selecteren, terug, home, media, volume of overig. Kan een korte herinnering over een limiet of bedtijd tonen. Legt nooit vast welke toets is ingedrukt, leest nooit tekst of scherminhoud en blokkeert nooit een toets.</string>
+  <string name="reminder_screen_near">Schermtijd: nog %1$s vandaag.</string>
+  <string name="reminder_screen_full">De schermtijdlimiet van vandaag is op.</string>
+  <string name="reminder_app_near">%1$s: nog %2$s vandaag.</string>
+  <string name="reminder_app_full">%1$s: de limiet van vandaag is op.</string>
+  <string name="reminder_bedtime">Het is bedtijd. Overweeg de tv uit te zetten.</string>
+  <string name="reminder_duration_minutes">%1$d min</string>
+  <string name="reminder_duration_hours">%1$d u %2$d min</string>
+</resources>

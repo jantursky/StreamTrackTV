@@ -16,6 +16,7 @@ dependencies {
     api(platform(libs.compose.bom))
     api(libs.androidx.tv.material)
     implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.appcompat)
     implementation(libs.compose.foundation)
     implementation(libs.compose.ui)
     implementation(libs.compose.ui.tooling.preview)

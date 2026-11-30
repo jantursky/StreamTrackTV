@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <!-- Dark window behind Compose so launching never flashes white. -->
-  <style name="Theme.StreamTrack" parent="android:Theme.Material.NoActionBar">
+  <style name="Theme.StreamTrack" parent="Theme.AppCompat.NoActionBar">
     <item name="android:windowBackground">@color/canvas</item>
     <item name="android:colorBackground">@color/canvas</item>
     <item name="android:statusBarColor">@color/canvas</item>

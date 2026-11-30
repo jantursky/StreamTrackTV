@@ -98,8 +98,8 @@ class FocusTraversalTest {
         compose.onNodeWithText("Sync interval").assertIsFocusedAncestor()
         press(Key.DirectionCenter)
         assertEquals(60, interval)
-        // Screen limit, Bedtime and Reminders sit between the interval and the server rows.
-        repeat(7) { press(Key.DirectionDown) }
+        // Screen limit, Bedtime, Reminders, Apps, Theme, PIN and Language sit between the interval and the server rows.
+        repeat(8) { press(Key.DirectionDown) }
         compose.onNodeWithText("Server").assertIsFocusedAncestor()
         press(Key.DirectionCenter)
         compose.onNodeWithText("Cancel").assertIsFocused()

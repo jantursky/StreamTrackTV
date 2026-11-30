@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Брояч на дистанционното StreamTrack TV</string>
+  <string name="key_press_service_description">Брои натисканията на дистанционното само по клас: D-Pad, избор, назад, начало, медия, сила на звука или други. Може да покаже кратко напомняне за лимит или час за лягане. Никога не записва кой бутон е натиснат, никога не чете текст или съдържание на екрана и никога не блокира бутон.</string>
+  <string name="reminder_screen_near">Време пред екрана: остават %1$s днес.</string>
+  <string name="reminder_screen_full">Днешният лимит за времето пред екрана е изчерпан.</string>
+  <string name="reminder_app_near">%1$s: остават %2$s днес.</string>
+  <string name="reminder_app_full">%1$s: днешният лимит е изчерпан.</string>
+  <string name="reminder_bedtime">Време е за лягане. Помислете дали да изключите телевизора.</string>
+  <string name="reminder_duration_minutes">%1$d мин</string>
+  <string name="reminder_duration_hours">%1$d ч %2$d мин</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Лічильник пульта StreamTrack TV</string>
+  <string name="key_press_service_description">Рахує натискання на пульті лише за класами: D-Pad, вибір, назад, головна, медіа, гучність чи інше. Може показати коротке нагадування про ліміт або час сну. Ніколи не записує, яку клавішу натиснуто, не читає текст чи вміст екрана і не блокує жодну клавішу.</string>
+  <string name="reminder_screen_near">Час перед екраном: сьогодні залишилося %1$s.</string>
+  <string name="reminder_screen_full">Сьогоднішній ліміт часу перед екраном вичерпано.</string>
+  <string name="reminder_app_near">%1$s: сьогодні залишилося %2$s.</string>
+  <string name="reminder_app_full">%1$s: сьогоднішній ліміт вичерпано.</string>
+  <string name="reminder_bedtime">Час сну. Подумайте про вимкнення телевізора.</string>
+  <string name="reminder_duration_minutes">%1$d хв</string>
+  <string name="reminder_duration_hours">%1$d год %2$d хв</string>
+</resources>

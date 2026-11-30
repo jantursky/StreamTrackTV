@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Penghitung remote StreamTrack TV</string>
+  <string name="key_press_service_description">Menghitung penekanan remote menurut kelas saja: D-Pad, pilih, kembali, beranda, media, volume, atau lainnya. Layanan ini dapat menampilkan pengingat singkat tentang batas atau waktu tidur. Layanan ini tidak pernah mencatat tombol mana yang ditekan, tidak pernah membaca teks atau isi layar, dan tidak pernah memblokir tombol.</string>
+  <string name="reminder_screen_near">Waktu layar: sisa %1$s hari ini.</string>
+  <string name="reminder_screen_full">Batas waktu layar hari ini sudah habis.</string>
+  <string name="reminder_app_near">%1$s: sisa %2$s hari ini.</string>
+  <string name="reminder_app_full">%1$s: batas hari ini sudah habis.</string>
+  <string name="reminder_bedtime">Sudah waktunya tidur. Pertimbangkan untuk mematikan TV.</string>
+  <string name="reminder_duration_minutes">%1$d mnt</string>
+  <string name="reminder_duration_hours">%1$d j %2$d mnt</string>
+</resources>
