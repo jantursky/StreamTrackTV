@@ -5,6 +5,7 @@ import type { SecurityEventRecord } from '@/lib/data/types'
 import type { MessageKey, Translate } from '@/lib/i18n/translate'
 import { param } from '@/lib/time/range'
 import { viewContext } from '@/lib/workspace'
+import { ApiTokenList } from './ApiTokens'
 import type { ViewProps } from './types'
 
 /** Newest events one page shows. */
@@ -121,6 +122,7 @@ export async function SecurityView({ ws, params }: ViewProps) {
           </>
         )}
       </Panel>
+      {await ApiTokenList({ ws })}
     </div>
   )
 }

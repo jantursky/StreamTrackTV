@@ -5,6 +5,7 @@ import com.jantursky.streamtracktv.core.model.ScreenBucket
 import com.jantursky.streamtracktv.core.model.TimeInterval
 import com.jantursky.streamtracktv.core.model.UsageBucket
 import com.jantursky.streamtracktv.core.wire.isValidPackageName
+import java.time.LocalDate
 import java.time.ZoneId
 
 /**
@@ -38,16 +39,32 @@ public fun bucketsFromEvents(
     return BucketSet(usage = usage.sortedBy { it.slot }, screen = screen.sortedBy { it.slot })
 }
 
-/** Window for one collection run: from the start of yesterday to [nowMs]. */
-public fun collectionWindow(nowMs: Long, zone: ZoneId): TimeInterval {
-    val startOfYesterday =
-        java.time.Instant
-            .ofEpochMilli(nowMs)
-            .atZone(zone)
-            .toLocalDate()
-            .minusDays(1)
-            .atStartOfDay(zone)
-            .toInstant()
-            .toEpochMilli()
-    return TimeInterval(startOfYesterday, nowMs)
+/** Longest catch-up a collection may reach back, which is about what the system keeps usage events for. */
+public const val MAX_BACKFILL_DAYS: Long = 7
+
+/**
+ * Window for one collection run, from [nowMs] back to the first day that is not yet stored.
+ *
+ * Without [lastCollectedAtMs] (the first run) it starts at the beginning of yesterday. With it, it starts the day
+ * before the last successful collection, so a gap of days is filled, but never later than yesterday and never
+ * earlier than [MAX_BACKFILL_DAYS] days back.
+ */
+public fun collectionWindow(nowMs: Long, zone: ZoneId, lastCollectedAtMs: Long? = null): TimeInterval {
+    val today = localDate(nowMs, zone)
+    val yesterday = today.minusDays(1)
+    val fromDay =
+        if (lastCollectedAtMs == null) {
+            yesterday
+        } else {
+            val sinceLast = localDate(lastCollectedAtMs, zone).minusDays(1)
+            minOf(yesterday, maxOf(sinceLast, today.minusDays(MAX_BACKFILL_DAYS)))
+        }
+    return TimeInterval(fromDay.atStartOfDay(zone).toInstant().toEpochMilli(), nowMs)
 }
+
+/** The calendar day of [ms] in [zone]. */
+public fun localDate(ms: Long, zone: ZoneId): LocalDate =
+    java.time.Instant
+        .ofEpochMilli(ms)
+        .atZone(zone)
+        .toLocalDate()

@@ -21,7 +21,7 @@ Copy `apps/web/.env.example` to `.env.local` for local development. With the Sup
 | `NEXT_PUBLIC_SITE_URL`                 | yes            | Public origin used in confirmation emails, share links and the weekly digest, without a trailing slash. Falls back to `VERCEL_PROJECT_PRODUCTION_URL`, then `VERCEL_URL`, then `http://localhost:3000`.                          |
 | `CRON_SECRET`                          | yes            | Random string of at least 32 characters. Vercel Cron sends it as a bearer token. Without it the cron endpoints refuse every call.                                                                                                |
 | `DEMO_ONLY`                            | no             | Set to `1` to serve only the landing page and `/demo`, with accounts and the device API turned off.                                                                                                                              |
-| `RESEND_API_KEY`                       | for the digest | Resend API key. Without it the digest job reports itself as skipped.                                                                                                                                                             |
+| `RESEND_API_KEY`                       | for the digest | Resend API key. Without it the digest job reports itself as skipped, and email alerts are not sent.                                                                                                                              |
 | `DIGEST_FROM`                          | for the digest | Sender address on a domain verified in Resend. Defaults to `StreamTrack TV <onboarding@resend.dev>`, which Resend delivers only to the account owner.                                                                            |
 
 ## Database
@@ -67,18 +67,22 @@ In the Supabase dashboard, under Authentication:
 
 ## Scheduled jobs
 
-`apps/web/vercel.json` declares both jobs. Vercel sends `Authorization: Bearer $CRON_SECRET` with each call.
+`apps/web/vercel.json` declares all four job runs. Vercel sends `Authorization: Bearer $CRON_SECRET` with each call.
 
 | Path                  | Schedule (UTC) | Job                                                                                                     |
 | --------------------- | -------------- | ------------------------------------------------------------------------------------------------------- |
 | `/api/cron/retention` | `17 3 * * *`   | Deletes data older than each user's retention period, and devices that never synced a day after pairing |
 | `/api/cron/digest`    | `0 7 * * 1`    | Sends the weekly digest                                                                                 |
+| `/api/cron/digest`    | `30 7 * * 1`   | Catch-up run: sends digests the first run did not reach, or gave back after a failed send               |
+| `/api/cron/alerts`    | `37 6 * * *`   | Sends alerts held in quiet hours, retries failed sends, and raises the silent-TV alert                  |
 
 The Hobby plan runs crons at most once a day and at an approximate time, which both jobs tolerate. Without Supabase or `RESEND_API_KEY`, the jobs answer `200` with a `skipped` reason.
 
 ## Weekly digest
 
 Set `RESEND_API_KEY` and `DIGEST_FROM`. Without them the digest job does nothing. Users turn the digest on in Settings.
+
+Each run sends in groups of five and stops starting new groups after 45 seconds. Users it did not reach are sent by the catch-up run half an hour later. A user is claimed before the digest is built, so a digest is not sent twice when runs overlap; if the send fails, the claim is given back and the catch-up run tries again.
 
 ## Demo-only deployment
 

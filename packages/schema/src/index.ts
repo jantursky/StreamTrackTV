@@ -186,6 +186,10 @@ export type EventsResponse = z.infer<typeof eventsResponseSchema>
 export const apiErrorSchema = z.object({
   error: z.enum(['invalid_payload', 'unauthorized', 'rate_limited', 'not_found', 'server_error']),
   message: z.string(),
+  /** Id of the request, also sent as `X-Request-Id`; quote it when reporting a problem. Added in 1.5.0. */
+  requestId: z.string().optional(),
+  /** Every validation problem of an `invalid_payload` body, not only the first. Added in 1.5.0. */
+  issues: z.array(z.object({ path: z.string(), message: z.string() })).optional(),
 })
 export type ApiError = z.infer<typeof apiErrorSchema>
 

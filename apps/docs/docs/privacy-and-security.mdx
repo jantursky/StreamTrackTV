@@ -38,6 +38,14 @@ The TV records when the app is opened and what happens at its PIN lock: lock scr
 - The server stores only a hash of it. A database leak does not reveal usable tokens.
 - A revoked device cannot be reactivated. Pair it again instead.
 - Pairing codes are short lived (10 minutes) and stored hashed. The poll token stays on the TV.
+- A personal access token starts with `stp_`, is shown once, and is stored only as a hash. You can have 10 active tokens at most and revoke any of them at once. The security page lists names and dates, never a value.
+- The webhook signing secret is shown once and cannot be read back. Replacing it stops the old one at once.
+
+## Alerts
+
+- Alert emails and webhook calls carry the kind, the device name, the time and the value. App names are left out unless you turn them on.
+- A webhook address must be `https`. Private and loopback addresses are refused, and redirects are not followed.
+- Alerts are only evaluated for devices that synced, and nothing is sent for a kind you have not turned on.
 
 ## Row level security
 
@@ -55,7 +63,7 @@ Pages send a nonce-based Content Security Policy, HSTS, `X-Frame-Options: DENY` 
 
 ## Retention and deletion
 
-You choose how long buckets are kept (365 days by default), and a daily job removes older rows. You can delete one device's data or the whole account from the settings page. Because you host the database, you can also delete rows directly.
+You choose how long buckets are kept (365 days by default), and a daily job removes older rows. On the TV, rows the server has accepted are removed locally after 90 days. You can delete one device's data or the whole account from the settings page. Because you host the database, you can also delete rows directly.
 
 ## Share links
 

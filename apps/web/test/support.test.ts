@@ -347,10 +347,7 @@ describe('supabase query helpers', () => {
       return Promise.resolve(ok(all.slice(from, to + 1)))
     })
     expect(rows).toEqual(all)
-    expect(pages).toEqual([
-      [0, 999],
-      [1000, 1999],
-      [2000, 2999],
-    ])
+    // Page 0 first, then a group of six at once, so pages past the end (here 3000 to 6000) are requested too.
+    expect(pages.map(([from]) => from)).toEqual([0, 1000, 2000, 3000, 4000, 5000, 6000])
   })
 })

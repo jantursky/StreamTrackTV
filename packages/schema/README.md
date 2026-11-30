@@ -41,7 +41,7 @@ What it exports:
 
 **Errors and constants**
 
-- `apiErrorSchema` for every non-2xx response.
+- `apiErrorSchema` for every non-2xx response. `requestId` (also sent as `X-Request-Id`) and `issues` are optional, so bodies from older servers still parse.
 - `KEY_CLASSES`, `SCHEMA_VERSION` and `PAIR_CODE_ALPHABET`, the characters of a pairing code.
 - `LIMITS`, the numeric limits the API enforces and the app respects: rows per payload, string lengths, the pairing code length and lifetime, the PIN length (`pinMinLength`, `pinMaxLength`), the PIN reset lifetime (`pinResetTtlSeconds`) and the event limits (`maxEventsPerBatch`, `maxEventValue`, `maxStoredEvents`, `maxEventFutureMs`).
 

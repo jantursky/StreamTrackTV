@@ -181,9 +181,25 @@ per poll token per 10 minutes. Confirmation on the web is limited to 10 attempts
 
 ## Dashboard endpoints
 
+### `GET /api/v1/totals`
+
+Daily totals per device for scripts. Requires a personal access token (`Authorization: Bearer stp_…`); session cookies and device tokens are refused.
+
+| Parameter | Required | Value                                                                 |
+| --------- | -------- | --------------------------------------------------------------------- |
+| `from`    | yes      | `YYYY-MM-DD`                                                          |
+| `to`      | yes      | `YYYY-MM-DD`, not before `from`, at most 366 days including both ends |
+| `device`  | no       | Device id of the token's owner; all devices when left out             |
+| `limit`   | no       | 1 to 1000, default 200                                                |
+| `cursor`  | no       | `nextCursor` from the previous answer                                 |
+
+Answer: `{ "rows": [{ "day", "deviceId", "screenOnMs", "keyPresses", "foregroundMs" }], "nextCursor": string | null }`.
+Rows are ordered by `(day, deviceId)`. The cursor is keyset, not offset, so pages neither repeat nor skip rows.
+Errors: `400 invalid_payload`, `401`, `404 not_found` for a foreign device, `429` with `Retry-After` past 120 requests per token per hour.
+
 ### `GET /api/v1/export`
 
-Downloads the signed-in user's buckets. Requires the session cookie; reads go through row level security.
+Downloads the owner's buckets. Accepts the session cookie, or `Authorization: Bearer stp_…` with the same query and output. A session reads through row level security; a token reads through the service role, scoped to its owner in code.
 
 | Parameter | Required | Value                                       |
 | --------- | -------- | ------------------------------------------- |
@@ -228,27 +244,30 @@ The dashboard changes data through Next.js server actions, not public endpoints.
 session and validates its input with zod. Writes go through the session client, so row level security
 applies, except where the table says the secret key is used.
 
-| Action                               | Effect                                                                                                                                   |
-| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| `pairDevice`                         | Confirms a pairing code shown on the TV (10 attempts per 10 minutes); uses the secret key, since pairing codes are not readable by users |
-| `updateDevice`                       | Renames a device and assigns it to a household member                                                                                    |
-| `revokeDevice`                       | Revokes a device for good; its token stops working at once                                                                               |
-| `deleteDeviceData`                   | Deletes all buckets of one device; needs the device name typed again                                                                     |
-| `setAppCategory`                     | Moves an app to another category                                                                                                         |
-| `addMember`, `deleteMember`          | Manages household members                                                                                                                |
-| `addGoal`, `deleteGoal`              | Manages daily and weekly limits                                                                                                          |
-| `saveSettings`                       | Time zone, language, retention and the weekly digest                                                                                     |
-| `adoptTimeZone`                      | Sets the browser's time zone on the first dashboard visit, only while the account has none                                               |
-| `createShareLink`, `revokeShareLink` | Read-only links at `/s/<token>` for 1, 7 or 30 days (the database refuses more), optionally for one device                               |
-| `deleteAccount`                      | Deletes the user and, through cascades, every row they own; uses the secret key for the Auth admin call                                  |
+| Action                                             | Effect                                                                                                                                   |
+| -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `pairDevice`                                       | Confirms a pairing code shown on the TV (10 attempts per 10 minutes); uses the secret key, since pairing codes are not readable by users |
+| `updateDevice`                                     | Renames a device and assigns it to a household member                                                                                    |
+| `revokeDevice`                                     | Revokes a device for good; its token stops working at once                                                                               |
+| `deleteDeviceData`                                 | Deletes all buckets of one device; needs the device name typed again                                                                     |
+| `setAppCategory`                                   | Moves an app to another category                                                                                                         |
+| `addMember`, `deleteMember`                        | Manages household members                                                                                                                |
+| `addGoal`, `deleteGoal`                            | Manages daily and weekly limits                                                                                                          |
+| `saveSettings`                                     | Time zone, language, retention and the weekly digest                                                                                     |
+| `adoptTimeZone`                                    | Sets the browser's time zone on the first dashboard visit, only while the account has none                                               |
+| `saveAlerts`, `saveWebhook`, `rotateWebhookSecret` | Alert kinds, quiet hours, email, and the webhook address and signing secret (the secret is returned once)                                |
+| `createApiToken`, `revokeApiToken`                 | Personal access tokens: up to 10 active, the value is returned once and only its hash is stored                                          |
+| `createShareLink`, `revokeShareLink`               | Read-only links at `/s/<token>` for 1, 7 or 30 days (the database refuses more), optionally for one device                               |
+| `deleteAccount`                                    | Deletes the user and, through cascades, every row they own; uses the secret key for the Auth admin call                                  |
 
 ## Scheduled jobs
 
-Both run on Vercel Cron (see `vercel.json`) and require `Authorization: Bearer <CRON_SECRET>`.
+All jobs run on Vercel Cron (see `vercel.json`) and require `Authorization: Bearer <CRON_SECRET>`.
 
 | Endpoint                  | Schedule (UTC) | Effect                                                                                                                           |
 | ------------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | `GET /api/cron/retention` | Daily, 03:17   | Deletes buckets past each user's retention, devices that never synced a day after pairing, and expired codes, links and counters |
 | `GET /api/cron/digest`    | Mondays, 07:00 | Emails last week's summary to users who opted in, through Resend                                                                 |
+| `GET /api/cron/alerts`    | Daily, 06:37   | Sends held alerts after quiet hours, retries failed sends, raises the silent-TV alert                                            |
 
 Without Supabase or `RESEND_API_KEY` the jobs answer `200` with a `skipped` reason.

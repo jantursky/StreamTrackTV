@@ -168,6 +168,23 @@ describe('apiErrorSchema', () => {
     expect(apiErrorSchema.safeParse({ error: 'rate_limited', message: 'Slow down' }).success).toBe(true)
     expect(apiErrorSchema.safeParse({ error: 'teapot', message: 'no' }).success).toBe(false)
   })
+
+  it('parses bodies from before and after the diagnostics fields were added', () => {
+    const old = { error: 'invalid_payload', message: 'usage.0.day: Required' }
+    expect(apiErrorSchema.parse(old)).toEqual(old)
+
+    const current = {
+      error: 'invalid_payload',
+      message: 'usage.0.day: Required',
+      requestId: '6f1c2a3e-0000-4000-8000-000000000001',
+      issues: [
+        { path: 'usage.0.day', message: 'Required' },
+        { path: 'keys.1.count', message: 'Expected number' },
+      ],
+    }
+    expect(apiErrorSchema.parse(current)).toEqual(current)
+    expect(apiErrorSchema.safeParse({ ...old, issues: [{ path: 'a' }] }).success).toBe(false)
+  })
 })
 
 describe('bucketKey', () => {

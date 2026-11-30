@@ -27,6 +27,10 @@ Bullets for the "Things to know" section of the repository's `SECURITY.md`, plus
 - Time zones are stored per device (`devices.timezone`, as reported by the TV) and per account
   (`settings.timezone`, from the browser at sign-up or first visit, or chosen in settings).
 
+## Known gap: webhook DNS rebinding
+
+Webhook addresses are checked twice: when they are saved, and again before each send. Each check resolves the name and refuses any private, loopback or link-local address. The send then makes its own connection, so a name whose answer changes between the check and the request could still reach a private address. The request has no redirects and a 5 second timeout, and the body is capped at 4 KiB, which limits what such a request can do. The complete fix is to pin the connection to the checked address or to run the sender behind an egress proxy that blocks private ranges. Until one of those is in place, keep the webhook feature behind deployment egress rules where that matters.
+
 ## Details
 
 **Tokens.** `generateToken` draws 32 bytes from `crypto.randomBytes` and encodes them as base64url (43

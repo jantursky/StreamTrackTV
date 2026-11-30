@@ -40,6 +40,9 @@ class MigrationTest {
             assertEquals(3L, db.singleLong("SELECT count FROM key_buckets"))
             assertEquals(5000L, db.singleLong("SELECT screenOnMs FROM screen_buckets"))
             assertEquals("Netflix", db.singleText("SELECT label FROM app_labels"))
+            for (index in listOf("index_usage_buckets_sent", "index_key_buckets_sent", "index_screen_buckets_sent")) {
+                assertEquals(index, db.singleText("SELECT name FROM sqlite_master WHERE type = 'index' AND name = '$index'"))
+            }
             assertEquals(
                 "security_events",
                 db.singleText("SELECT name FROM sqlite_master WHERE type = 'table' AND name = 'security_events'"),
@@ -81,7 +84,7 @@ class MigrationTest {
 
     private companion object {
         const val DB_NAME = "migration-test.db"
-        const val CURRENT_VERSION = 2
+        const val CURRENT_VERSION = 3
         const val SCHEMA_DIR = "schemas/com.jantursky.streamtracktv.data.db.StreamTrackDatabase"
     }
 }

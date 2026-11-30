@@ -5,6 +5,8 @@
   "buildCommand": "cd ../.. && bun run build",
   "crons": [
     { "path": "/api/cron/retention", "schedule": "17 3 * * *" },
-    { "path": "/api/cron/digest", "schedule": "0 7 * * 1" }
+    { "path": "/api/cron/digest", "schedule": "0 7 * * 1" },
+    { "path": "/api/cron/digest", "schedule": "30 7 * * 1" },
+    { "path": "/api/cron/alerts", "schedule": "37 6 * * *" }
   ]
 }

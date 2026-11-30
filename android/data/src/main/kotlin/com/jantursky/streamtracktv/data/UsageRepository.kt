@@ -93,6 +93,12 @@ class UsageRepository(private val dao: BucketDao) {
 
     suspend fun deleteAll() = dao.deleteAll()
 
+    /** Deletes uploaded rows from before [cutoff], the day that must stay on the TV for the last 90 days. */
+    suspend fun pruneSent(cutoff: LocalDate) = dao.pruneSentBefore(cutoff.toString())
+
+    /** Drops usage and screen rows of the days from [from] to [to], inclusive. Used when the zone changes. */
+    suspend fun deleteDays(from: LocalDate, to: LocalDate) = dao.deleteWindow(from.toString(), to.toString())
+
     companion object {
         /** The app's on-disk store. */
         fun open(context: Context): UsageRepository = UsageRepository(StreamTrackDatabase.create(context).buckets())

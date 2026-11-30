@@ -15,6 +15,7 @@ import com.jantursky.streamtracktv.core.model.HourSlot
 import com.jantursky.streamtracktv.core.model.ScreenBucket
 import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpStatusCode
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.runTest
 import org.junit.Rule
@@ -35,10 +36,19 @@ class SyncWorkerTest {
 
     private val retries = mutableListOf<Long>()
 
-    private suspend fun TestScope.run(answer: Answer, collect: suspend () -> Unit = {}): ListenableWorker.Result {
+    private suspend fun TestScope.freshStores(): Stores {
         val stores = Stores(backgroundScope, folder.newFolder())
         stores.settings.setServerUrl("https://tv.example.com")
         stores.credentials.save("t".repeat(64))
+        return stores
+    }
+
+    private suspend fun TestScope.run(
+        answer: Answer,
+        stores: Stores? = null,
+        collect: suspend () -> Unit = {},
+    ): ListenableWorker.Result {
+        val stores = stores ?: freshStores()
         stores.usage.record(BucketSet(screen = listOf(ScreenBucket(HourSlot(LocalDate.parse("2026-11-08"), 1), 1000))))
         val engine = SyncEngine(FakeServer(listOf(answer)).api, stores.usage, stores.settings, stores.credentials, stores.securityLog)
         val factory =
@@ -48,7 +58,9 @@ class SyncWorkerTest {
                     workerClassName: String,
                     workerParameters: WorkerParameters,
                 ) =
-                    SyncWorker(appContext, workerParameters, collect, engine, retries::add)
+                    SyncWorker(appContext, workerParameters, collect, engine, retries::add) { cutoff ->
+                        stores.usage.pruneSent(cutoff)
+                    }
             }
         return TestListenableWorkerBuilder<SyncWorker>(context).setWorkerFactory(factory).build().doWork()
     }
@@ -96,5 +108,36 @@ class SyncWorkerTest {
     fun `a revoked device ends the run quietly`() =
         runTest {
             assertEquals(ListenableWorker.Result.success(), run(json("{}", HttpStatusCode.Unauthorized)))
+        }
+
+    private suspend fun Stores.countScreenOn(day: LocalDate): Int =
+        db
+            .buckets()
+            .observeScreen(day.toString(), day.toString())
+            .first()
+            .size
+
+    @Test
+    fun `a successful upload deletes uploaded rows older than 90 days`() =
+        runTest {
+            val stores = freshStores()
+            val old = LocalDate.now().minusDays(100)
+            stores.usage.record(BucketSet(screen = listOf(ScreenBucket(HourSlot(old, 9), 1000))))
+            stores.usage.markSent(stores.usage.pending())
+
+            assertEquals(ListenableWorker.Result.success(), run(ok, stores = stores))
+            assertEquals(0, stores.countScreenOn(old))
+        }
+
+    @Test
+    fun `a failed sync prunes nothing`() =
+        runTest {
+            val stores = freshStores()
+            val old = LocalDate.now().minusDays(100)
+            stores.usage.record(BucketSet(screen = listOf(ScreenBucket(HourSlot(old, 9), 1000))))
+            stores.usage.markSent(stores.usage.pending())
+
+            run(json("{}", HttpStatusCode.ServiceUnavailable), stores = stores)
+            assertEquals(1, stores.countScreenOn(old))
         }
 }

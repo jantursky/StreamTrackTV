@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-11-30
+
+### Added
+
+- `apiErrorSchema` accepts an optional `requestId` and optional `issues` (path and message per problem). Bodies without them still parse, so older servers stay valid.
+
 ## [1.4.0] - 2026-11-25
 
 ### Changed

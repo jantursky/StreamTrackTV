@@ -14,6 +14,8 @@ import androidx.work.WorkerParameters
 import com.jantursky.streamtracktv.core.model.SyncInterval
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
+import java.time.LocalDate
+import java.time.ZoneId
 import java.util.concurrent.TimeUnit
 
 /**
@@ -27,6 +29,8 @@ class SyncWorker(
     private val collect: suspend () -> Unit,
     private val engine: SyncEngine,
     private val retryAfter: (seconds: Long) -> Unit,
+    /** Deletes uploaded rows older than the cutoff day, called after each successful upload. */
+    private val prune: suspend (cutoff: LocalDate) -> Unit,
 ) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {
         try {
@@ -35,7 +39,12 @@ class SyncWorker(
             // Usage access was revoked; the keys and screen rows already stored still go out.
         }
         return when (val outcome = engine.sync()) {
-            is SyncOutcome.Synced, SyncOutcome.NotPaired, SyncOutcome.Unauthorized -> {
+            is SyncOutcome.Synced -> {
+                prune(LocalDate.now(ZoneId.systemDefault()).minusDays(UPLOADED_RETENTION_DAYS))
+                Result.success()
+            }
+
+            SyncOutcome.NotPaired, SyncOutcome.Unauthorized -> {
                 Result.success()
             }
 
@@ -51,6 +60,9 @@ class SyncWorker(
         }
     }
 }
+
+/** Uploaded rows stay on the TV this many days, then are deleted; unsent rows are kept whatever their age. */
+const val UPLOADED_RETENTION_DAYS: Long = 90
 
 /** Periodic sync on the user's interval with exponential backoff, plus "sync now". */
 class SyncScheduler(private val workManager: WorkManager) {
