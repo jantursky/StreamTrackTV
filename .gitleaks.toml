@@ -1,0 +1,10 @@
+# Secret scanning rules for gitleaks (CI: .github/workflows/security.yml). The default rules stay on.
+title = "StreamTrack TV"
+
+[extend]
+useDefault = true
+
+# Allowlists name the reason for each entry, so a new one needs the same justification in review.
+[[allowlists]]
+description = "Illustrative values in the public API reference (example pollToken and pairing codes), not live credentials."
+paths = ['''^apps/docs/docs/api\.mdx$''']

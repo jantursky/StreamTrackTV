@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>CyclomaticComplexMethod:MinutesEntry.kt$@Composable fun MinutesEntryScreen( title: String, kind: EntryKind, current: Int?, onSave: (Int?) -&gt; Unit, onBack: () -&gt; Unit, weekendRow: (() -&gt; Unit)? = null, )</ID>
+    <ID>CyclomaticComplexMethod:SettingsScreen.kt$@Composable private fun SettingsEditScreen(edit: SettingsEdit, settings: Settings, viewModel: SettingsViewModel, show: (SettingsEdit?) -&gt; Unit)</ID>
+    <ID>LongParameterList:Reminders.kt$( goals: List&lt;Goal&gt;, bedtime: BedtimeWindow?, enabled: Boolean, day: DaySummary, nowMs: Long, zone: ZoneId, interactive: Boolean, shown: Set&lt;String&gt;, lastBedtimeMs: Long?, )</ID>
+    <ID>LongParameterList:RemindersTest.kt$RemindersTest$( goals: List&lt;Goal&gt; = listOf(screenLimit, appLimit), bedtime: BedtimeWindow? = null, enabled: Boolean = true, day: DaySummary = summary(0), nowMs: Long = at("2026-11-08T15:00"), interactive: Boolean = true, shown: Set&lt;String&gt; = emptySet(), lastBedtimeMs: Long? = null, )</ID>
+    <ID>TooManyFunctions:SettingsRepository.kt$SettingsRepository</ID>
+  </CurrentIssues>
+</SmellBaseline>

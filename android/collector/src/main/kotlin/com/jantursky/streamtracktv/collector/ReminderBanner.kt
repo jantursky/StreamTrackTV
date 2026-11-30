@@ -4,6 +4,7 @@ import android.content.Context
 import android.graphics.PixelFormat
 import android.os.Handler
 import android.os.Looper
+import android.util.Log
 import android.view.Gravity
 import android.view.View
 import android.view.WindowManager
@@ -32,7 +33,8 @@ class ReminderBanner(private val context: Context) {
                 windows.addView(banner, layoutParams())
                 current = banner
                 handler.postDelayed(dismiss, DISMISS_MS)
-            } catch (refused: RuntimeException) {
+            } catch (refused: WindowManager.BadTokenException) {
+                Log.w(TAG, "Banner window refused, showing a toast instead", refused)
                 Toast.makeText(context, text, Toast.LENGTH_LONG).show()
             }
         }
@@ -115,11 +117,14 @@ fun reminderText(context: Context, reminder: Reminder, appLabel: (String) -> Str
     }
 
 private const val FULL_PERCENT = 100
+private const val TAG = "ReminderBanner"
+private const val MILLIS_PER_MINUTE = 60_000.0
+private const val MINUTES_PER_HOUR = 60L
 
 private fun remainingText(context: Context, remainingMs: Long): String {
-    val minutes = ceil(remainingMs.coerceAtLeast(0) / 60_000.0).toLong()
-    return if (minutes >= 60) {
-        context.getString(R.string.reminder_duration_hours, minutes / 60, minutes % 60)
+    val minutes = ceil(remainingMs.coerceAtLeast(0) / MILLIS_PER_MINUTE).toLong()
+    return if (minutes >= MINUTES_PER_HOUR) {
+        context.getString(R.string.reminder_duration_hours, minutes / MINUTES_PER_HOUR, minutes % MINUTES_PER_HOUR)
     } else {
         context.getString(R.string.reminder_duration_minutes, minutes)
     }

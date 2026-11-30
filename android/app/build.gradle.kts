@@ -1,6 +1,13 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.cyclonedx)
+}
+
+// SBOM of the runtime dependencies that ship in the release APK; the release workflow attaches it to the GitHub release.
+tasks.named<org.cyclonedx.gradle.CyclonedxDirectTask>("cyclonedxDirectBom") {
+    includeConfigs.set(listOf("releaseRuntimeClasspath"))
+    jsonOutput.set(layout.buildDirectory.file("sbom/streamtrack-tv-android.cdx.json"))
 }
 
 val appVersionName = providers.gradleProperty("APP_VERSION_NAME").get()

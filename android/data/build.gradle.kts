@@ -7,6 +7,9 @@ plugins {
 
 android {
     namespace = "com.jantursky.streamtracktv.data"
+
+    // Exported schemas, so MigrationTestHelper can read version 1 and check the latest version under Robolectric.
+    sourceSets["test"].assets.srcDir("$projectDir/schemas")
 }
 
 room {
@@ -25,6 +28,7 @@ dependencies {
     testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.robolectric)
     testImplementation(libs.androidx.test.core)
+    testImplementation(libs.androidx.room.testing)
 
     androidTestImplementation(libs.kotlin.test)
     androidTestImplementation(libs.kotlinx.coroutines.test)

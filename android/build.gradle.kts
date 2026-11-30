@@ -67,6 +67,7 @@ detekt {
     buildUponDefaultConfig = true
     parallel = true
     config.setFrom(file("config/detekt/detekt.yml"))
+    baseline = file("config/detekt/baseline.xml")
     source.setFrom(
         listOf("app", "core", "data", "collector", "sync", "ui").flatMap { module ->
             listOf(
