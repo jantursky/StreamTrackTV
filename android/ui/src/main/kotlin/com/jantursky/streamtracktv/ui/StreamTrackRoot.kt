@@ -54,6 +54,8 @@ import com.jantursky.streamtracktv.ui.privacy.PrivacyViewModel
 import com.jantursky.streamtracktv.ui.settings.SettingsRoute
 import com.jantursky.streamtracktv.ui.settings.SettingsViewModel
 import com.jantursky.streamtracktv.ui.setup.SetupRoute
+import com.jantursky.streamtracktv.ui.storage.StorageChoiceRoute
+import com.jantursky.streamtracktv.ui.storage.StorageChoiceViewModel
 import com.jantursky.streamtracktv.ui.theme.LocalPalette
 import com.jantursky.streamtracktv.ui.theme.PillShape
 import com.jantursky.streamtracktv.ui.theme.SafeArea
@@ -70,7 +72,7 @@ enum class Destination(val label: Int) {
 
 fun navTag(destination: Destination) = "nav-${destination.name.lowercase()}"
 
-/** Pairing until a device token exists, then the main shell. */
+/** The start screen: lock, storage choice or pairing when needed, then the main shell. */
 @Composable
 fun StreamTrackRoot(graph: UiGraph) {
     val settings by graph.settings.settings.collectAsStateWithLifecycle(null)
@@ -86,11 +88,12 @@ fun StreamTrackRoot(graph: UiGraph) {
                 .fillMaxSize()
                 .background(LocalPalette.current.canvas),
         ) {
-            when {
-                locked == null -> Unit
-                locked == true -> LockRoute(graph)
-                paired == true -> MainShell(graph)
-                paired == false -> PairingRoute(viewModel { PairingViewModel(graph) })
+            when (startRoute(locked, paired, settings != null, settings?.storageChoice)) {
+                StartRoute.WAITING -> Unit
+                StartRoute.LOCK -> LockRoute(graph)
+                StartRoute.CHOOSE_STORAGE -> StorageChoiceRoute(viewModel { StorageChoiceViewModel(graph) })
+                StartRoute.PAIR -> PairingRoute(viewModel { PairingViewModel(graph) })
+                StartRoute.MAIN -> MainShell(graph)
             }
         }
     }

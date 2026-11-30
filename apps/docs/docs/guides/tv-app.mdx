@@ -90,6 +90,8 @@ In Settings, Apps, you can exclude an app. It is neither recorded nor uploaded f
 
 ## Data on the device
 
+The first start asks where the data goes: keep it on this TV only, or send it to a server you set up. Keeping it on the TV sends nothing. Unsent data is then deleted after 365 days, and Settings offers Connect to a server at any time. Choosing the server pairs the TV, and the data kept so far is uploaded with the next sync.
+
 The app keeps hourly buckets in a local database, with absolute values per hour. A row whose value changes is marked unsent. The sync worker sends unsent rows in batches of at most 2000 rows per kind and 900 KiB of JSON, and marks exactly the sent values as sent. A repeated upload changes nothing, because the server stores absolute values. A `401` removes the token and returns the app to pairing. A `429` with `Retry-After` schedules one more sync after that delay. Without it, and on `5xx` and network errors, the worker retries with exponential backoff. A `400` or `413` halves the batch and tries again. A single row that is still refused is set aside, counted on the Privacy screen, and sent again only if its value changes. Other `4xx` responses stop the run.
 
 Rows the server has accepted are removed from the TV 90 days after they were sent. The removal runs after a successful sync and never touches unsent rows, so a TV that stays offline keeps everything until it syncs again.

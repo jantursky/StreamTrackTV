@@ -125,6 +125,22 @@ abstract class BucketDao {
     @Query("DELETE FROM screen_buckets WHERE sent = 1 AND day < :cutoffDay")
     protected abstract suspend fun pruneScreenSent(cutoffDay: String)
 
+    /** Deletes rows that were never sent, older than the cutoff. Used when the TV keeps its data locally only. */
+    open suspend fun pruneUnsentBefore(cutoffDay: String) {
+        pruneUsageUnsent(cutoffDay)
+        pruneKeysUnsent(cutoffDay)
+        pruneScreenUnsent(cutoffDay)
+    }
+
+    @Query("DELETE FROM usage_buckets WHERE sent = 0 AND day < :cutoffDay")
+    protected abstract suspend fun pruneUsageUnsent(cutoffDay: String)
+
+    @Query("DELETE FROM key_buckets WHERE sent = 0 AND day < :cutoffDay")
+    protected abstract suspend fun pruneKeysUnsent(cutoffDay: String)
+
+    @Query("DELETE FROM screen_buckets WHERE sent = 0 AND day < :cutoffDay")
+    protected abstract suspend fun pruneScreenUnsent(cutoffDay: String)
+
     @Query("SELECT * FROM usage_buckets WHERE day BETWEEN :from AND :to")
     abstract fun observeUsage(from: String, to: String): Flow<List<UsageBucketEntity>>
 
