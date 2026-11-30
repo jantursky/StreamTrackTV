@@ -22,10 +22,33 @@ export function jsonResponse(
 export function apiError(
   error: ApiError['error'],
   message: string,
-  init: { status?: number; headers?: Record<string, string> } = {},
+  init: { status?: number; headers?: Record<string, string>; issues?: ApiError['issues'] } = {},
 ): Response {
-  const body: ApiError = { error, message }
+  const body: ApiError = init.issues ? { error, message, issues: init.issues } : { error, message }
   return jsonResponse(body, { status: init.status ?? STATUS[error], headers: init.headers })
+}
+
+/**
+ * Adds the request id to every answer as `X-Request-Id`, and to the body of an error answer, so a user can
+ * quote the id and the server log finds the request. Success bodies are left as they are.
+ */
+export async function withRequestId(response: Response, requestId: string): Promise<Response> {
+  const headers = new Headers(response.headers)
+  headers.set('X-Request-Id', requestId)
+  if (response.status < 400 || !headers.get('content-type')?.includes('application/json')) {
+    return new Response(response.body, { status: response.status, headers })
+  }
+  const text = await response.text()
+  let body: unknown
+  try {
+    body = JSON.parse(text)
+  } catch {
+    return new Response(text, { status: response.status, headers })
+  }
+  if (typeof body !== 'object' || body === null || !('error' in body)) {
+    return new Response(text, { status: response.status, headers })
+  }
+  return new Response(JSON.stringify({ ...body, requestId }), { status: response.status, headers })
 }
 
 export type BodyResult = { ok: true; value: unknown } | { ok: false; response: Response }
@@ -80,6 +103,11 @@ export function describeIssues(error: z.ZodError): string {
   return path ? `${path}: ${issue.message}` : issue.message
 }
 
+/** Every validation problem as `{ path, message }`, so a client can show all of them, not only the first. */
+export function listIssues(error: z.ZodError): { path: string; message: string }[] {
+  return error.issues.map((issue) => ({ path: issue.path.map(String).join('.'), message: issue.message }))
+}
+
 /** Parses a body with a schema; a failure is already the 400 response. */
 export async function parseBody<T>(
   request: Request,
@@ -89,6 +117,9 @@ export async function parseBody<T>(
   const body = await readJsonBody(request, maxBytes)
   if (!body.ok) return body
   const parsed = schema.safeParse(body.value)
-  if (!parsed.success) return { ok: false, response: apiError('invalid_payload', describeIssues(parsed.error)) }
+  if (!parsed.success) {
+    const issues = listIssues(parsed.error)
+    return { ok: false, response: apiError('invalid_payload', describeIssues(parsed.error), { issues }) }
+  }
   return { ok: true, value: parsed.data }
 }

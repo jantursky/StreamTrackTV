@@ -78,6 +78,7 @@ class StreamTrackApplication :
                         { graph.collector.collect() },
                         graph.syncEngine,
                         graph.syncScheduler::retryAfter,
+                        { cutoff -> graph.usage.pruneSent(cutoff) },
                     )
                 }
 

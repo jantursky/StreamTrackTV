@@ -4,6 +4,34 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-11-30
+
+### Added
+
+- Dashboard: alerts by email or to a webhook for a goal reached, the screen on after bedtime, a wrong PIN, and a TV that has not synced for a day. Nothing is sent until a kind is turned on. Quiet hours hold alerts until they end. App names are left out unless turned on.
+- Dashboard: webhook alerts must use https, are signed with HMAC-SHA256 in `X-StreamTrack-Signature`, and the signing secret is shown once and can be replaced.
+- Dashboard: personal access tokens, up to 10 active. A token is shown once, can be revoked at any time, and the security page lists names and dates without values.
+- API: `GET /api/v1/totals` returns daily totals per device to a personal token, with keyset pagination and 120 requests per token per hour.
+- API: `GET /api/v1/export` also accepts a personal token, with the same query and output.
+- API: every response carries an `X-Request-Id` header, and error bodies repeat it as `requestId`.
+- Dashboard: ranges longer than 31 days read a per-day rollup from the database. Totals, app shares, per-day screen time and key counts equal the sums of the hourly rows, and a database test checks this with and without a device filter.
+- TV: key presses are written out when the screen turns off and when the time zone or clock changes, so presses before standby are no longer lost.
+- TV: after a gap, the next collection backfills the days since the last one, up to 7 days back.
+- TV: rows the server has accepted are removed from the TV after 90 days. Unsent rows are kept.
+- Dashboard: the weekly digest runs a catch-up job half an hour after the main run on Mondays.
+
+### Changed
+
+- Dashboard: failed alert deliveries are kept for 90 days, then removed with the other retention data.
+- Dashboard: long ranges fetch their rows in parallel pages. Hour charts and alerts are not shown for ranges longer than 31 days, because they need hourly rows.
+- Digest: users are claimed before their digest is built, so overlapping runs send it once. A failed send is given back for the catch-up run. A run stops starting new groups after 45 seconds.
+- TV: the dashboard builds its model off the main thread and refreshes on resume at most once a minute.
+- TV: the local database moves to schema version 3 with an index on the sent flag. The migration is automatic.
+
+### Fixed
+
+- TV: changing the time zone no longer counts an hour twice. The affected days are re-collected from what Android still reports, so hours Android no longer reports are not restored.
+
 ## [1.4.0] - 2026-11-25
 
 ### Added

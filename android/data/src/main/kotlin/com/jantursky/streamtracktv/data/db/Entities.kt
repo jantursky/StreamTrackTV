@@ -5,7 +5,7 @@ import androidx.room.Index
 import androidx.room.PrimaryKey
 
 /** `sent` is cleared whenever the value changes, so the next sync uploads the new absolute value. */
-@Entity(tableName = "usage_buckets", primaryKeys = ["day", "hour", "packageName"])
+@Entity(tableName = "usage_buckets", primaryKeys = ["day", "hour", "packageName"], indices = [Index(value = ["sent"])])
 data class UsageBucketEntity(
     val day: String,
     val hour: Int,
@@ -14,7 +14,7 @@ data class UsageBucketEntity(
     val sent: Boolean = false,
 )
 
-@Entity(tableName = "key_buckets", primaryKeys = ["day", "hour", "keyClass"])
+@Entity(tableName = "key_buckets", primaryKeys = ["day", "hour", "keyClass"], indices = [Index(value = ["sent"])])
 data class KeyBucketEntity(
     val day: String,
     val hour: Int,
@@ -23,7 +23,7 @@ data class KeyBucketEntity(
     val sent: Boolean = false,
 )
 
-@Entity(tableName = "screen_buckets", primaryKeys = ["day", "hour"])
+@Entity(tableName = "screen_buckets", primaryKeys = ["day", "hour"], indices = [Index(value = ["sent"])])
 data class ScreenBucketEntity(
     val day: String,
     val hour: Int,

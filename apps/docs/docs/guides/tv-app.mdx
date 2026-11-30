@@ -92,6 +92,10 @@ In Settings, Apps, you can exclude an app. It is neither recorded nor uploaded f
 
 The app keeps hourly buckets in a local database, with absolute values per hour. A row whose value changes is marked unsent. The sync worker sends unsent rows in batches of at most 2000 rows per kind and 900 KiB of JSON, and marks exactly the sent values as sent. A repeated upload changes nothing, because the server stores absolute values. A `401` removes the token and returns the app to pairing. A `429` with `Retry-After` schedules one more sync after that delay. Without it, and on `5xx` and network errors, the worker retries with exponential backoff. A `400` or `413` halves the batch and tries again. A single row that is still refused is set aside, counted on the Privacy screen, and sent again only if its value changes. Other `4xx` responses stop the run.
 
+Rows the server has accepted are removed from the TV 90 days after they were sent. The removal runs after a successful sync and never touches unsent rows, so a TV that stays offline keeps everything until it syncs again.
+
+Key presses are written out when the screen turns off and when the time zone or the clock changes, so a press made just before standby is not lost. After a time zone change the TV re-collects the last seven days from what Android still reports for them. Hours Android no longer reports are removed with the old window and are not restored.
+
 Usage events carry no record of a power loss. When the TV boots, or the screen turns on while it was already on, the open app session and screen-on interval end at the last event seen before. A TV that lost power is therefore not counted as on until the next boot.
 
 Pairing polls every 5 seconds and waits out a `Retry-After`. A code's lifetime is measured on the TV's clock from the moment it arrived. After six unclaimed codes the TV stops asking and waits for you.

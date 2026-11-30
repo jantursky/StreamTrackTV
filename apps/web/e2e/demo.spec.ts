@@ -145,6 +145,20 @@ test.describe('demo dashboard', () => {
     await expect(page.getByText('Each cell is the average screen time')).toBeVisible()
   })
 
+  test('alerts and API tokens render read-only, and no token value appears', async ({ page }) => {
+    const errors = watchConsole(page)
+    await page.goto('/demo/settings')
+    const alerts = page.getByRole('region', { name: 'Alerts' })
+    await expect(alerts).toBeVisible()
+    await expect(alerts.getByText('Alerts are set up in your own account.')).toBeVisible()
+    await expect(alerts.getByRole('checkbox').first()).toBeDisabled()
+    await expect(page.getByRole('region', { name: 'API tokens' })).toBeVisible()
+    await page.goto('/demo/security')
+    await expect(page.getByRole('region', { name: 'API tokens' })).toContainText('No tokens yet.')
+    await expect(page.locator('body')).not.toContainText('stp_')
+    expect(errors).toEqual([])
+  })
+
   test('accounts are off in a demo-only deployment', async ({ page }) => {
     await page.goto('/app')
     await expect(page).toHaveURL(/\/demo$/)

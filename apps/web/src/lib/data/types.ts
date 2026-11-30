@@ -64,6 +64,33 @@ export interface Buckets {
   screen: ScreenRow[]
 }
 
+/** The same buckets summed over the hours of each day. Rows have no hour, so hour views cannot take them. */
+export interface DayUsageRow {
+  deviceId: string
+  day: string
+  packageName: string
+  foregroundMs: number
+}
+
+export interface DayKeyRow {
+  deviceId: string
+  day: string
+  keyClass: KeyClass
+  count: number
+}
+
+export interface DayScreenRow {
+  deviceId: string
+  day: string
+  screenOnMs: number
+}
+
+export interface DayBuckets {
+  usage: DayUsageRow[]
+  keys: DayKeyRow[]
+  screen: DayScreenRow[]
+}
+
 export const GOAL_SCOPES = ['device', 'member', 'app', 'category'] as const
 export type GoalScope = (typeof GOAL_SCOPES)[number]
 export const GOAL_METRICS = ['screen_on', 'app_time', 'keypresses'] as const

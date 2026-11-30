@@ -1,4 +1,6 @@
 import { ActionForm, SubmitButton } from '@/components/client/ActionForm'
+import { AlertsPanel } from './AlertsPanel'
+import { TokenManager } from './ApiTokens'
 import { Headline } from '@/components/ui/Headline'
 import { Empty, Panel } from '@/components/ui/Panel'
 import { createShareLink, deleteAccount, revokeShareLink, saveSettings } from '@/lib/account/actions'
@@ -173,6 +175,9 @@ export async function SettingsView({ ws, params }: ViewProps) {
           </ActionForm>
         </Panel>
       </div>
+
+      {await AlertsPanel({ ws })}
+      {await TokenManager({ ws })}
     </div>
   )
 }

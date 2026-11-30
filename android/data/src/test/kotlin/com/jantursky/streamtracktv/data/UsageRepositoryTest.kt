@@ -123,4 +123,27 @@ class UsageRepositoryTest {
             assertTrue(repo.pending().isEmpty())
             assertTrue(repo.labels().isEmpty())
         }
+
+    @Test
+    fun `pruning deletes uploaded rows before the cutoff and never unsent ones`() =
+        runTest {
+            val old = LocalDate.parse("2026-08-01")
+            val recent = LocalDate.parse("2026-11-01")
+            repo.record(
+                BucketSet(
+                    usage = listOf(UsageBucket(HourSlot(old, 9), netflix, 1000), UsageBucket(HourSlot(recent, 9), netflix, 1000)),
+                    screen = listOf(ScreenBucket(HourSlot(old, 9), 500), ScreenBucket(HourSlot(recent, 9), 500)),
+                ),
+            )
+            // Only the old usage row is uploaded; the old screen row stays pending, the recent ones are uploaded.
+            repo.markSent(BucketSet(usage = listOf(UsageBucket(HourSlot(old, 9), netflix, 1000))))
+            repo.markSent(BucketSet(screen = listOf(ScreenBucket(HourSlot(recent, 9), 500))))
+
+            repo.pruneSent(LocalDate.parse("2026-09-01"))
+
+            val remaining = repo.observeDays(old, recent).first()
+            assertEquals(listOf(recent), remaining.usage.map { it.slot.day }, "Old uploaded usage is gone, recent stays")
+            assertEquals(listOf(old, recent), remaining.screen.map { it.slot.day }, "The old unsent screen row survives")
+            assertTrue(repo.pending().screen.any { it.slot.day == old }, "An old unsent row must still be pending")
+        }
 }

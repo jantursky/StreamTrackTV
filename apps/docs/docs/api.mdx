@@ -208,7 +208,7 @@ No authentication.
 
 ## GET /api/v1/export
 
-Downloads the signed-in user's buckets. It needs the session cookie, and reads go through row level security.
+Downloads the signed-in user's buckets. It takes the session cookie, or a personal access token (`Authorization: Bearer stp_…`). A session reads through row level security; a token reads the same data through the service role, scoped to its owner in code.
 
 | Parameter | Required | Value                                       |
 | --------- | -------- | ------------------------------------------- |
@@ -245,6 +245,51 @@ CSV uses CRLF line ends and prefixes cells that start with `=`, `+`, `-` or `@` 
 curl -b cookies.txt "https://your-app.vercel.app/api/v1/export?from=2026-11-01&to=2026-11-08&format=json" -o export.json
 ```
 
+## GET /api/v1/totals
+
+Daily totals per device, for scripts. It takes a personal access token, `Authorization: Bearer stp_…`, and nothing else: session cookies and device tokens are refused. Create a token under Settings → API tokens.
+
+| Parameter | Required | Value                                                                 |
+| --------- | -------- | --------------------------------------------------------------------- |
+| `from`    | yes      | `YYYY-MM-DD`                                                          |
+| `to`      | yes      | `YYYY-MM-DD`, not before `from`, at most 366 days including both ends |
+| `device`  | no       | Device id of the token's owner. All devices when left out.            |
+| `limit`   | no       | 1 to 1000, default 200                                                |
+| `cursor`  | no       | `nextCursor` from the previous answer                                 |
+
+```json
+{
+  "rows": [{ "day": "2026-11-08", "deviceId": "…", "screenOnMs": 7200000, "keyPresses": 412, "foregroundMs": 5400000 }],
+  "nextCursor": "eyJkYXkiOiIyMDI2LTExLTA4In0"
+}
+```
+
+Rows are ordered by day, then device id. Pass `nextCursor` back until it comes back `null`: a row is never repeated or skipped, even when new data arrives between two pages. App names are not included.
+
+Errors: `400 invalid_payload` for a bad date, range, limit or cursor; `401` for a missing or revoked token; `404 not_found` for a device the owner does not have; `429 rate_limited` with `Retry-After` after 120 requests per token per hour.
+
+```bash
+curl -H "Authorization: Bearer $STREAMTRACK_TOKEN" "https://your-app.vercel.app/api/v1/totals?from=2026-11-01&to=2026-11-08"
+```
+
+## Alerts and webhooks
+
+Alerts are set up under Settings → Alerts. Four kinds exist: a goal reached, the screen on after bedtime, a wrong PIN, and a TV that has not synced for a day. Nothing is sent until a kind is turned on.
+
+An alert goes by email, to a webhook address, or both. Alerts raised during quiet hours are held and sent when they end; a held alert older than 12 hours is dropped instead. A failed send is tried again the next day, up to three tries, and then listed as failed on the settings page.
+
+A webhook is an HTTP `POST` with a JSON body:
+
+```json
+{ "kind": "goal", "deviceName": "Living room TV", "occurredAt": "2026-11-08T20:00:00.000Z", "value": 3600000 }
+```
+
+The `app` field is added only when app names are turned on. The request carries `X-StreamTrack-Signature: t=<unix seconds>,v1=<hex>`, where `v1` is the HMAC-SHA256 of `<t>.<body>` with the signing secret. Verify it, and reject a timestamp that is too old, before you trust the body.
+
+- The address must be `https`, without a username or password. Private, loopback and link-local addresses are refused.
+- Redirects are not followed, the request times out after 5 seconds, and the body is at most 4 KiB.
+- The signing secret is shown once, when the address is first saved or the secret is replaced. It cannot be read back afterwards.
+
 ## Where the secret key is used
 
 The Supabase secret key bypasses row level security. Only these server paths use it: the device API (`sync`, `pair/start`, `pair/poll`), confirming a pairing code, the read-only share page `/s/<token>`, the cron jobs and account deletion. Everything else in the dashboard, including export, uses the signed-in user's session.
@@ -253,27 +298,32 @@ The Supabase secret key bypasses row level security. Only these server paths use
 
 The dashboard changes data through Next.js server actions, not public endpoints. Each one checks the session, validates the form with zod and writes through the session client, so row level security applies.
 
-| Action                               | Effect                                                                  |
-| ------------------------------------ | ----------------------------------------------------------------------- |
-| `pairDevice`                         | Confirms a pairing code shown on the TV (10 attempts per 10 minutes)    |
-| `updateDevice`                       | Renames a device and assigns it to a household member                   |
-| `revokeDevice`                       | Revokes a device for good. Its token stops working at once.             |
-| `deleteDeviceData`                   | Deletes all buckets of one device. The device name must be typed again. |
-| `setAppCategory`                     | Moves an app to another category                                        |
-| `addMember`, `deleteMember`          | Manages household members                                               |
-| `addGoal`, `deleteGoal`              | Manages daily and weekly limits                                         |
-| `saveSettings`                       | Time zone, language, retention and the weekly digest                    |
-| `createShareLink`, `revokeShareLink` | Read-only links at `/s/<token>`, optionally for one device              |
-| `deleteAccount`                      | Deletes the user and, through cascades, every row they own              |
+| Action                               | Effect                                                                                   |
+| ------------------------------------ | ---------------------------------------------------------------------------------------- |
+| `pairDevice`                         | Confirms a pairing code shown on the TV (10 attempts per 10 minutes)                     |
+| `updateDevice`                       | Renames a device and assigns it to a household member                                    |
+| `revokeDevice`                       | Revokes a device for good. Its token stops working at once.                              |
+| `deleteDeviceData`                   | Deletes all buckets of one device. The device name must be typed again.                  |
+| `setAppCategory`                     | Moves an app to another category                                                         |
+| `addMember`, `deleteMember`          | Manages household members                                                                |
+| `addGoal`, `deleteGoal`              | Manages daily and weekly limits                                                          |
+| `saveSettings`                       | Time zone, language, retention and the weekly digest                                     |
+| `createShareLink`, `revokeShareLink` | Read-only links at `/s/<token>`, optionally for one device                               |
+| `saveAlerts`                         | Turns alert kinds, quiet hours, the bedtime window and email on or off                   |
+| `saveWebhook`                        | Saves the webhook address, checked first; the first save returns the signing secret once |
+| `rotateWebhookSecret`                | Replaces the signing secret; the new one is returned once                                |
+| `createApiToken`, `revokeApiToken`   | Creates a personal access token (shown once) or revokes one (10 active at most)          |
+| `deleteAccount`                      | Deletes the user and, through cascades, every row they own                               |
 
 ## Scheduled jobs
 
-Both run on Vercel Cron and need `Authorization: Bearer <CRON_SECRET>`.
+All jobs run on Vercel Cron and need `Authorization: Bearer <CRON_SECRET>`.
 
 | Endpoint                  | Schedule (UTC) | Effect                                                                                                                           |
 | ------------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | `GET /api/cron/retention` | Daily, 03:17   | Deletes buckets past each user's retention, expired codes, links and counters, and devices that never synced a day after pairing |
 | `GET /api/cron/digest`    | Mondays, 07:00 | Emails last week's summary to users who opted in, through Resend                                                                 |
+| `GET /api/cron/alerts`    | Daily, 06:37   | Sends alerts held in quiet hours, retries failed sends, and raises the silent-TV alert                                           |
 
 Without Supabase or `RESEND_API_KEY`, the jobs answer `200` with a `skipped` reason.
 
@@ -293,6 +343,8 @@ Every non-2xx response has this shape:
 | `rate_limited`    | 429        | Too many requests in the window                               |
 | `server_error`    | 500        | Unexpected failure. The details stay in the server log.       |
 
+Every response carries an `X-Request-Id` header. Error bodies repeat it as `requestId`, and the server log holds the same id, so a support request can point at one call.
+
 ## Rate limits
 
 | Endpoint                       | Limit                                                        |
@@ -300,6 +352,7 @@ Every non-2xx response has this shape:
 | `POST /api/v1/sync`            | 60 per device per hour                                       |
 | `POST /api/v1/events`          | 60 per device per hour                                       |
 | `POST /api/v1/pin-reset/start` | 5 per device per hour                                        |
+| `GET /api/v1/totals`           | 120 per personal access token per hour                       |
 | `POST /api/v1/pin-reset/poll`  | 240 per poll token per 10 minutes                            |
 | `POST /api/v1/pair/start`      | 10 per client address per hour                               |
 | `POST /api/v1/pair/poll`       | 240 per poll token and 960 per client address per 10 minutes |

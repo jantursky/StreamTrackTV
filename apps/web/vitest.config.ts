@@ -21,8 +21,6 @@ export default defineConfig({
         'src/lib/auth/actions.ts',
         'src/lib/auth/session.ts',
         'src/lib/workspace.ts',
-        'src/lib/digest/run.ts',
-        'src/lib/http/route.ts',
         'src/components/dashboard/Shell.tsx',
         'src/components/auth/AuthCard.tsx',
         // Interfaces only.

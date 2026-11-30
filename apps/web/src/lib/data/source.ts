@@ -1,6 +1,7 @@
 import type {
   AppRecord,
   Buckets,
+  DayBuckets,
   Device,
   Goal,
   Member,
@@ -33,6 +34,11 @@ export interface DashboardSource {
   securityEvents(filter: SecurityEventFilter): Promise<SecurityEventRecord[]>
   /** Buckets of the inclusive day span, for the given devices or all when `null`. */
   buckets(span: { from: string; to: string }, deviceIds: readonly string[] | null): Promise<Buckets>
+  /**
+   * The same buckets summed per day, for ranges where no hour is needed. Long ranges read a database rollup here;
+   * the hourly `buckets` stay the reference.
+   */
+  dayBuckets(span: { from: string; to: string }, deviceIds: readonly string[] | null): Promise<DayBuckets>
 }
 
 /**
@@ -56,5 +62,6 @@ export function sharedSource(source: DashboardSource, deviceId: string | null): 
     shareLinks: () => Promise.resolve([]),
     securityEvents: () => Promise.resolve([]),
     buckets: (span, ids) => source.buckets(span, allowed(ids)),
+    dayBuckets: (span, ids) => source.dayBuckets(span, allowed(ids)),
   }
 }

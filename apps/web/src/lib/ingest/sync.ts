@@ -12,6 +12,8 @@ export interface SyncDeps {
   store: IngestStore
   limiter: RateLimiter
   now: () => Date
+  /** Called once the buckets are stored. Its failure is ignored: the answer to the TV does not depend on it. */
+  afterIngest?: (deviceId: string) => void
 }
 
 /** Keeps the last row for each bucket key, so one payload never upserts the same row twice. */
@@ -45,6 +47,11 @@ export async function handleSync(request: Request, deps: SyncDeps): Promise<Resp
     screen: dedupeBuckets(body.value.screen),
   }
   await deps.store.ingest(device.id, batch)
+  try {
+    deps.afterIngest?.(device.id)
+  } catch {
+    // Alerts are a side job; a failure there must not change what the TV hears.
+  }
 
   const response: SyncResponse = {
     accepted: { usage: batch.usage.length, keys: batch.keys.length, screen: batch.screen.length },

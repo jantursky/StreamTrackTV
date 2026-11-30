@@ -54,6 +54,14 @@ const screenRow = z.object({ device_id: z.string(), day: z.string(), hour: z.num
  * Dashboard data of one user. Works with a session client (row level security applies) and with the
  * service-role client for share links; either way every query filters by `userId` explicitly.
  */
+const rollupSchema = z.object({
+  usage: z.array(
+    z.object({ deviceId: z.string(), day: z.string(), packageName: z.string(), foregroundMs: z.number() }),
+  ),
+  keys: z.array(z.object({ deviceId: z.string(), day: z.string(), keyClass: z.enum(KEY_CLASSES), count: z.number() })),
+  screen: z.array(z.object({ deviceId: z.string(), day: z.string(), screenOnMs: z.number() })),
+})
+
 export function createSupabaseSource(client: SupabaseClient, userId: string, now: () => Date): DashboardSource {
   let settings: Promise<Settings> | undefined
 
@@ -211,6 +219,18 @@ export function createSupabaseSource(client: SupabaseClient, userId: string, now
         receivedAt: r.received_at,
         value: r.value,
       }))
+    },
+    async dayBuckets(span, deviceIds) {
+      if (deviceIds?.length === 0) return { usage: [], keys: [], screen: [] }
+      // One database call sums the hourly rows per day; the result equals `toDayBuckets(buckets(...))`.
+      const result: { data: unknown; error: { message: string } | null } = await client.rpc('dashboard_rollup', {
+        p_user: userId,
+        p_from: span.from,
+        p_to: span.to,
+        p_device_ids: deviceIds,
+      })
+      if (result.error) throw new Error(`dashboard_rollup failed: ${result.error.message}`)
+      return rollupSchema.parse(result.data)
     },
     async buckets(span, deviceIds) {
       if (deviceIds?.length === 0) return { usage: [], keys: [], screen: [] }

@@ -3,6 +3,15 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import pg, { type Client } from 'pg'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
+import {
+  appShares,
+  keysByClass,
+  screenByDay,
+  selectBuckets,
+  toDayBuckets,
+  totals,
+} from '../../src/lib/analytics/aggregate'
+import type { AppInfo, Buckets, DayBuckets } from '../../src/lib/data/types'
 
 /**
  * Runs the real migrations and SQL functions against Postgres. Set TEST_DATABASE_URL to a throwaway
@@ -265,6 +274,117 @@ describe.skipIf(url === undefined)('database', () => {
     expect(await hit('k1')).toBe(true)
   })
 
+  it('keeps security events and the dashboard rollup to their owner', async () => {
+    const device = await addDevice(USER_B, hash(60))
+    await db.query(
+      `insert into public.security_events (device_id, user_id, event_id, type, occurred_at, value)
+       values ($1, $2, gen_random_uuid(), 'app_opened', now(), null)`,
+      [device, USER_B],
+    )
+    await ingest(db, device, 2, 'Netflix')
+    await asUser(USER_A, async (client) => {
+      const events = await client.query('select id from public.security_events where device_id = $1', [device])
+      expect(events.rowCount).toBe(0)
+      const rollup = await client.query<{ r: unknown }>('select public.dashboard_rollup($1, $2, $3, null) as r', [
+        USER_B,
+        '2026-11-01',
+        '2026-11-30',
+      ])
+      expect(rollup.rows[0]?.r).toEqual({ usage: [], keys: [], screen: [] })
+    })
+    await asUser(USER_B, async (client) => {
+      const events = await client.query('select id from public.security_events where device_id = $1', [device])
+      expect(events.rowCount).toBe(1)
+    })
+  })
+
+  it('the dashboard rollup equals the sums of the hourly rows, with and without a device filter', async () => {
+    const living = await addDevice(USER_A, hash(70))
+    const bedroom = await addDevice(USER_A, hash(71))
+    const usageRows = [
+      { day: '2026-11-02', hour: 9, packageName: 'com.netflix.ninja', foregroundMs: 1_000 },
+      { day: '2026-11-02', hour: 10, packageName: 'com.netflix.ninja', foregroundMs: 2_500 },
+      { day: '2026-11-02', hour: 10, packageName: 'com.youtube', foregroundMs: 700 },
+      { day: '2026-11-03', hour: 21, packageName: 'com.netflix.ninja', foregroundMs: 9_000 },
+    ]
+    const keyRows = [
+      { day: '2026-11-02', hour: 9, keyClass: 'dpad', count: 4 },
+      { day: '2026-11-02', hour: 10, keyClass: 'dpad', count: 2 },
+      { day: '2026-11-03', hour: 21, keyClass: 'select', count: 1 },
+    ]
+    const screenRows = [
+      { day: '2026-11-02', hour: 9, screenOnMs: 60_000 },
+      { day: '2026-11-02', hour: 10, screenOnMs: 90_000 },
+      { day: '2026-11-03', hour: 21, screenOnMs: 300_000 },
+    ]
+    const ingestRaw = (device: string, usage: unknown[], keysRaw: unknown[], screenRaw: unknown[]) =>
+      db.query('select public.ingest_sync($1, $2, $3::jsonb, $4::jsonb, $5::jsonb)', [
+        device,
+        'UTC',
+        JSON.stringify(usage),
+        JSON.stringify(keysRaw),
+        JSON.stringify(screenRaw),
+      ])
+    await ingestRaw(living, usageRows, keyRows, screenRows)
+    await ingestRaw(bedroom, usageRows.slice(0, 2), keyRows.slice(0, 1), screenRows.slice(0, 1))
+
+    const from = '2026-11-01'
+    const to = '2026-11-30'
+    const hourly = await db.query<Buckets['usage'][number]>(
+      `select device_id::text as "deviceId", to_char(day, 'YYYY-MM-DD') as day, hour,
+              package_name as "packageName", foreground_ms::int as "foregroundMs"
+         from public.usage_buckets where user_id = $1`,
+      [USER_A],
+    )
+    const hourlyKeys = await db.query<Buckets['keys'][number]>(
+      `select device_id::text as "deviceId", to_char(day, 'YYYY-MM-DD') as day, hour,
+              key_class as "keyClass", count::int as count
+         from public.key_buckets where user_id = $1`,
+      [USER_A],
+    )
+    const hourlyScreen = await db.query<Buckets['screen'][number]>(
+      `select device_id::text as "deviceId", to_char(day, 'YYYY-MM-DD') as day, hour,
+              screen_on_ms::int as "screenOnMs"
+         from public.screen_buckets where user_id = $1`,
+      [USER_A],
+    )
+    const all: Buckets = { usage: hourly.rows, keys: hourlyKeys.rows, screen: hourlyScreen.rows }
+
+    const rollup = async (deviceIds: string[] | null): Promise<DayBuckets> => {
+      const { rows } = await db.query<{ r: DayBuckets }>('select public.dashboard_rollup($1, $2, $3, $4) as r', [
+        USER_A,
+        from,
+        to,
+        deviceIds,
+      ])
+      return rows[0]?.r ?? { usage: [], keys: [], screen: [] }
+    }
+    const expectedFor = (deviceIds: string[] | null) => toDayBuckets(selectBuckets(all, { deviceIds, from, to }))
+
+    const sortBy = <T>(rows: T[], key: (row: T) => string) => [...rows].sort((a, b) => key(a).localeCompare(key(b)))
+    const days = ['2026-11-02', '2026-11-03']
+    const resolve = (packageName: string): AppInfo => ({ packageName, label: packageName, category: 'other' })
+    const assertSame = (actual: DayBuckets, expected: DayBuckets) => {
+      expect(sortBy(actual.usage, (r) => `${r.deviceId}|${r.day}|${r.packageName}`)).toEqual(
+        sortBy(expected.usage, (r) => `${r.deviceId}|${r.day}|${r.packageName}`),
+      )
+      expect(sortBy(actual.keys, (r) => `${r.deviceId}|${r.day}|${r.keyClass}`)).toEqual(
+        sortBy(expected.keys, (r) => `${r.deviceId}|${r.day}|${r.keyClass}`),
+      )
+      expect(sortBy(actual.screen, (r) => `${r.deviceId}|${r.day}`)).toEqual(
+        sortBy(expected.screen, (r) => `${r.deviceId}|${r.day}`),
+      )
+      expect(totals(actual)).toEqual(totals(expected))
+      expect(keysByClass(actual)).toEqual(keysByClass(expected))
+      expect(appShares(actual, resolve)).toEqual(appShares(expected, resolve))
+      expect(screenByDay(actual, days)).toEqual(screenByDay(expected, days))
+    }
+
+    assertSame(await rollup(null), expectedFor(null))
+    assertSame(await rollup([living]), expectedFor([living]))
+    assertSame(await rollup([living, bedroom]), expectedFor([living, bedroom]))
+  })
+
   it('keeps users apart through row level security', async () => {
     const own = await addDevice(USER_B, hash(3))
     await ingest(db, own, 3, 'Netflix')
@@ -338,6 +458,94 @@ describe.skipIf(url === undefined)('database', () => {
       synced,
     ])
     expect(buckets.rows[0]).toEqual({ n: 1 })
+  })
+
+  describe('alerts and personal tokens', () => {
+    it('keeps alert settings, deliveries, webhooks and tokens to their owner', async () => {
+      const device = await addDevice(USER_A, hash(50))
+      await db.query('insert into public.alert_settings (user_id, goal_reached) values ($1, true)', [USER_A])
+      await db.query(
+        `insert into public.alert_deliveries (user_id, device_id, kind, dedupe_key, channel, payload)
+         values ($1, $2, 'goal', 'g1:2026-11-08', 'email', '{}')`,
+        [USER_A, device],
+      )
+      await db.query(
+        "insert into public.webhook_endpoints (user_id, url, secret) values ($1, 'https://hooks.example/a', $2)",
+        [USER_A, 'x'.repeat(40)],
+      )
+      await db.query(
+        "insert into public.api_tokens (user_id, name, token_hash, prefix) values ($1, 'Script', $2, 'stp_abcd')",
+        [USER_A, hash(51)],
+      )
+      await asUser(USER_B, async (client) => {
+        for (const table of ['alert_settings', 'alert_deliveries', 'webhook_endpoints', 'api_tokens']) {
+          const { rows } = await client.query(`select 1 from public.${table}`)
+          expect(rows, table).toHaveLength(0)
+        }
+      })
+      await asUser(USER_A, async (client) => {
+        const { rows } = await client.query('select goal_reached from public.alert_settings')
+        expect(rows).toEqual([{ goal_reached: true }])
+        expect(await failure(client, 'select secret from public.webhook_endpoints')).toMatch(/permission denied/)
+        expect(await failure(client, 'select token_hash from public.api_tokens')).toMatch(/permission denied/)
+        const { rows: webhook } = await client.query('select url from public.webhook_endpoints')
+        expect(webhook).toEqual([{ url: 'https://hooks.example/a' }])
+      })
+    })
+
+    it('never lets a signed-in user write deliveries, token audit or last use', async () => {
+      await asUser(USER_A, async (client) => {
+        expect(
+          await failure(
+            client,
+            "insert into public.alert_deliveries (user_id, device_id, kind, dedupe_key, channel, payload) values ($1, gen_random_uuid(), 'goal', 'x', 'email', '{}')",
+            [USER_A],
+          ),
+        ).toMatch(/permission denied/)
+        expect(
+          await failure(
+            client,
+            "insert into public.api_token_events (user_id, token_id, kind) values ($1, gen_random_uuid(), 'used')",
+            [USER_A],
+          ),
+        ).toMatch(/permission denied/)
+        expect(await failure(client, 'update public.api_tokens set last_used_at = now()')).toMatch(/permission denied/)
+        expect(await failure(client, "update public.api_tokens set name = 'renamed'")).toMatch(/permission denied/)
+      })
+    })
+
+    it('lets the owner revoke a token, and writes a webhook secret without reading it back', async () => {
+      await asUser(USER_A, async (client) => {
+        const created = await client.query(
+          "insert into public.api_tokens (user_id, name, token_hash, prefix) values ($1, 'Dashboard', $2, 'stp_efgh') returning id",
+          [USER_A, hash(52)],
+        )
+        expect(created.rowCount).toBe(1)
+        // The owner revokes by id; the hash is not readable from a session, so it cannot be used to find the row.
+        const revoked = await client.query('update public.api_tokens set revoked_at = now() where id = $1', [
+          (created.rows[0] as { id: string }).id,
+        ])
+        expect(revoked.rowCount).toBe(1)
+        const rotated = await client.query(
+          'update public.webhook_endpoints set secret = $1, rotated_at = now() where user_id = $2',
+          ['y'.repeat(40), USER_A],
+        )
+        expect(rotated.rowCount).toBe(1)
+      })
+    })
+
+    it('stores one delivery per alert and channel, however often the job runs', async () => {
+      const device = await addDevice(USER_A, hash(53))
+      const insert = (channel: string) =>
+        db.query(
+          `insert into public.alert_deliveries (user_id, device_id, kind, dedupe_key, channel, payload)
+           values ($1, $2, 'wrong_pin', 'evt-1', $3, '{}') on conflict do nothing`,
+          [USER_A, device, channel],
+        )
+      expect((await insert('email')).rowCount).toBe(1)
+      expect((await insert('email')).rowCount).toBe(0)
+      expect((await insert('webhook')).rowCount).toBe(1)
+    })
   })
 
   describe('security events', () => {

@@ -14,6 +14,8 @@ export interface EventsDeps {
   devices: Pick<IngestStore, 'deviceByTokenHash'>
   limiter: RateLimiter
   now: () => Date
+  /** Called once the events are stored. Its failure is ignored, as for the sync. */
+  afterIngest?: (deviceId: string) => void
 }
 
 /** A batch holds 100 small events; a few kilobytes more than that is not a TV talking to us. */
@@ -45,6 +47,11 @@ export async function handleEvents(request: Request, deps: EventsDeps): Promise<
   if (future !== -1) return apiError('invalid_payload', `events.${future}.at is too far in the future`)
 
   const accepted = await deps.store.ingest(device.id, body.value.events)
+  try {
+    deps.afterIngest?.(device.id)
+  } catch {
+    // Alerts are a side job; a failure there must not change what the TV hears.
+  }
   const response: EventsResponse = { accepted }
   return jsonResponse(response)
 }

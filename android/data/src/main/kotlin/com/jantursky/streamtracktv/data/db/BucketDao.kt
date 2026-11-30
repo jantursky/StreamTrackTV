@@ -95,6 +95,36 @@ abstract class BucketDao {
         screen.forEach { markScreenSent(it.day, it.hour, it.screenOnMs) }
     }
 
+    /** Removes usage and screen rows of the days from [fromDay] to [toDay]; key counts are kept. */
+    @Transaction
+    open suspend fun deleteWindow(fromDay: String, toDay: String) {
+        deleteUsageDays(fromDay, toDay)
+        deleteScreenDays(fromDay, toDay)
+    }
+
+    @Query("DELETE FROM usage_buckets WHERE day BETWEEN :fromDay AND :toDay")
+    protected abstract suspend fun deleteUsageDays(fromDay: String, toDay: String)
+
+    @Query("DELETE FROM screen_buckets WHERE day BETWEEN :fromDay AND :toDay")
+    protected abstract suspend fun deleteScreenDays(fromDay: String, toDay: String)
+
+    /** Deletes uploaded rows of every kind from before [cutoffDay]. Unsent rows are never deleted. */
+    @Transaction
+    open suspend fun pruneSentBefore(cutoffDay: String) {
+        pruneUsageSent(cutoffDay)
+        pruneKeysSent(cutoffDay)
+        pruneScreenSent(cutoffDay)
+    }
+
+    @Query("DELETE FROM usage_buckets WHERE sent = 1 AND day < :cutoffDay")
+    protected abstract suspend fun pruneUsageSent(cutoffDay: String)
+
+    @Query("DELETE FROM key_buckets WHERE sent = 1 AND day < :cutoffDay")
+    protected abstract suspend fun pruneKeysSent(cutoffDay: String)
+
+    @Query("DELETE FROM screen_buckets WHERE sent = 1 AND day < :cutoffDay")
+    protected abstract suspend fun pruneScreenSent(cutoffDay: String)
+
     @Query("SELECT * FROM usage_buckets WHERE day BETWEEN :from AND :to")
     abstract fun observeUsage(from: String, to: String): Flow<List<UsageBucketEntity>>
 

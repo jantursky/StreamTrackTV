@@ -42,6 +42,9 @@ data class Settings(
     /** Reminder keys already shown, `day|target|threshold|limitMinutes`. Written by the reminder planner. */
     val shownReminders: Set<String> = emptySet(),
     val lastBedtimeReminderMs: Long? = null,
+    /** When usage was last collected successfully, and in which zone, so gaps and zone changes can be handled. */
+    val lastCollectedAtMs: Long? = null,
+    val lastCollectedZone: String? = null,
 ) {
     /** The base limits, every day. */
     val goals: List<Goal>
@@ -135,6 +138,13 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     suspend fun setLightTheme(light: Boolean) = store.edit { it[LIGHT_THEME] = light }
 
+    /** Records a successful usage collection and the zone id it used. */
+    suspend fun recordCollection(atMs: Long, zoneId: String) =
+        store.edit { prefs ->
+            prefs[LAST_COLLECTED_AT] = atMs
+            prefs[LAST_COLLECTED_ZONE] = zoneId
+        }
+
     suspend fun recordSync(record: SyncRecord) =
         store.edit { prefs ->
             prefs[LAST_SYNC_AT] = record.atMs
@@ -166,6 +176,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             remindersEnabled = this[REMINDERS_ENABLED] ?: true,
             shownReminders = this[SHOWN_REMINDERS].orEmpty(),
             lastBedtimeReminderMs = this[LAST_BEDTIME_REMINDER],
+            lastCollectedAtMs = this[LAST_COLLECTED_AT],
+            lastCollectedZone = this[LAST_COLLECTED_ZONE],
         )
 
     private companion object {
@@ -187,6 +199,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val REMINDERS_ENABLED = booleanPreferencesKey("reminders_enabled")
         val SHOWN_REMINDERS = stringSetPreferencesKey("shown_reminders")
         val LAST_BEDTIME_REMINDER = longPreferencesKey("last_bedtime_reminder_ms")
+        val LAST_COLLECTED_AT = longPreferencesKey("last_collected_at_ms")
+        val LAST_COLLECTED_ZONE = stringPreferencesKey("last_collected_zone")
 
         /** Entries look like `com.netflix.ninja=90`; anything else is ignored. */
         fun decodeLimits(entries: Set<String>): Map<String, Int> =

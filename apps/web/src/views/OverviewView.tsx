@@ -26,12 +26,15 @@ import {
   formatPercent,
 } from '@/lib/i18n/format'
 import type { Translate } from '@/lib/i18n/translate'
+import type { DayBuckets } from '@/lib/data/types'
 import { addDays, startOfWeek } from '@/lib/time/days'
 import { parseRange, previousPeriod, rangeDays } from '@/lib/time/range'
 import { viewContext, type ViewContext } from '@/lib/workspace'
 import type { ViewProps } from './types'
 
 const MAX_ALERTS = 5
+/** Ranges longer than this read the per-day rollup instead of hourly rows. */
+const DAY_GRAIN_MIN_DAYS = 31
 const TOP_APPS = 6
 
 function alertText(alert: Alert, ctx: ViewContext, t: Translate, locale: string): string {
@@ -56,23 +59,27 @@ export async function OverviewView({ ws, params, path }: ViewProps) {
   const trendDays = days.length > 1 ? days : rangeDays({ ...range, from: addDays(range.to, -13) })
   const fetchFrom = [previous.from, trendDays[0] ?? range.from].sort()[0] ?? range.from
 
-  const [buckets, goals, members] = await Promise.all([
-    source.buckets({ from: fetchFrom, to: range.to }, ctx.deviceIds),
+  // Ranges over 31 days read the per-day rollup: the numbers are the same, and no hour is needed for them.
+  // Hour charts and alerts need hourly rows, so they are left out of those ranges.
+  const longRange = days.length > DAY_GRAIN_MIN_DAYS
+  const [hourly, goals, members] = await Promise.all([
+    longRange ? null : source.buckets({ from: fetchFrom, to: range.to }, ctx.deviceIds),
     source.goals(),
     source.members(),
   ])
+  const grain: DayBuckets = hourly ?? (await source.dayBuckets({ from: fetchFrom, to: range.to }, ctx.deviceIds))
   const goalBuckets =
     goals.length > 0 ? await source.buckets({ from: startOfWeek(ctx.today), to: ctx.today }, null) : null
 
-  const current = selectBuckets(buckets, range)
+  const current = selectBuckets(grain, range)
   const sums = totals(current)
-  const before = totals(selectBuckets(buckets, previous))
+  const before = totals(selectBuckets(grain, previous))
   const delta = change(sums.screenOnMs, before.screenOnMs)
   const daily = screenByDay(current, days)
-  const trend = screenByDay(buckets, trendDays)
+  const trend = screenByDay(grain, trendDays)
   const apps = appShares(current, ctx.resolve)
   const categories = categoryShares(apps)
-  const recent = alerts(current).slice(0, MAX_ALERTS)
+  const recent = hourly ? alerts(selectBuckets(hourly, range)).slice(0, MAX_ALERTS) : []
   const progress = goalBuckets ? goals.map((g) => evaluateGoal(g, goalBuckets, ctx)) : []
 
   const chart =
@@ -80,7 +87,7 @@ export async function OverviewView({ ws, params, path }: ViewProps) {
       ? {
           title: t('overview.hourly'),
           labels: Array.from({ length: 24 }, (_, h) => formatHour(h)),
-          values: screenByHour(current),
+          values: hourly ? screenByHour(selectBuckets(hourly, range)) : [],
           every: 3,
         }
       : {

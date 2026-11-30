@@ -1,4 +1,4 @@
-import { selectBuckets } from '../analytics/aggregate'
+import { selectBuckets, toDayBuckets } from '../analytics/aggregate'
 import { generateDemoDataset, type DemoDataset } from '../demo/dataset'
 import type { DashboardSource } from './source'
 
@@ -33,5 +33,7 @@ export function createDemoSource(dataset: DemoDataset = (shared ??= generateDemo
       ),
     buckets: (span, deviceIds) =>
       Promise.resolve(selectBuckets(dataset.buckets, { deviceIds, from: span.from, to: span.to })),
+    dayBuckets: (span, deviceIds) =>
+      Promise.resolve(toDayBuckets(selectBuckets(dataset.buckets, { deviceIds, from: span.from, to: span.to }))),
   }
 }

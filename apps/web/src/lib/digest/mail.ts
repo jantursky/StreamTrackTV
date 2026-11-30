@@ -1,13 +1,19 @@
 import type { MailConfig } from '../env'
-import type { Digest } from './digest'
 
 const RESEND_ENDPOINT = 'https://api.resend.com/emails'
+
+/** What any mail of the app says: the digest, an owner alert, and so on. */
+export interface MailMessage {
+  subject: string
+  text: string
+  html: string
+}
 
 /** Sends one email through the Resend HTTP API with plain fetch; throws on a non-2xx answer. */
 export async function sendMail(
   config: MailConfig,
   to: string,
-  digest: Digest,
+  message: MailMessage,
   fetchImpl: typeof fetch = fetch,
 ): Promise<void> {
   const response = await fetchImpl(RESEND_ENDPOINT, {
@@ -16,9 +22,9 @@ export async function sendMail(
     body: JSON.stringify({
       from: config.from,
       to: [to],
-      subject: digest.subject,
-      text: digest.text,
-      html: digest.html,
+      subject: message.subject,
+      text: message.text,
+      html: message.html,
     }),
   })
   if (!response.ok) throw new Error(`Mail provider answered ${response.status}`)
