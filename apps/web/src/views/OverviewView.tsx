@@ -28,13 +28,11 @@ import {
 import type { Translate } from '@/lib/i18n/translate'
 import type { DayBuckets } from '@/lib/data/types'
 import { addDays, startOfWeek } from '@/lib/time/days'
-import { parseRange, previousPeriod, rangeDays } from '@/lib/time/range'
+import { DAY_GRAIN_MIN_DAYS, parseRange, previousPeriod, rangeDays } from '@/lib/time/range'
 import { viewContext, type ViewContext } from '@/lib/workspace'
 import type { ViewProps } from './types'
 
 const MAX_ALERTS = 5
-/** Ranges longer than this read the per-day rollup instead of hourly rows. */
-const DAY_GRAIN_MIN_DAYS = 31
 const TOP_APPS = 6
 
 function alertText(alert: Alert, ctx: ViewContext, t: Translate, locale: string): string {

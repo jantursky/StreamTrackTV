@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-01
+
+### Changed
+
+- Dashboard: the calendar's compare panel reads the per-day rollup for a side longer than 31 days, so its totals and apps no longer read every hourly row. Its hour-of-day chart is shown only when both sides are 31 days or shorter, as on the overview.
+
 ## [1.6.0] - 2026-11-30
 
 ### Added
