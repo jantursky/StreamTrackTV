@@ -16,6 +16,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -165,7 +167,8 @@ fun NavigationLayout(current: Destination, onNavigate: (Destination) -> Unit, co
                 .widthIn(min = 220.dp, max = 320.dp)
                 .width(IntrinsicSize.Max)
                 .focusRestorer(currentTab)
-                .focusGroup(),
+                .focusGroup()
+                .verticalScroll(rememberScrollState()),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Text(stringResource(R.string.app_name), style = MaterialTheme.typography.titleLarge, color = palette.ink)

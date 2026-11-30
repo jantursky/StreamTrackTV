@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-11-30
+
+### Added
+
+- TV: the app language can be chosen in Settings, from 33 languages, or left to follow the system. The choice works on all supported Android versions.
+- TV: the interface is translated into the 33 languages in the list.
+
+### Changed
+
+- TV: dates and numbers follow the app language when the device's first language is not one of the 33, shown as US English then.
+
 ## [1.7.0] - 2026-12-01
 
 ### Added

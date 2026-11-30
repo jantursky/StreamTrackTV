@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Tänään</string>
+  <string name="nav_history">Historia</string>
+  <string name="nav_setup">Asennus</string>
+  <string name="nav_privacy">Tietosuoja</string>
+  <string name="nav_settings">Asetukset</string>
+  <string name="nav_about">Tietoja</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Yhdistä palvelimeesi</string>
+  <string name="pair_server_body">Anna StreamTrack TV -verkkosovelluksesi osoite, esimerkiksi stats.example.com. Avaa näppäimistö painamalla kentän keskipainiketta.</string>
+  <string name="pair_server_label">Palvelimen osoite</string>
+  <string name="pair_server_invalid">Tämä ei ole kelvollinen palvelimen osoite.</string>
+  <string name="pair_server_invalid_https">Käytä https://-osoitetta.</string>
+  <string name="pair_continue">Jatka</string>
+  <string name="pair_code_title">Liitä tämä televisio</string>
+  <string name="pair_code_body">Skannaa koodi puhelimellasi tai avaa %1$s ja anna tämä koodi:</string>
+  <string name="pair_code_expires">Koodi vanhenee %1$s kuluttua. Uusi tulee näkyviin automaattisesti.</string>
+  <string name="pair_code_waiting">Odotetaan vahvistusta…</string>
+  <string name="pair_requesting">Pyydetään koodia palvelimelta…</string>
+  <string name="pair_qr_description">QR-koodi, joka avaa koodin %1$s liitossivun</string>
+  <string name="pair_change_server">Vaihda palvelinta</string>
+  <string name="pair_retry">Yritä uudelleen</string>
+  <string name="pair_failed_network">Palvelimeen ei saada yhteyttä. Tarkista osoite ja television verkko.</string>
+  <string name="pair_failed_rate_limited">Palvelin pyysi hidastamaan. Yritä uudelleen minuutin kuluttua.</string>
+  <string name="pair_failed_server">Palvelimella oli ongelma. Yritä myöhemmin uudelleen.</string>
+  <string name="pair_failed_expired">Kukaan ei vahvistanut koodia tunnin aikana, joten televisio lopetti uusien koodien pyytämisen. Aloita alusta, kun olet valmis.</string>
+  <string name="pair_failed_rejected">Palvelin hylkäsi pyynnön. Onko tämä StreamTrack TV -palvelin?</string>
+
+  <!-- Today -->
+  <string name="today_title">Tänään</string>
+  <string name="today_screen_time">Ruutuaika</string>
+  <string name="today_key_presses">Kaukosäätimen painallukset</string>
+  <string name="today_sync">Synkronointi</string>
+  <string name="today_top_apps">Käytetyimmät sovellukset</string>
+  <string name="today_no_apps">Sovellusaikaa ei ole vielä kirjattu tänään.</string>
+  <string name="today_by_hour">Aktiiviset tunnit</string>
+  <string name="today_no_windows">Ei vielä aktiivisia tunteja.</string>
+  <string name="today_windows">Aktiivinen: %1$s</string>
+  <string name="today_goals">Päivittäiset rajat</string>
+  <string name="today_no_goals">Rajoja ei ole asetettu. Lisää ne Asetuksissa.</string>
+  <string name="today_insights">Tämä viikko</string>
+  <string name="today_no_insights">Ei pitkiä katselujaksoja eikä päälle jätettyä televisiota tällä viikolla.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s %2$d tunnin yhtäjaksoisesti, %3$s</item>
+    <item quantity="other">%1$s %2$d tuntia yhtäjaksoisesti, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Ruutu päällä ilman kaukosäätimen käyttöä %1$d tunnin, %2$s</item>
+    <item quantity="other">Ruutu päällä ilman kaukosäätimen käyttöä %1$d tuntia, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Asennus ei ole valmis: %1$d vaihe on vielä kesken. Avaa Asennus.</item>
+    <item quantity="other">Asennus ei ole valmis: %1$d vaihetta on vielä kesken. Avaa Asennus.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d prosentti</item>
+    <item quantity="other">%1$d prosenttia</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Ruutu päällä %1$s, aktiivinen %2$s</string>
+  <string name="a11y_hourly_none">Ruutu päällä %1$s, ei aktiivisia tunteja</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Historia</string>
+  <string name="history_range_day">Päivä</string>
+  <string name="history_range_week">7 päivää</string>
+  <string name="history_range_month">30 päivää</string>
+  <string name="history_previous">Edellinen päivä</string>
+  <string name="history_next">Seuraava päivä</string>
+  <string name="history_today">Tänään</string>
+  <string name="history_foreground">Sovellusaika</string>
+  <string name="history_by_hour">Tunneittain</string>
+  <string name="history_by_day">Päivittäin</string>
+  <string name="history_legend">Ruutu päällä · sovellusaika</string>
+  <string name="history_apps">Sovellukset</string>
+  <string name="history_filter_hint">Valitse sovellus nähdäksesi vain sen ajan.</string>
+  <string name="history_filtered">Näytetään vain %1$s</string>
+  <string name="history_clear_filter">Näytä kaikki sovellukset</string>
+  <string name="history_keys">Kaukosäätimen painallukset näppäimittäin</string>
+  <string name="history_no_keys">Ei kaukosäätimen painalluksia tällä aikavälillä.</string>
+  <string name="history_empty">Tältä aikaväliltä ei ole kirjauksia. Siirry toiseen päivään.</string>
+  <string name="history_yesterday">Eilen</string>
+  <string name="history_this_week">Tämä viikko</string>
+  <string name="history_last_week">Viime viikko</string>
+  <string name="history_this_month">Tämä kuukausi</string>
+  <string name="history_last_month">Viime kuukausi</string>
+  <string name="history_previous_week">Edellinen viikko</string>
+  <string name="history_next_week">Seuraava viikko</string>
+  <string name="history_previous_month">Edellinen kuukausi</string>
+  <string name="history_next_month">Seuraava kuukausi</string>
+  <string name="history_compare_title">Verrattuna edelliseen jaksoon</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Kohokohdat</string>
+  <string name="history_daily_average">Päivän keskiarvo</string>
+  <string name="history_busiest_day">Vilkkain päivä</string>
+  <string name="history_peak_hour">Ruuhkatunti</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Päivät</string>
+  <string name="history_days_hint">Avaa päivä valitsemalla se.</string>
+  <string name="history_day_row">%1$s: ruutu %2$s, sovellukset %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Anna PIN-koodi</string>
+  <string name="pin_lock_hint">StreamTrack TV on lukittu.</string>
+  <string name="pin_wrong">Väärä PIN-koodi. Yritä uudelleen.</string>
+  <string name="pin_wait">Liian monta yritystä. Yritä uudelleen %1$s kuluttua.</string>
+  <string name="pin_too_short">Käytä 4-8 numeroa.</string>
+  <string name="pin_mismatch">Kaksi PIN-koodia eivät täsmää. Aloita alusta.</string>
+  <string name="pin_forgot">PIN-koodi unohtunut</string>
+  <string name="pin_flow_current">Anna nykyinen PIN-koodi</string>
+  <string name="pin_flow_new">Valitse uusi PIN-koodi</string>
+  <string name="pin_flow_repeat">Anna uusi PIN-koodi uudelleen</string>
+  <string name="pin_flow_hint">4-8 numeroa. Käytä numeronäppäimistöä tai kaukosäätimen numeronäppäimiä.</string>
+  <string name="pin_reset_title">Nollaa PIN-koodi</string>
+  <string name="pin_reset_requesting">Pyydetään koodia palvelimelta…</string>
+  <string name="pin_reset_body">Skannaa koodi puhelimellasi tai avaa nollaussivu StreamTrack TV -sivustollasi ja anna koodi. Kirjaudu sisään tilillä, johon tämä televisio on liitetty.</string>
+  <string name="pin_reset_waiting">Odotetaan vahvistusta…</string>
+  <string name="pin_reset_qr_description">QR-koodi, joka avaa koodin %1$s PIN-koodin nollaussivun</string>
+  <string name="pin_reset_failed_unpaired">Tätä televisiota ei ole liitetty, tai palvelin ei enää tunnista sitä, joten se ei voi pyytää nollausta. PIN-koodi poistuu, kun tyhjennät sovelluksen tiedot television järjestelmäasetuksissa.</string>
+  <string name="pin_reset_failed_network">Palvelimeen ei saada yhteyttä. Tarkista yhteys ja yritä uudelleen. PIN-koodisi ei ole muuttunut.</string>
+  <string name="pin_reset_failed_rate_limited">Palvelin pyysi hidastamaan. Yritä uudelleen muutaman minuutin kuluttua.</string>
+  <string name="pin_reset_failed_server">Palvelimella oli ongelma. Yritä myöhemmin uudelleen.</string>
+  <string name="pin_reset_failed_expired">Koodi vanheni, ennen kuin kukaan vahvisti sen. PIN-koodisi ei ole muuttunut.</string>
+  <string name="settings_pin">PIN-lukitus</string>
+  <string name="settings_pin_helper">Kysy PIN-koodia, kun sovellus avataan tai palaa etualalle.</string>
+  <string name="settings_pin_on">Päällä</string>
+  <string name="settings_pin_change">Vaihda PIN-koodi</string>
+  <string name="settings_pin_turn_off">Poista PIN-koodi käytöstä</string>
+  <string name="goal_screen_time">Ruutuaika</string>
+  <string name="goal_progress">%1$s / %2$s</string>
+  <string name="goal_on_track">Hyvällä tolalla</string>
+  <string name="goal_near_limit">Lähellä rajaa</string>
+  <string name="goal_exceeded">Raja ylitetty</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Valinta</string>
+  <string name="key_class_back">Takaisin</string>
+  <string name="key_class_home">Koti</string>
+  <string name="key_class_media">Media</string>
+  <string name="key_class_volume">Äänenvoimakkuus</string>
+  <string name="key_class_other">Muu</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Viimeisin synkronointi: %1$s</string>
+  <string name="sync_last_failed">Viimeisin yritys %1$s epäonnistui: %2$s</string>
+  <string name="sync_never">Ei vielä synkronoitu</string>
+  <string name="sync_next">Seuraava synkronointi: %1$s</string>
+  <string name="sync_next_unknown">Seuraava synkronointi: odotetaan verkkoa</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d rivi odottaa lähetystä</item>
+    <item quantity="other">%1$d riviä odottaa lähetystä</item>
+  </plurals>
+  <string name="sync_now">Synkronoi nyt</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Asennus</string>
+  <string name="setup_body">StreamTrack TV tarvitsee kolme käyttöoikeutta. Jokainen avaa television oman asetusnäytön. Palaa tänne, kun olet valmis.</string>
+  <string name="setup_usage_title">Käyttötietojen käyttö</string>
+  <string name="setup_usage_body">Antaa sovelluksen lukea, kuinka kauan kukin sovellus on etualalla ja milloin ruutu on päällä.</string>
+  <string name="setup_accessibility_title">Kaukosäätimen laskuri</string>
+  <string name="setup_accessibility_body">Esteettömyyspalvelu, joka laskee kaukosäätimen painallukset luokittain. Se ei voi lukea ruutua eikä sitä, mitä kirjoitat.</string>
+  <string name="setup_battery_title">Akun optimointi</string>
+  <string name="setup_battery_body">Pitää tunnittaisen synkronoinnin käynnissä, kun televisio on valmiustilassa.</string>
+  <string name="setup_done">Valmis</string>
+  <string name="setup_needed">Tarvitaan</string>
+  <string name="setup_open">Avaa asetukset</string>
+  <string name="setup_manual">Tässä televisiossa ei ole tähän asetusnäyttöä. Suorita alla oleva komento tietokoneelta, jossa on adb, ja palaa sitten tänne:</string>
+  <string name="setup_qr_hint">Skannaa koodi puhelimellasi kopioidaksesi komennon ja liitä se sitten päätteeseen.</string>
+  <string name="setup_qr_description">QR-koodi, jossa on adb-komento</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Tietosuoja</string>
+  <string name="privacy_collected_title">Mitä kerätään</string>
+  <string name="privacy_collected_1">Etualan aika sovelluksittain ja tunneittain sovelluksen nimen kanssa</string>
+  <string name="privacy_collected_2">Ruutu päällä -aika tunneittain</string>
+  <string name="privacy_collected_3">Kaukosäätimen painallusten määrä tunneittain ja näppäinluokittain</string>
+  <string name="privacy_collected_4">Television aikavyöhyke</string>
+  <string name="privacy_collected_5">Tietoturvatapahtumat: sovelluksen avaukset, väärät PIN-yritykset ja PIN-koodin vaihdot kellonaikoineen</string>
+  <string name="privacy_never_title">Ei koskaan kerätä</string>
+  <string name="privacy_never_1">Mitä näppäintä painettiin, luokkaa tarkemmin</string>
+  <string name="privacy_never_2">Kirjoittamasi teksti, salasanat tai hakukyselyt</string>
+  <string name="privacy_never_3">Ruudun sisältö, kuvakaappaukset tai ikkunoiden otsikot</string>
+  <string name="privacy_never_4">Mitä katsot sovelluksen sisällä: nimikkeet, kanavat tai URL-osoitteet</string>
+  <string name="privacy_never_5">Sijainti, mikrofoni, kamera, yhteystiedot tai tilit</string>
+  <string name="privacy_never_6">Mainostunnisteet tai mitkään tiedot kolmansille osapuolille</string>
+  <string name="privacy_never_7">PIN-koodisi tai mikään lukitusnäytössä kirjoittamasi numero</string>
+  <string name="privacy_payload_title">Seuraava lähetys</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Tämä on täsmälleen se JSON, jonka seuraava synkronointi lähettää palvelimellesi, %1$d rivi. Aikaleima asetetaan lähetyksen yhteydessä.</item>
+    <item quantity="other">Tämä on täsmälleen se JSON, jonka seuraava synkronointi lähettää palvelimellesi, %1$d riviä. Aikaleima asetetaan lähetyksen yhteydessä.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Palvelin hylkäsi %1$d rivin itsenäisesti. Se siirrettiin sivuun, ja se lähetetään uudelleen vain, jos sen arvo muuttuu.</item>
+    <item quantity="other">Palvelin hylkäsi %1$d riviä yksitellen. Ne siirrettiin sivuun, ja ne lähetetään uudelleen vain, jos niiden arvot muuttuvat.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Mikään ei odota lähetystä.</string>
+  <string name="privacy_events_title">Odottavat tietoturvatapahtumat</string>
+  <string name="privacy_events_empty">Mikään tietoturvatapahtuma ei odota lähetystä.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d tietoturvatapahtuma odottaa. Palvelin vastaanottaa täsmälleen tämän:</item>
+    <item quantity="other">%1$d tietoturvatapahtumaa odottaa. Palvelin vastaanottaa täsmälleen tämän:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Asetukset</string>
+  <string name="settings_interval">Synkronointiväli</string>
+  <string name="settings_interval_helper">Kuinka usein televisio lähettää tietoja. Vaihda painamalla.</string>
+  <string name="settings_screen_limit">Päivittäinen ruutuaikaraja</string>
+  <string name="settings_off">Pois</string>
+  <string name="settings_theme">Teema</string>
+  <string name="settings_theme_dark">Tumma</string>
+  <string name="settings_theme_light">Vaalea</string>
+  <string name="settings_language">Kieli</string>
+  <string name="settings_language_system">Järjestelmän oletus</string>
+  <string name="settings_server">Palvelin</string>
+  <string name="settings_server_helper">Palvelimen vaihto purkaa tämän television liitännän.</string>
+  <string name="settings_apps">Sovellukset</string>
+  <string name="settings_apps_helper">Jätä sovelluksia seurannan ulkopuolelle tai aseta päivittäinen raja sovellusta kohden.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d jätetty pois</item>
+    <item quantity="other">%1$d jätetty pois</item>
+  </plurals>
+  <string name="settings_unpair">Pura tämän television liitäntä</string>
+  <string name="settings_unpair_helper">Lopettaa synkronoinnin. Paikalliset tiedot jäävät televisioon.</string>
+  <string name="settings_delete">Poista paikalliset tiedot</string>
+  <string name="settings_delete_helper">Poistaa kaikki tähän televisioon tallennetut tunnit. Palvelimellasi jo olevat tiedot säilyvät siellä.</string>
+  <string name="settings_demo">Lataa demoviikko</string>
+  <string name="settings_demo_helper">Vain debug-versiot: korvaa paikalliset tiedot luodulla viikolla.</string>
+  <string name="settings_run">Suorita</string>
+  <string name="confirm_unpair_title">Puretaanko tämän television liitäntä?</string>
+  <string name="confirm_unpair_body">Televisio lopettaa synkronoinnin ja näyttää liitosnäytön. Uutta liitosta varten tarvitset uuden koodin palvelimeltasi.</string>
+  <string name="confirm_delete_title">Poistetaanko paikalliset tiedot?</string>
+  <string name="confirm_delete_body">Kaikki tähän televisioon tallennetut käyttötunnit, näppäinmäärät ja sovellusten nimet poistetaan. Tätä ei voi perua.</string>
+  <string name="confirm_server_title">Vaihdetaanko palvelinta?</string>
+  <string name="confirm_server_body">Tämän television liitäntä palvelimeen %1$s puretaan.</string>
+  <string name="confirm_yes">Vahvista</string>
+  <string name="confirm_cancel">Peruuta</string>
+  <string name="apps_title">Sovellukset</string>
+  <string name="apps_body">Pois jätettyjä sovelluksia ei koskaan kirjata eikä lähetetä, ja niiden tähän televisioon tallennetut tunnit poistetaan.</string>
+  <string name="apps_tracked">Seurannassa</string>
+  <string name="apps_excluded">Pois jätetty</string>
+  <string name="apps_limit">Raja: %1$s</string>
+  <string name="apps_empty">Sovelluksia ei ole vielä havaittu.</string>
+  <string name="back">Takaisin</string>
+  <string name="settings_on">Päällä</string>
+  <string name="settings_weekend_value">Viikonlopun arvo</string>
+  <string name="settings_bedtime">Nukkumaanmenoaika</string>
+  <string name="settings_bedtime_helper">Muistutus, kun televisio on päällä tällä aikavälillä. Aseta alku ja loppu painamalla.</string>
+  <string name="settings_bedtime_value">%1$s - %2$s</string>
+  <string name="settings_reminders">Muistutukset</string>
+  <string name="settings_reminders_helper">Banneri rajan 80 %% ja 100 %% kohdalla sekä nukkumaanmenoaikana. Rajat pysyvät voimassa, kun muistutukset ovat pois päältä.</string>
+  <string name="entry_minutes_helper">Kirjoita minuutit väliltä 1-1440 ja paina sitten valintamerkkiä.</string>
+  <string name="entry_clock_helper">Kirjoita aika muodossa HHMM, esimerkiksi 2230, ja paina sitten valintamerkkiä.</string>
+  <string name="entry_error_minutes">Anna 1-1440 minuuttia. Vanha arvo säilyy.</string>
+  <string name="entry_error_clock">Anna kellonaika väliltä 0000-2359. Vanha arvo säilyy.</string>
+  <string name="entry_remove">Poista</string>
+  <string name="settings_screen_limit_weekend">Ruutuaikaraja, viikonloppu</string>
+  <string name="settings_weekend_value_set">Viikonloppu: %1$s</string>
+  <string name="entry_app_limit">%1$s: raja</string>
+  <string name="entry_app_limit_weekend">%1$s: raja, viikonloppu</string>
+  <string name="entry_bedtime_start">Nukkumaanmenoaika alkaa</string>
+  <string name="entry_bedtime_end">Nukkumaanmenoaika päättyy</string>
+
+  <!-- About -->
+  <string name="about_title">Tietoja</string>
+  <string name="about_version">Versio %1$s (%2$d)</string>
+  <string name="about_body">Avoimen lähdekoodin käyttöanalytiikka Android TV:lle. Tietosi menevät vain palvelimelle, johon liität television.</string>
+  <string name="about_license">Julkaistu MIT-lisenssillä.</string>
+  <string name="about_fonts">Fontit: Inter ja Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Minne StreamTrackin pitäisi tallentaa tietosi?</string>
+  <string name="storage_body">Voit muuttaa tätä myöhemmin Asetuksissa.</string>
+  <string name="storage_local">Säilytä vain tässä televisiossa</string>
+  <string name="storage_local_body">Käyttötiedot pysyvät tässä televisiossa, eikä mitään lähetetä. Yli 365 päivää vanhat tiedot poistetaan. Voit yhdistää palvelimen myöhemmin.</string>
+  <string name="storage_server">Lähetä palvelimelleni</string>
+  <string name="storage_server_body">Televisio lähettää tuntikohtaiset yhteenvedot pystyttämällesi palvelimelle. Liität television siihen seuraavaksi.</string>
+  <string name="settings_connect">Yhdistä palvelimeen</string>
+  <string name="settings_connect_helper">Lähetä tämän television tiedot pystyttämällesi palvelimelle ja liitä televisio sitten siihen.</string>
+</resources>

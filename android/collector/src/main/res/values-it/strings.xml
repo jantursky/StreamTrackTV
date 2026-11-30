@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Contatore del telecomando StreamTrack TV</string>
+  <string name="key_press_service_description">Conta le pressioni del telecomando solo per classe: D-Pad, selezione, indietro, home, media, volume o altro. Può mostrare un breve promemoria su un limite o sull\'ora di andare a letto. Non registra mai quale tasto è stato premuto, non legge mai testo o contenuto dello schermo e non blocca mai un tasto.</string>
+  <string name="reminder_screen_near">Tempo schermo: oggi restano %1$s.</string>
+  <string name="reminder_screen_full">Il limite di tempo schermo di oggi è esaurito.</string>
+  <string name="reminder_app_near">%1$s: oggi restano %2$s.</string>
+  <string name="reminder_app_full">%1$s: il limite di oggi è esaurito.</string>
+  <string name="reminder_bedtime">È l\'ora di andare a letto. Valuta di spegnere la TV.</string>
+  <string name="reminder_duration_minutes">%1$d min</string>
+  <string name="reminder_duration_hours">%1$d h %2$d min</string>
+</resources>

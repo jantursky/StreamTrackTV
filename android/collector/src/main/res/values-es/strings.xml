@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Contador del mando de StreamTrack TV</string>
+  <string name="key_press_service_description">Cuenta las pulsaciones del mando solo por clase: D-Pad, seleccionar, atrás, inicio, multimedia, volumen u otras. Puede mostrar un breve recordatorio sobre un límite o la hora de dormir. Nunca registra qué tecla se pulsó, no lee texto ni contenido de la pantalla y no bloquea ninguna tecla.</string>
+  <string name="reminder_screen_near">Tiempo de pantalla: hoy quedan %1$s.</string>
+  <string name="reminder_screen_full">Se agotó el límite de tiempo de pantalla de hoy.</string>
+  <string name="reminder_app_near">%1$s: hoy quedan %2$s.</string>
+  <string name="reminder_app_full">%1$s: se agotó el límite de hoy.</string>
+  <string name="reminder_bedtime">Es hora de dormir. Considera apagar el televisor.</string>
+  <string name="reminder_duration_minutes">%1$d min</string>
+  <string name="reminder_duration_hours">%1$d h %2$d min</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Μετρητής τηλεχειριστηρίου StreamTrack TV</string>
+  <string name="key_press_service_description">Μετρά τα πατήματα του τηλεχειριστηρίου μόνο ανά κατηγορία: D-Pad, επιλογή, πίσω, αρχική, πολυμέσα, ένταση ή άλλα. Μπορεί να εμφανίσει σύντομη υπενθύμιση για ένα όριο ή την ώρα ύπνου. Δεν καταγράφει ποτέ ποιο πλήκτρο πατήθηκε, δεν διαβάζει ποτέ κείμενο ή περιεχόμενο οθόνης και δεν μπλοκάρει ποτέ κανένα πλήκτρο.</string>
+  <string name="reminder_screen_near">Χρόνος οθόνης: απομένουν %1$s σήμερα.</string>
+  <string name="reminder_screen_full">Το σημερινό όριο χρόνου οθόνης εξαντλήθηκε.</string>
+  <string name="reminder_app_near">%1$s: απομένουν %2$s σήμερα.</string>
+  <string name="reminder_app_full">%1$s: το σημερινό όριο εξαντλήθηκε.</string>
+  <string name="reminder_bedtime">Είναι ώρα ύπνου. Σκεφτείτε να κλείσετε την τηλεόραση.</string>
+  <string name="reminder_duration_minutes">%1$d λεπτά</string>
+  <string name="reminder_duration_hours">%1$d ω %2$d λεπτά</string>
+</resources>

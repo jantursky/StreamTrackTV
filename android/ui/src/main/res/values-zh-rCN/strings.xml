@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">今天</string>
+  <string name="nav_history">历史</string>
+  <string name="nav_setup">设置向导</string>
+  <string name="nav_privacy">隐私</string>
+  <string name="nav_settings">设置</string>
+  <string name="nav_about">关于</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">连接到你的服务器</string>
+  <string name="pair_server_body">输入你的 StreamTrack TV 网页应用地址，例如 stats.example.com。在输入框上按中间的确认键可打开键盘。</string>
+  <string name="pair_server_label">服务器地址</string>
+  <string name="pair_server_invalid">这不是有效的服务器地址。</string>
+  <string name="pair_server_invalid_https">请使用 https:// 地址。</string>
+  <string name="pair_continue">继续</string>
+  <string name="pair_code_title">配对此电视</string>
+  <string name="pair_code_body">用手机扫描二维码，或打开 %1$s 并输入以下代码：</string>
+  <string name="pair_code_expires">代码将在 %1$s 后过期。新代码会自动出现。</string>
+  <string name="pair_code_waiting">正在等待确认…</string>
+  <string name="pair_requesting">正在向服务器请求代码…</string>
+  <string name="pair_qr_description">打开代码 %1$s 配对页面的二维码</string>
+  <string name="pair_change_server">更换服务器</string>
+  <string name="pair_retry">重试</string>
+  <string name="pair_failed_network">无法连接服务器。请检查地址和电视的网络。</string>
+  <string name="pair_failed_rate_limited">服务器要求放慢请求。请一分钟后重试。</string>
+  <string name="pair_failed_server">服务器出现问题。请稍后重试。</string>
+  <string name="pair_failed_expired">一小时内没有人确认代码，电视已停止申请新代码。准备好后请重新开始。</string>
+  <string name="pair_failed_rejected">服务器拒绝了请求。这是 StreamTrack TV 服务器吗？</string>
+
+  <!-- Today -->
+  <string name="today_title">今天</string>
+  <string name="today_screen_time">屏幕时间</string>
+  <string name="today_key_presses">遥控器按键</string>
+  <string name="today_sync">同步</string>
+  <string name="today_top_apps">常用应用</string>
+  <string name="today_no_apps">今天还没有记录到应用使用时间。</string>
+  <string name="today_by_hour">活跃时段</string>
+  <string name="today_no_windows">还没有活跃时段。</string>
+  <string name="today_windows">活跃：%1$s</string>
+  <string name="today_goals">每日限额</string>
+  <string name="today_no_goals">尚未设置限额。请在设置中添加。</string>
+  <string name="today_insights">本周</string>
+  <string name="today_no_insights">本周没有长时间观看，也没有一直开着的电视。</string>
+  <plurals name="today_binge">
+    <item quantity="other">%1$s 连续 %2$d 小时，%3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="other">屏幕开着但 %1$d 小时没有使用遥控器，%2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="other">设置尚未完成：还有 %1$d 个步骤未完成。请打开设置向导。</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="other">百分之 %1$d</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s，%2$s</string>
+  <string name="a11y_stat_card_detail">%1$s，%2$s。%3$s</string>
+  <string name="a11y_app_time">%1$s，%2$s</string>
+  <string name="a11y_hourly">屏幕开启 %1$s，活跃 %2$s</string>
+  <string name="a11y_hourly_none">屏幕开启 %1$s，没有活跃时段</string>
+  <string name="a11y_goal">%1$s，%2$s，%3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">历史</string>
+  <string name="history_range_day">日</string>
+  <string name="history_range_week">7 天</string>
+  <string name="history_range_month">30 天</string>
+  <string name="history_previous">前一天</string>
+  <string name="history_next">后一天</string>
+  <string name="history_today">今天</string>
+  <string name="history_foreground">应用时间</string>
+  <string name="history_by_hour">按小时</string>
+  <string name="history_by_day">按天</string>
+  <string name="history_legend">屏幕开启 · 应用时间</string>
+  <string name="history_apps">应用</string>
+  <string name="history_filter_hint">选择一个应用，只查看它的时间。</string>
+  <string name="history_filtered">仅显示 %1$s</string>
+  <string name="history_clear_filter">显示所有应用</string>
+  <string name="history_keys">按键统计的遥控器按键</string>
+  <string name="history_no_keys">此范围内没有遥控器按键。</string>
+  <string name="history_empty">此范围内没有记录。请切换到其他日期。</string>
+  <string name="history_yesterday">昨天</string>
+  <string name="history_this_week">本周</string>
+  <string name="history_last_week">上周</string>
+  <string name="history_this_month">本月</string>
+  <string name="history_last_month">上月</string>
+  <string name="history_previous_week">上一周</string>
+  <string name="history_next_week">下一周</string>
+  <string name="history_previous_month">上一月</string>
+  <string name="history_next_month">下一月</string>
+  <string name="history_compare_title">与上一周期对比</string>
+  <string name="history_compare_value">%1$s：%2$s</string>
+  <string name="history_highlights">要点</string>
+  <string name="history_daily_average">日均</string>
+  <string name="history_busiest_day">最忙的一天</string>
+  <string name="history_peak_hour">高峰时段</string>
+  <string name="history_busiest_day_value">%1$s，%2$s</string>
+  <string name="history_days">每日明细</string>
+  <string name="history_days_hint">选择某一天即可打开。</string>
+  <string name="history_day_row">%1$s：屏幕 %2$s，应用 %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">输入 PIN</string>
+  <string name="pin_lock_hint">StreamTrack TV 已锁定。</string>
+  <string name="pin_wrong">PIN 错误。请重试。</string>
+  <string name="pin_wait">尝试次数过多。请在 %1$s 后重试。</string>
+  <string name="pin_too_short">请使用 4 到 8 位数字。</string>
+  <string name="pin_mismatch">两次输入的 PIN 不一致。请重新开始。</string>
+  <string name="pin_forgot">忘记 PIN</string>
+  <string name="pin_flow_current">输入当前 PIN</string>
+  <string name="pin_flow_new">设置新 PIN</string>
+  <string name="pin_flow_repeat">再次输入新 PIN</string>
+  <string name="pin_flow_hint">4 到 8 位数字。可使用屏幕键盘或遥控器上的数字键。</string>
+  <string name="pin_reset_title">重置 PIN</string>
+  <string name="pin_reset_requesting">正在向服务器请求代码…</string>
+  <string name="pin_reset_body">用手机扫描二维码，或在你的 StreamTrack TV 网站上打开重置页面并输入代码。请使用与此电视配对的账号登录。</string>
+  <string name="pin_reset_waiting">正在等待确认…</string>
+  <string name="pin_reset_qr_description">打开代码 %1$s 的 PIN 重置页面的二维码</string>
+  <string name="pin_reset_failed_unpaired">此电视未配对，或服务器已不认识它，因此无法申请重置。在电视的系统设置中清除应用数据即可移除 PIN。</string>
+  <string name="pin_reset_failed_network">无法连接服务器。请检查网络连接后重试。你的 PIN 没有改变。</string>
+  <string name="pin_reset_failed_rate_limited">服务器要求放慢请求。请几分钟后重试。</string>
+  <string name="pin_reset_failed_server">服务器出现问题。请稍后重试。</string>
+  <string name="pin_reset_failed_expired">代码在有人确认之前已过期。你的 PIN 没有改变。</string>
+  <string name="settings_pin">PIN 锁</string>
+  <string name="settings_pin_helper">打开应用或返回应用时要求输入 PIN。</string>
+  <string name="settings_pin_on">已开启</string>
+  <string name="settings_pin_change">更改 PIN</string>
+  <string name="settings_pin_turn_off">关闭 PIN</string>
+  <string name="goal_screen_time">屏幕时间</string>
+  <string name="goal_progress">%1$s / %2$s</string>
+  <string name="goal_on_track">正常</string>
+  <string name="goal_near_limit">接近限额</string>
+  <string name="goal_exceeded">已超限</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">确认</string>
+  <string name="key_class_back">返回</string>
+  <string name="key_class_home">主页</string>
+  <string name="key_class_media">媒体</string>
+  <string name="key_class_volume">音量</string>
+  <string name="key_class_other">其他</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">上次同步：%1$s</string>
+  <string name="sync_last_failed">%1$s 的上次尝试失败：%2$s</string>
+  <string name="sync_never">尚未同步</string>
+  <string name="sync_next">下次同步：%1$s</string>
+  <string name="sync_next_unknown">下次同步：等待网络</string>
+  <plurals name="sync_pending">
+    <item quantity="other">%1$d 行等待上传</item>
+  </plurals>
+  <string name="sync_now">立即同步</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">设置向导</string>
+  <string name="setup_body">StreamTrack TV 需要三项权限。每一项都会打开电视自带的设置页面，完成后请回到这里。</string>
+  <string name="setup_usage_title">使用情况访问权限</string>
+  <string name="setup_usage_body">让应用读取每个应用在前台运行的时长，以及屏幕开启的时间。</string>
+  <string name="setup_accessibility_title">遥控器计数</string>
+  <string name="setup_accessibility_body">一项无障碍服务，按类别统计遥控器按键。它无法读取屏幕内容，也无法读取你输入的内容。</string>
+  <string name="setup_battery_title">电池优化</string>
+  <string name="setup_battery_body">让电视待机时每小时同步仍能运行。</string>
+  <string name="setup_done">已完成</string>
+  <string name="setup_needed">需要</string>
+  <string name="setup_open">打开设置</string>
+  <string name="setup_manual">此电视没有对应的设置页面。请在装有 adb 的电脑上运行下面的命令，然后回到这里：</string>
+  <string name="setup_qr_hint">用手机扫描二维码复制命令，然后粘贴到终端中。</string>
+  <string name="setup_qr_description">包含 adb 命令的二维码</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">隐私</string>
+  <string name="privacy_collected_title">收集的内容</string>
+  <string name="privacy_collected_1">按应用和小时统计的前台时间，含应用名称</string>
+  <string name="privacy_collected_2">按小时统计的屏幕开启时间</string>
+  <string name="privacy_collected_3">按小时和按键类别统计的遥控器按键次数</string>
+  <string name="privacy_collected_4">电视的时区</string>
+  <string name="privacy_collected_5">安全事件：应用打开、PIN 输入错误和 PIN 更改，含发生时间</string>
+  <string name="privacy_never_title">从不收集的内容</string>
+  <string name="privacy_never_1">除类别之外，具体按了哪个键</string>
+  <string name="privacy_never_2">你输入的文字、密码或搜索内容</string>
+  <string name="privacy_never_3">屏幕内容、截图或窗口标题</string>
+  <string name="privacy_never_4">你在应用内观看的内容：标题、频道或 URL</string>
+  <string name="privacy_never_5">位置、麦克风、摄像头、联系人或账号</string>
+  <string name="privacy_never_6">广告 ID 或任何提供给第三方的数据</string>
+  <string name="privacy_never_7">你的 PIN 或在锁屏上输入的任何数字</string>
+  <string name="privacy_payload_title">下次上传</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="other">这是下次同步发送到你服务器的完整 JSON，共 %1$d 行。时间戳在发送时设置。</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="other">服务器单独拒绝了 %1$d 行。这些行已被搁置，只有其值发生变化时才会再次发送。</item>
+  </plurals>
+  <string name="privacy_payload_empty">没有等待上传的内容。</string>
+  <string name="privacy_events_title">等待上传的安全事件</string>
+  <string name="privacy_events_empty">没有等待上传的安全事件。</string>
+  <plurals name="privacy_events_body">
+    <item quantity="other">有 %1$d 个安全事件等待上传。服务器将收到的内容如下：</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">设置</string>
+  <string name="settings_interval">同步间隔</string>
+  <string name="settings_interval_helper">电视上传数据的频率。按确认键更改。</string>
+  <string name="settings_screen_limit">每日屏幕时间限额</string>
+  <string name="settings_off">关闭</string>
+  <string name="settings_theme">主题</string>
+  <string name="settings_theme_dark">深色</string>
+  <string name="settings_theme_light">浅色</string>
+  <string name="settings_language">语言</string>
+  <string name="settings_language_system">系统默认</string>
+  <string name="settings_server">服务器</string>
+  <string name="settings_server_helper">更换服务器会取消此电视的配对。</string>
+  <string name="settings_apps">应用</string>
+  <string name="settings_apps_helper">将应用排除在统计之外，或为每个应用设置每日限额。</string>
+  <plurals name="settings_apps_value">
+    <item quantity="other">已排除 %1$d 个</item>
+  </plurals>
+  <string name="settings_unpair">取消此电视的配对</string>
+  <string name="settings_unpair_helper">停止同步。本地数据保留在电视上。</string>
+  <string name="settings_delete">删除本地数据</string>
+  <string name="settings_delete_helper">删除此电视上存储的所有小时数据。已在你服务器上的数据会保留。</string>
+  <string name="settings_demo">加载演示周数据</string>
+  <string name="settings_demo_helper">仅限调试版本：用生成的一周数据替换本地数据。</string>
+  <string name="settings_run">运行</string>
+  <string name="confirm_unpair_title">取消此电视的配对？</string>
+  <string name="confirm_unpair_body">电视将停止同步并显示配对页面。再次配对需要从你的服务器获取新代码。</string>
+  <string name="confirm_delete_title">删除本地数据？</string>
+  <string name="confirm_delete_body">此电视上存储的所有使用时长、按键次数和应用名称都将被删除。此操作无法撤销。</string>
+  <string name="confirm_server_title">更换服务器？</string>
+  <string name="confirm_server_body">此电视将取消与 %1$s 的配对。</string>
+  <string name="confirm_yes">确认</string>
+  <string name="confirm_cancel">取消</string>
+  <string name="apps_title">应用</string>
+  <string name="apps_body">被排除的应用不会被记录或上传，并且此电视上已存储的这些应用的小时数据也会被删除。</string>
+  <string name="apps_tracked">统计中</string>
+  <string name="apps_excluded">已排除</string>
+  <string name="apps_limit">限额：%1$s</string>
+  <string name="apps_empty">尚未发现任何应用。</string>
+  <string name="back">返回</string>
+  <string name="settings_on">已开启</string>
+  <string name="settings_weekend_value">周末数值</string>
+  <string name="settings_bedtime">就寝时间</string>
+  <string name="settings_bedtime_helper">电视在此时间段内开着时显示提醒。按确认键设置开始和结束时间。</string>
+  <string name="settings_bedtime_value">%1$s 至 %2$s</string>
+  <string name="settings_reminders">提醒</string>
+  <string name="settings_reminders_helper">在达到限额的 80%% 和 100%% 时以及就寝时间显示横幅。关闭提醒后限额仍然有效。</string>
+  <string name="entry_minutes_helper">输入 1 到 1440 之间的分钟数，然后按对勾。</string>
+  <string name="entry_clock_helper">按 HHMM 输入时间，例如 2230，然后按对勾。</string>
+  <string name="entry_error_minutes">请输入 1 到 1440 分钟。原值保持不变。</string>
+  <string name="entry_error_clock">请输入 0000 到 2359 之间的时间。原值保持不变。</string>
+  <string name="entry_remove">移除</string>
+  <string name="settings_screen_limit_weekend">屏幕时间限额，周末</string>
+  <string name="settings_weekend_value_set">周末：%1$s</string>
+  <string name="entry_app_limit">%1$s 限额</string>
+  <string name="entry_app_limit_weekend">%1$s 限额，周末</string>
+  <string name="entry_bedtime_start">就寝时间开始</string>
+  <string name="entry_bedtime_end">就寝时间结束</string>
+
+  <!-- About -->
+  <string name="about_title">关于</string>
+  <string name="about_version">版本 %1$s (%2$d)</string>
+  <string name="about_body">适用于 Android TV 的开源使用情况分析工具。你的数据只会发送到你配对的服务器。</string>
+  <string name="about_license">以 MIT 许可证发布。</string>
+  <string name="about_fonts">字体：Inter 和 Inter Tight，SIL Open Font License 1.1。</string>
+  <string name="storage_title">StreamTrack 应把你的数据保存在哪里？</string>
+  <string name="storage_body">你可以稍后在设置中更改。</string>
+  <string name="storage_local">只保存在此电视上</string>
+  <string name="storage_local_body">使用数据保留在此电视上，不会发送任何内容。超过 365 天的数据会被删除。你可以稍后再连接服务器。</string>
+  <string name="storage_server">发送到我的服务器</string>
+  <string name="storage_server_body">电视会把每小时的汇总上传到你设置的服务器。接下来你要把电视与它配对。</string>
+  <string name="settings_connect">连接到服务器</string>
+  <string name="settings_connect_helper">把此电视的数据上传到你设置的服务器，然后把电视与它配对。</string>
+</resources>

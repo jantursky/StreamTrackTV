@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Σήμερα</string>
+  <string name="nav_history">Ιστορικό</string>
+  <string name="nav_setup">Ρύθμιση</string>
+  <string name="nav_privacy">Απόρρητο</string>
+  <string name="nav_settings">Ρυθμίσεις</string>
+  <string name="nav_about">Πληροφορίες</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Σύνδεση με τον διακομιστή σας</string>
+  <string name="pair_server_body">Εισαγάγετε τη διεύθυνση της διαδικτυακής εφαρμογής StreamTrack TV, για παράδειγμα stats.example.com. Πατήστε το κεντρικό κουμπί στο πεδίο για να ανοίξει το πληκτρολόγιο.</string>
+  <string name="pair_server_label">Διεύθυνση διακομιστή</string>
+  <string name="pair_server_invalid">Αυτή δεν είναι έγκυρη διεύθυνση διακομιστή.</string>
+  <string name="pair_server_invalid_https">Χρησιμοποιήστε διεύθυνση https://.</string>
+  <string name="pair_continue">Συνέχεια</string>
+  <string name="pair_code_title">Ζεύξη αυτής της τηλεόρασης</string>
+  <string name="pair_code_body">Σαρώστε τον κωδικό με το τηλέφωνό σας ή ανοίξτε το %1$s και εισαγάγετε αυτόν τον κωδικό:</string>
+  <string name="pair_code_expires">Ο κωδικός λήγει σε %1$s. Ένας νέος εμφανίζεται αυτόματα.</string>
+  <string name="pair_code_waiting">Αναμονή επιβεβαίωσης…</string>
+  <string name="pair_requesting">Αίτημα κωδικού από τον διακομιστή…</string>
+  <string name="pair_qr_description">Κωδικός QR που ανοίγει τη σελίδα ζεύξης για τον κωδικό %1$s</string>
+  <string name="pair_change_server">Αλλαγή διακομιστή</string>
+  <string name="pair_retry">Δοκιμάστε ξανά</string>
+  <string name="pair_failed_network">Δεν είναι δυνατή η επικοινωνία με τον διακομιστή. Ελέγξτε τη διεύθυνση και το δίκτυο της τηλεόρασης.</string>
+  <string name="pair_failed_rate_limited">Ο διακομιστής ζήτησε να επιβραδύνετε. Δοκιμάστε ξανά σε ένα λεπτό.</string>
+  <string name="pair_failed_server">Ο διακομιστής αντιμετώπισε πρόβλημα. Δοκιμάστε ξανά αργότερα.</string>
+  <string name="pair_failed_expired">Κανείς δεν επιβεβαίωσε κωδικό για μία ώρα, γι\' αυτό η τηλεόραση σταμάτησε να ζητά νέους. Ξεκινήστε ξανά όταν είστε έτοιμοι.</string>
+  <string name="pair_failed_rejected">Ο διακομιστής απέρριψε το αίτημα. Είναι αυτός διακομιστής StreamTrack TV;</string>
+
+  <!-- Today -->
+  <string name="today_title">Σήμερα</string>
+  <string name="today_screen_time">Χρόνος οθόνης</string>
+  <string name="today_key_presses">Πατήματα τηλεχειριστηρίου</string>
+  <string name="today_sync">Συγχρονισμός</string>
+  <string name="today_top_apps">Κορυφαίες εφαρμογές</string>
+  <string name="today_no_apps">Δεν έχει καταγραφεί ακόμα χρόνος εφαρμογών σήμερα.</string>
+  <string name="today_by_hour">Ενεργές ώρες</string>
+  <string name="today_no_windows">Δεν υπάρχουν ακόμα ενεργές ώρες.</string>
+  <string name="today_windows">Ενεργή: %1$s</string>
+  <string name="today_goals">Ημερήσια όρια</string>
+  <string name="today_no_goals">Δεν έχουν οριστεί όρια. Προσθέστε τα στις Ρυθμίσεις.</string>
+  <string name="today_insights">Αυτή την εβδομάδα</string>
+  <string name="today_no_insights">Καμία μεγάλη συνεδρία και καμία τηλεόραση αφημένη αναμμένη αυτή την εβδομάδα.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s για %2$d ώρα συνεχόμενα, %3$s</item>
+    <item quantity="other">%1$s για %2$d ώρες συνεχόμενα, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Οθόνη αναμμένη χωρίς χρήση τηλεχειριστηρίου για %1$d ώρα, %2$s</item>
+    <item quantity="other">Οθόνη αναμμένη χωρίς χρήση τηλεχειριστηρίου για %1$d ώρες, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Η ρύθμιση δεν έχει ολοκληρωθεί: %1$d βήμα είναι ακόμα ανοιχτό. Ανοίξτε τη Ρύθμιση.</item>
+    <item quantity="other">Η ρύθμιση δεν έχει ολοκληρωθεί: %1$d βήματα είναι ακόμα ανοιχτά. Ανοίξτε τη Ρύθμιση.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d τοις εκατό</item>
+    <item quantity="other">%1$d τοις εκατό</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Οθόνη αναμμένη %1$s, ενεργή %2$s</string>
+  <string name="a11y_hourly_none">Οθόνη αναμμένη %1$s, χωρίς ενεργές ώρες</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Ιστορικό</string>
+  <string name="history_range_day">Ημέρα</string>
+  <string name="history_range_week">7 ημέρες</string>
+  <string name="history_range_month">30 ημέρες</string>
+  <string name="history_previous">Προηγούμενη ημέρα</string>
+  <string name="history_next">Επόμενη ημέρα</string>
+  <string name="history_today">Σήμερα</string>
+  <string name="history_foreground">Χρόνος εφαρμογών</string>
+  <string name="history_by_hour">Ανά ώρα</string>
+  <string name="history_by_day">Ανά ημέρα</string>
+  <string name="history_legend">Οθόνη αναμμένη · χρόνος εφαρμογών</string>
+  <string name="history_apps">Εφαρμογές</string>
+  <string name="history_filter_hint">Επιλέξτε μια εφαρμογή για να δείτε μόνο τον χρόνο της.</string>
+  <string name="history_filtered">Εμφάνιση μόνο για %1$s</string>
+  <string name="history_clear_filter">Εμφάνιση όλων των εφαρμογών</string>
+  <string name="history_keys">Πατήματα τηλεχειριστηρίου ανά πλήκτρο</string>
+  <string name="history_no_keys">Δεν υπάρχουν πατήματα τηλεχειριστηρίου σε αυτό το διάστημα.</string>
+  <string name="history_empty">Δεν καταγράφηκε τίποτα σε αυτό το διάστημα. Μετακινηθείτε σε άλλη ημέρα.</string>
+  <string name="history_yesterday">Χθες</string>
+  <string name="history_this_week">Αυτή την εβδομάδα</string>
+  <string name="history_last_week">Την προηγούμενη εβδομάδα</string>
+  <string name="history_this_month">Αυτόν τον μήνα</string>
+  <string name="history_last_month">Τον προηγούμενο μήνα</string>
+  <string name="history_previous_week">Προηγούμενη εβδομάδα</string>
+  <string name="history_next_week">Επόμενη εβδομάδα</string>
+  <string name="history_previous_month">Προηγούμενος μήνας</string>
+  <string name="history_next_month">Επόμενος μήνας</string>
+  <string name="history_compare_title">Σε σύγκριση με την προηγούμενη περίοδο</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Βασικά στοιχεία</string>
+  <string name="history_daily_average">Ημερήσιος μέσος όρος</string>
+  <string name="history_busiest_day">Πιο φορτωμένη ημέρα</string>
+  <string name="history_peak_hour">Ώρα αιχμής</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Ημέρες</string>
+  <string name="history_days_hint">Επιλέξτε μια ημέρα για να την ανοίξετε.</string>
+  <string name="history_day_row">%1$s: οθόνη %2$s, εφαρμογές %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Εισαγάγετε το PIN σας</string>
+  <string name="pin_lock_hint">Το StreamTrack TV είναι κλειδωμένο.</string>
+  <string name="pin_wrong">Λάθος PIN. Δοκιμάστε ξανά.</string>
+  <string name="pin_wait">Πάρα πολλές προσπάθειες. Δοκιμάστε ξανά σε %1$s.</string>
+  <string name="pin_too_short">Χρησιμοποιήστε 4 έως 8 ψηφία.</string>
+  <string name="pin_mismatch">Τα δύο PIN διαφέρουν. Ξεκινήστε ξανά.</string>
+  <string name="pin_forgot">Ξεχάσατε το PIN</string>
+  <string name="pin_flow_current">Εισαγάγετε το τρέχον PIN σας</string>
+  <string name="pin_flow_new">Επιλέξτε νέο PIN</string>
+  <string name="pin_flow_repeat">Εισαγάγετε ξανά το νέο PIN</string>
+  <string name="pin_flow_hint">4 έως 8 ψηφία. Χρησιμοποιήστε το πληκτρολόγιο ή τα αριθμητικά πλήκτρα του τηλεχειριστηρίου.</string>
+  <string name="pin_reset_title">Επαναφορά του PIN</string>
+  <string name="pin_reset_requesting">Αίτημα κωδικού από τον διακομιστή…</string>
+  <string name="pin_reset_body">Σαρώστε τον κωδικό με το τηλέφωνό σας ή ανοίξτε τη σελίδα επαναφοράς στον ιστότοπό σας StreamTrack TV και εισαγάγετε τον κωδικό. Συνδεθείτε με τον λογαριασμό με τον οποίο έχει γίνει ζεύξη αυτής της τηλεόρασης.</string>
+  <string name="pin_reset_waiting">Αναμονή επιβεβαίωσης…</string>
+  <string name="pin_reset_qr_description">Κωδικός QR που ανοίγει τη σελίδα επαναφοράς PIN για τον κωδικό %1$s</string>
+  <string name="pin_reset_failed_unpaired">Δεν έχει γίνει ζεύξη αυτής της τηλεόρασης ή ο διακομιστής δεν την αναγνωρίζει πια, οπότε δεν μπορεί να ζητήσει επαναφορά. Αν εκκαθαρίσετε τα δεδομένα της εφαρμογής στις ρυθμίσεις συστήματος της τηλεόρασης, το PIN αφαιρείται.</string>
+  <string name="pin_reset_failed_network">Δεν είναι δυνατή η επικοινωνία με τον διακομιστή. Ελέγξτε τη σύνδεση και δοκιμάστε ξανά. Το PIN σας δεν άλλαξε.</string>
+  <string name="pin_reset_failed_rate_limited">Ο διακομιστής ζήτησε να επιβραδύνετε. Δοκιμάστε ξανά σε λίγα λεπτά.</string>
+  <string name="pin_reset_failed_server">Ο διακομιστής αντιμετώπισε πρόβλημα. Δοκιμάστε ξανά αργότερα.</string>
+  <string name="pin_reset_failed_expired">Ο κωδικός έληξε πριν τον επιβεβαιώσει κάποιος. Το PIN σας δεν άλλαξε.</string>
+  <string name="settings_pin">Κλείδωμα με PIN</string>
+  <string name="settings_pin_helper">Ζητά PIN όταν η εφαρμογή ανοίγει ή επιστρέφει.</string>
+  <string name="settings_pin_on">Ενεργό</string>
+  <string name="settings_pin_change">Αλλαγή PIN</string>
+  <string name="settings_pin_turn_off">Απενεργοποίηση PIN</string>
+  <string name="goal_screen_time">Χρόνος οθόνης</string>
+  <string name="goal_progress">%1$s από %2$s</string>
+  <string name="goal_on_track">Εντός ορίου</string>
+  <string name="goal_near_limit">Κοντά στο όριο</string>
+  <string name="goal_exceeded">Πάνω από το όριο</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Επιλογή</string>
+  <string name="key_class_back">Πίσω</string>
+  <string name="key_class_home">Αρχική</string>
+  <string name="key_class_media">Πολυμέσα</string>
+  <string name="key_class_volume">Ένταση</string>
+  <string name="key_class_other">Άλλα</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Τελευταίος συγχρονισμός: %1$s</string>
+  <string name="sync_last_failed">Η τελευταία προσπάθεια %1$s απέτυχε: %2$s</string>
+  <string name="sync_never">Δεν έχει γίνει ακόμα συγχρονισμός</string>
+  <string name="sync_next">Επόμενος συγχρονισμός: %1$s</string>
+  <string name="sync_next_unknown">Επόμενος συγχρονισμός: αναμονή για δίκτυο</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d γραμμή περιμένει να ανέβει</item>
+    <item quantity="other">%1$d γραμμές περιμένουν να ανέβουν</item>
+  </plurals>
+  <string name="sync_now">Συγχρονισμός τώρα</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Ρύθμιση</string>
+  <string name="setup_body">Το StreamTrack TV χρειάζεται τρεις άδειες. Καθεμία ανοίγει τη δική της οθόνη ρυθμίσεων της τηλεόρασης. Επιστρέψτε εδώ όταν τελειώσετε.</string>
+  <string name="setup_usage_title">Πρόσβαση χρήσης</string>
+  <string name="setup_usage_body">Επιτρέπει στην εφαρμογή να διαβάζει πόση ώρα είναι κάθε εφαρμογή στο προσκήνιο και πότε είναι αναμμένη η οθόνη.</string>
+  <string name="setup_accessibility_title">Μετρητής τηλεχειριστηρίου</string>
+  <string name="setup_accessibility_body">Μια υπηρεσία προσβασιμότητας που μετρά τα πατήματα του τηλεχειριστηρίου ανά κατηγορία. Δεν μπορεί να διαβάσει την οθόνη ούτε όσα πληκτρολογείτε.</string>
+  <string name="setup_battery_title">Βελτιστοποίηση μπαταρίας</string>
+  <string name="setup_battery_body">Διατηρεί τον ωριαίο συγχρονισμό ενεργό όσο η τηλεόραση είναι σε αναμονή.</string>
+  <string name="setup_done">Ολοκληρώθηκε</string>
+  <string name="setup_needed">Απαιτείται</string>
+  <string name="setup_open">Άνοιγμα ρυθμίσεων</string>
+  <string name="setup_manual">Αυτή η τηλεόραση δεν έχει οθόνη ρυθμίσεων για αυτό. Εκτελέστε την παρακάτω εντολή από υπολογιστή με adb και επιστρέψτε:</string>
+  <string name="setup_qr_hint">Σαρώστε τον κωδικό με το τηλέφωνό σας για να αντιγράψετε την εντολή και επικολλήστε την σε ένα τερματικό.</string>
+  <string name="setup_qr_description">Κωδικός QR με την εντολή adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Απόρρητο</string>
+  <string name="privacy_collected_title">Τι συλλέγεται</string>
+  <string name="privacy_collected_1">Χρόνος στο προσκήνιο ανά εφαρμογή και ώρα, με το όνομα της εφαρμογής</string>
+  <string name="privacy_collected_2">Χρόνος αναμμένης οθόνης ανά ώρα</string>
+  <string name="privacy_collected_3">Αριθμός πατημάτων τηλεχειριστηρίου ανά ώρα και κατηγορία πλήκτρου</string>
+  <string name="privacy_collected_4">Η ζώνη ώρας της τηλεόρασης</string>
+  <string name="privacy_collected_5">Συμβάντα ασφαλείας: πότε ανοίγει η εφαρμογή, λάθος προσπάθειες PIN και αλλαγές PIN, με την ώρα</string>
+  <string name="privacy_never_title">Δεν συλλέγεται ποτέ</string>
+  <string name="privacy_never_1">Ποιο πλήκτρο πατήθηκε, πέρα από την κατηγορία του</string>
+  <string name="privacy_never_2">Κείμενο που πληκτρολογείτε, κωδικοί πρόσβασης ή αναζητήσεις</string>
+  <string name="privacy_never_3">Περιεχόμενο οθόνης, στιγμιότυπα ή τίτλοι παραθύρων</string>
+  <string name="privacy_never_4">Τι βλέπετε μέσα σε μια εφαρμογή: τίτλοι, κανάλια ή URL</string>
+  <string name="privacy_never_5">Τοποθεσία, μικρόφωνο, κάμερα, επαφές ή λογαριασμοί</string>
+  <string name="privacy_never_6">Διαφημιστικά αναγνωριστικά ή οποιαδήποτε δεδομένα για τρίτους</string>
+  <string name="privacy_never_7">Το PIN σας ή οποιοδήποτε ψηφίο πληκτρολογείτε στην οθόνη κλειδώματος</string>
+  <string name="privacy_payload_title">Επόμενη μεταφόρτωση</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Αυτό είναι το ακριβές JSON που στέλνει ο επόμενος συγχρονισμός στον διακομιστή σας, %1$d γραμμή. Η χρονική σήμανση ορίζεται κατά την αποστολή.</item>
+    <item quantity="other">Αυτό είναι το ακριβές JSON που στέλνει ο επόμενος συγχρονισμός στον διακομιστή σας, %1$d γραμμές. Η χρονική σήμανση ορίζεται κατά την αποστολή.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Ο διακομιστής απέρριψε μόνος του %1$d γραμμή. Παραμερίστηκε και θα σταλεί ξανά μόνο αν αλλάξει η τιμή της.</item>
+    <item quantity="other">Ο διακομιστής απέρριψε μία προς μία %1$d γραμμές. Παραμερίστηκαν και θα σταλούν ξανά μόνο αν αλλάξουν οι τιμές τους.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Τίποτα δεν περιμένει να ανέβει.</string>
+  <string name="privacy_events_title">Συμβάντα ασφαλείας σε αναμονή</string>
+  <string name="privacy_events_empty">Κανένα συμβάν ασφαλείας δεν περιμένει να ανέβει.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d συμβάν ασφαλείας περιμένει. Αυτό ακριβώς θα λάβει ο διακομιστής:</item>
+    <item quantity="other">%1$d συμβάντα ασφαλείας περιμένουν. Αυτό ακριβώς θα λάβει ο διακομιστής:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Ρυθμίσεις</string>
+  <string name="settings_interval">Διάστημα συγχρονισμού</string>
+  <string name="settings_interval_helper">Πόσο συχνά ανεβάζει δεδομένα η τηλεόραση. Πατήστε για αλλαγή.</string>
+  <string name="settings_screen_limit">Ημερήσιο όριο χρόνου οθόνης</string>
+  <string name="settings_off">Ανενεργό</string>
+  <string name="settings_theme">Θέμα</string>
+  <string name="settings_theme_dark">Σκούρο</string>
+  <string name="settings_theme_light">Φωτεινό</string>
+  <string name="settings_language">Γλώσσα</string>
+  <string name="settings_language_system">Προεπιλογή συστήματος</string>
+  <string name="settings_server">Διακομιστής</string>
+  <string name="settings_server_helper">Η αλλαγή διακομιστή καταργεί τη ζεύξη αυτής της τηλεόρασης.</string>
+  <string name="settings_apps">Εφαρμογές</string>
+  <string name="settings_apps_helper">Εξαιρέστε εφαρμογές από την παρακολούθηση ή ορίστε ημερήσιο όριο ανά εφαρμογή.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d εξαιρείται</item>
+    <item quantity="other">%1$d εξαιρούνται</item>
+  </plurals>
+  <string name="settings_unpair">Κατάργηση ζεύξης της τηλεόρασης</string>
+  <string name="settings_unpair_helper">Σταματά τον συγχρονισμό. Τα τοπικά δεδομένα μένουν στην τηλεόραση.</string>
+  <string name="settings_delete">Διαγραφή τοπικών δεδομένων</string>
+  <string name="settings_delete_helper">Αφαιρεί όλες τις ώρες που είναι αποθηκευμένες σε αυτή την τηλεόραση. Τα δεδομένα που βρίσκονται ήδη στον διακομιστή σας μένουν εκεί.</string>
+  <string name="settings_demo">Φόρτωση δοκιμαστικής εβδομάδας</string>
+  <string name="settings_demo_helper">Μόνο για εκδόσεις εντοπισμού σφαλμάτων: αντικαθιστά τα τοπικά δεδομένα με μια παραγόμενη εβδομάδα.</string>
+  <string name="settings_run">Εκτέλεση</string>
+  <string name="confirm_unpair_title">Κατάργηση ζεύξης της τηλεόρασης;</string>
+  <string name="confirm_unpair_body">Η τηλεόραση σταματά τον συγχρονισμό και εμφανίζει την οθόνη ζεύξης. Για νέα ζεύξη χρειάζεστε νέο κωδικό από τον διακομιστή σας.</string>
+  <string name="confirm_delete_title">Διαγραφή τοπικών δεδομένων;</string>
+  <string name="confirm_delete_body">Όλες οι ώρες χρήσης, οι μετρήσεις πλήκτρων και τα ονόματα εφαρμογών που είναι αποθηκευμένα σε αυτή την τηλεόραση αφαιρούνται. Η ενέργεια δεν αναιρείται.</string>
+  <string name="confirm_server_title">Αλλαγή διακομιστή;</string>
+  <string name="confirm_server_body">Θα καταργηθεί η ζεύξη αυτής της τηλεόρασης με το %1$s.</string>
+  <string name="confirm_yes">Επιβεβαίωση</string>
+  <string name="confirm_cancel">Άκυρο</string>
+  <string name="apps_title">Εφαρμογές</string>
+  <string name="apps_body">Οι εξαιρούμενες εφαρμογές δεν καταγράφονται ούτε ανεβαίνουν ποτέ και οι αποθηκευμένες ώρες τους σε αυτή την τηλεόραση αφαιρούνται.</string>
+  <string name="apps_tracked">Παρακολουθούνται</string>
+  <string name="apps_excluded">Εξαιρούνται</string>
+  <string name="apps_limit">Όριο: %1$s</string>
+  <string name="apps_empty">Δεν έχουν εμφανιστεί ακόμα εφαρμογές.</string>
+  <string name="back">Πίσω</string>
+  <string name="settings_on">Ενεργό</string>
+  <string name="settings_weekend_value">Τιμή Σαββατοκύριακου</string>
+  <string name="settings_bedtime">Ώρα ύπνου</string>
+  <string name="settings_bedtime_helper">Υπενθύμιση όσο η τηλεόραση είναι αναμμένη μέσα σε αυτό το διάστημα. Πατήστε για να ορίσετε την αρχή και το τέλος.</string>
+  <string name="settings_bedtime_value">%1$s έως %2$s</string>
+  <string name="settings_reminders">Υπενθυμίσεις</string>
+  <string name="settings_reminders_helper">Ένα banner στο 80%% και στο 100%% ενός ορίου και στην ώρα ύπνου. Τα όρια μένουν ενεργά όταν οι υπενθυμίσεις είναι απενεργοποιημένες.</string>
+  <string name="entry_minutes_helper">Πληκτρολογήστε λεπτά από 1 έως 1440 και πατήστε το σημάδι επιλογής.</string>
+  <string name="entry_clock_helper">Πληκτρολογήστε την ώρα ως HHMM, για παράδειγμα 2230, και πατήστε το σημάδι επιλογής.</string>
+  <string name="entry_error_minutes">Εισαγάγετε από 1 έως 1440 λεπτά. Η παλιά τιμή μένει.</string>
+  <string name="entry_error_clock">Εισαγάγετε ώρα από 0000 έως 2359. Η παλιά τιμή μένει.</string>
+  <string name="entry_remove">Αφαίρεση</string>
+  <string name="settings_screen_limit_weekend">Όριο χρόνου οθόνης, Σαββατοκύριακο</string>
+  <string name="settings_weekend_value_set">Σαββατοκύριακο: %1$s</string>
+  <string name="entry_app_limit">Όριο %1$s</string>
+  <string name="entry_app_limit_weekend">Όριο %1$s, Σαββατοκύριακο</string>
+  <string name="entry_bedtime_start">Η ώρα ύπνου ξεκινά</string>
+  <string name="entry_bedtime_end">Η ώρα ύπνου τελειώνει</string>
+
+  <!-- About -->
+  <string name="about_title">Πληροφορίες</string>
+  <string name="about_version">Έκδοση %1$s (%2$d)</string>
+  <string name="about_body">Ανοιχτού κώδικα ανάλυση χρήσης για Android TV. Τα δεδομένα σας πηγαίνουν μόνο στον διακομιστή με τον οποίο κάνετε ζεύξη.</string>
+  <string name="about_license">Διατίθεται με την άδεια MIT.</string>
+  <string name="about_fonts">Γραμματοσειρές: Inter και Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Πού να κρατά το StreamTrack τα δεδομένα σας;</string>
+  <string name="storage_body">Μπορείτε να το αλλάξετε αργότερα στις Ρυθμίσεις.</string>
+  <string name="storage_local">Να μένουν μόνο σε αυτή την τηλεόραση</string>
+  <string name="storage_local_body">Η χρήση μένει σε αυτή την τηλεόραση και δεν στέλνεται τίποτα. Δεδομένα παλαιότερα από 365 ημέρες διαγράφονται. Μπορείτε να συνδέσετε διακομιστή αργότερα.</string>
+  <string name="storage_server">Αποστολή στον διακομιστή μου</string>
+  <string name="storage_server_body">Η τηλεόραση ανεβάζει ωριαία σύνολα στον διακομιστή που έχετε στήσει. Στη συνέχεια κάνετε ζεύξη της τηλεόρασης με αυτόν.</string>
+  <string name="settings_connect">Σύνδεση με διακομιστή</string>
+  <string name="settings_connect_helper">Ανεβάστε τα δεδομένα αυτής της τηλεόρασης στον διακομιστή που έχετε στήσει και μετά κάντε ζεύξη της τηλεόρασης με αυτόν.</string>
+</resources>

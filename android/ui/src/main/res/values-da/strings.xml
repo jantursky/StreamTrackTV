@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">I dag</string>
+  <string name="nav_history">Historik</string>
+  <string name="nav_setup">Opsætning</string>
+  <string name="nav_privacy">Privatliv</string>
+  <string name="nav_settings">Indstillinger</string>
+  <string name="nav_about">Om</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Opret forbindelse til din server</string>
+  <string name="pair_server_body">Indtast adressen på din StreamTrack TV-webapp, for eksempel stats.example.com. Tryk på midterknappen på feltet for at åbne tastaturet.</string>
+  <string name="pair_server_label">Serveradresse</string>
+  <string name="pair_server_invalid">Det er ikke en gyldig serveradresse.</string>
+  <string name="pair_server_invalid_https">Brug en https://-adresse.</string>
+  <string name="pair_continue">Fortsæt</string>
+  <string name="pair_code_title">Par dette TV</string>
+  <string name="pair_code_body">Scan koden med din telefon, eller åbn %1$s og indtast denne kode:</string>
+  <string name="pair_code_expires">Koden udløber om %1$s. En ny vises automatisk.</string>
+  <string name="pair_code_waiting">Venter på bekræftelse…</string>
+  <string name="pair_requesting">Beder serveren om en kode…</string>
+  <string name="pair_qr_description">QR-kode, der åbner parringssiden for koden %1$s</string>
+  <string name="pair_change_server">Skift server</string>
+  <string name="pair_retry">Prøv igen</string>
+  <string name="pair_failed_network">Serveren kan ikke nås. Tjek adressen og TV\'ets netværk.</string>
+  <string name="pair_failed_rate_limited">Serveren bad om, at du går langsommere frem. Prøv igen om et minut.</string>
+  <string name="pair_failed_server">Serveren havde et problem. Prøv igen senere.</string>
+  <string name="pair_failed_expired">Ingen bekræftede en kode i en time, så TV\'et holdt op med at bede om nye. Start forfra, når du er klar.</string>
+  <string name="pair_failed_rejected">Serveren afviste anmodningen. Er det en StreamTrack TV-server?</string>
+
+  <!-- Today -->
+  <string name="today_title">I dag</string>
+  <string name="today_screen_time">Skærmtid</string>
+  <string name="today_key_presses">Tryk på fjernbetjeningen</string>
+  <string name="today_sync">Synk</string>
+  <string name="today_top_apps">Mest brugte apps</string>
+  <string name="today_no_apps">Ingen apptid registreret endnu i dag.</string>
+  <string name="today_by_hour">Aktive timer</string>
+  <string name="today_no_windows">Ingen aktive timer endnu.</string>
+  <string name="today_windows">Aktiv: %1$s</string>
+  <string name="today_goals">Daglige grænser</string>
+  <string name="today_no_goals">Ingen grænser sat. Tilføj dem i Indstillinger.</string>
+  <string name="today_insights">Denne uge</string>
+  <string name="today_no_insights">Ingen lange sessioner og intet TV, der er blevet efterladt tændt, denne uge.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s i %2$d time i træk, %3$s</item>
+    <item quantity="other">%1$s i %2$d timer i træk, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Skærmen tændt uden brug af fjernbetjeningen i %1$d time, %2$s</item>
+    <item quantity="other">Skærmen tændt uden brug af fjernbetjeningen i %1$d timer, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Opsætningen er ikke færdig: %1$d trin er stadig åbent. Åbn Opsætning.</item>
+    <item quantity="other">Opsætningen er ikke færdig: %1$d trin er stadig åbne. Åbn Opsætning.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d procent</item>
+    <item quantity="other">%1$d procent</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Skærm tændt %1$s, aktiv %2$s</string>
+  <string name="a11y_hourly_none">Skærm tændt %1$s, ingen aktive timer</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Historik</string>
+  <string name="history_range_day">Dag</string>
+  <string name="history_range_week">7 dage</string>
+  <string name="history_range_month">30 dage</string>
+  <string name="history_previous">Forrige dag</string>
+  <string name="history_next">Næste dag</string>
+  <string name="history_today">I dag</string>
+  <string name="history_foreground">Apptid</string>
+  <string name="history_by_hour">Pr. time</string>
+  <string name="history_by_day">Pr. dag</string>
+  <string name="history_legend">Skærm tændt · apptid</string>
+  <string name="history_apps">Apps</string>
+  <string name="history_filter_hint">Vælg en app for kun at se dens tid.</string>
+  <string name="history_filtered">Viser kun %1$s</string>
+  <string name="history_clear_filter">Vis alle apps</string>
+  <string name="history_keys">Tryk på fjernbetjeningen pr. tast</string>
+  <string name="history_no_keys">Ingen tryk på fjernbetjeningen i dette interval.</string>
+  <string name="history_empty">Intet blev registreret i dette interval. Gå til en anden dag.</string>
+  <string name="history_yesterday">I går</string>
+  <string name="history_this_week">Denne uge</string>
+  <string name="history_last_week">Sidste uge</string>
+  <string name="history_this_month">Denne måned</string>
+  <string name="history_last_month">Sidste måned</string>
+  <string name="history_previous_week">Forrige uge</string>
+  <string name="history_next_week">Næste uge</string>
+  <string name="history_previous_month">Forrige måned</string>
+  <string name="history_next_month">Næste måned</string>
+  <string name="history_compare_title">Sammenlignet med perioden før</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Højdepunkter</string>
+  <string name="history_daily_average">Dagligt gennemsnit</string>
+  <string name="history_busiest_day">Travleste dag</string>
+  <string name="history_peak_hour">Spidstime</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Dage</string>
+  <string name="history_days_hint">Vælg en dag for at åbne den.</string>
+  <string name="history_day_row">%1$s: skærm %2$s, apps %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Indtast din PIN-kode</string>
+  <string name="pin_lock_hint">StreamTrack TV er låst.</string>
+  <string name="pin_wrong">Forkert PIN-kode. Prøv igen.</string>
+  <string name="pin_wait">For mange forsøg. Prøv igen om %1$s.</string>
+  <string name="pin_too_short">Brug 4 til 8 cifre.</string>
+  <string name="pin_mismatch">De to PIN-koder er forskellige. Start forfra.</string>
+  <string name="pin_forgot">Glemt PIN-kode</string>
+  <string name="pin_flow_current">Indtast din nuværende PIN-kode</string>
+  <string name="pin_flow_new">Vælg en ny PIN-kode</string>
+  <string name="pin_flow_repeat">Indtast den nye PIN-kode igen</string>
+  <string name="pin_flow_hint">4 til 8 cifre. Brug tastaturet eller taltasterne på fjernbetjeningen.</string>
+  <string name="pin_reset_title">Nulstil din PIN-kode</string>
+  <string name="pin_reset_requesting">Beder serveren om en kode…</string>
+  <string name="pin_reset_body">Scan koden med din telefon, eller åbn nulstillingssiden på dit StreamTrack TV-websted og indtast koden. Log ind med den konto, som dette TV er parret med.</string>
+  <string name="pin_reset_waiting">Venter på bekræftelse…</string>
+  <string name="pin_reset_qr_description">QR-kode, der åbner siden til nulstilling af PIN-kode for koden %1$s</string>
+  <string name="pin_reset_failed_unpaired">Dette TV er ikke parret, eller serveren kender det ikke længere, så det kan ikke bede om en nulstilling. Hvis du rydder appens data i TV\'ets systemindstillinger, fjernes PIN-koden.</string>
+  <string name="pin_reset_failed_network">Serveren kan ikke nås. Tjek forbindelsen, og prøv igen. Din PIN-kode er uændret.</string>
+  <string name="pin_reset_failed_rate_limited">Serveren bad om, at du går langsommere frem. Prøv igen om nogle minutter.</string>
+  <string name="pin_reset_failed_server">Serveren havde et problem. Prøv igen senere.</string>
+  <string name="pin_reset_failed_expired">Koden udløb, før nogen bekræftede den. Din PIN-kode er uændret.</string>
+  <string name="settings_pin">PIN-lås</string>
+  <string name="settings_pin_helper">Spørg efter en PIN-kode, når appen åbnes eller vender tilbage.</string>
+  <string name="settings_pin_on">Til</string>
+  <string name="settings_pin_change">Skift PIN-kode</string>
+  <string name="settings_pin_turn_off">Slå PIN-kode fra</string>
+  <string name="goal_screen_time">Skærmtid</string>
+  <string name="goal_progress">%1$s af %2$s</string>
+  <string name="goal_on_track">På rette spor</string>
+  <string name="goal_near_limit">Tæt på grænsen</string>
+  <string name="goal_exceeded">Over grænsen</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Vælg</string>
+  <string name="key_class_back">Tilbage</string>
+  <string name="key_class_home">Hjem</string>
+  <string name="key_class_media">Medie</string>
+  <string name="key_class_volume">Lydstyrke</string>
+  <string name="key_class_other">Andet</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Seneste synk: %1$s</string>
+  <string name="sync_last_failed">Seneste forsøg %1$s mislykkedes: %2$s</string>
+  <string name="sync_never">Ikke synkroniseret endnu</string>
+  <string name="sync_next">Næste synk: %1$s</string>
+  <string name="sync_next_unknown">Næste synk: venter på netværk</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d række venter på at blive uploadet</item>
+    <item quantity="other">%1$d rækker venter på at blive uploadet</item>
+  </plurals>
+  <string name="sync_now">Synk nu</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Opsætning</string>
+  <string name="setup_body">StreamTrack TV har brug for tre tilladelser. Hver af dem åbner TV\'ets egen indstillingsskærm. Kom tilbage hertil, når du er færdig.</string>
+  <string name="setup_usage_title">Adgang til brug</string>
+  <string name="setup_usage_body">Lader appen læse, hvor længe hver app er i forgrunden, og hvornår skærmen er tændt.</string>
+  <string name="setup_accessibility_title">Fjernbetjeningstæller</string>
+  <string name="setup_accessibility_body">En tilgængelighedstjeneste, der tæller tryk på fjernbetjeningen efter klasse. Den kan ikke læse skærmen eller det, du skriver.</string>
+  <string name="setup_battery_title">Batterioptimering</string>
+  <string name="setup_battery_body">Holder den timevise synkronisering i gang, mens TV\'et er i standby.</string>
+  <string name="setup_done">Færdig</string>
+  <string name="setup_needed">Påkrævet</string>
+  <string name="setup_open">Åbn indstillinger</string>
+  <string name="setup_manual">Dette TV har ingen indstillingsskærm til det. Kør kommandoen nedenfor fra en computer med adb, og kom derefter tilbage:</string>
+  <string name="setup_qr_hint">Scan koden med din telefon for at kopiere kommandoen, og indsæt den derefter i en terminal.</string>
+  <string name="setup_qr_description">QR-kode med adb-kommandoen</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Privatliv</string>
+  <string name="privacy_collected_title">Hvad der indsamles</string>
+  <string name="privacy_collected_1">Forgrundstid pr. app og time, med appens navn</string>
+  <string name="privacy_collected_2">Tid med skærmen tændt pr. time</string>
+  <string name="privacy_collected_3">Antal tryk på fjernbetjeningen pr. time og tastklasse</string>
+  <string name="privacy_collected_4">TV\'ets tidszone</string>
+  <string name="privacy_collected_5">Sikkerhedshændelser: hvornår appen åbnes, forkerte PIN-forsøg og ændringer af PIN-kode, med tidspunkt</string>
+  <string name="privacy_never_title">Indsamles aldrig</string>
+  <string name="privacy_never_1">Hvilken tast der blev trykket på, ud over dens klasse</string>
+  <string name="privacy_never_2">Tekst, du skriver, adgangskoder eller søgninger</string>
+  <string name="privacy_never_3">Skærmindhold, skærmbilleder eller vinduestitler</string>
+  <string name="privacy_never_4">Hvad du ser i en app: titler, kanaler eller URL\'er</string>
+  <string name="privacy_never_5">Placering, mikrofon, kamera, kontakter eller konti</string>
+  <string name="privacy_never_6">Reklame-id\'er eller data til tredjepart</string>
+  <string name="privacy_never_7">Din PIN-kode eller et ciffer, du skriver på låseskærmen</string>
+  <string name="privacy_payload_title">Næste upload</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Det er den præcise JSON, som næste synk sender til din server, %1$d række. Tidsstemplet sættes, når den sendes.</item>
+    <item quantity="other">Det er den præcise JSON, som næste synk sender til din server, %1$d rækker. Tidsstemplet sættes, når den sendes.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Serveren afviste %1$d række af sig selv. Den blev lagt til side og sendes kun igen, hvis dens værdi ændres.</item>
+    <item quantity="other">Serveren afviste %1$d rækker enkeltvis. De blev lagt til side og sendes kun igen, hvis deres værdier ændres.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Intet venter på at blive uploadet.</string>
+  <string name="privacy_events_title">Sikkerhedshændelser, der venter</string>
+  <string name="privacy_events_empty">Ingen sikkerhedshændelser venter på at blive uploadet.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d sikkerhedshændelse venter. Det er præcis det, serveren modtager:</item>
+    <item quantity="other">%1$d sikkerhedshændelser venter. Det er præcis det, serveren modtager:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Indstillinger</string>
+  <string name="settings_interval">Synkinterval</string>
+  <string name="settings_interval_helper">Hvor ofte TV\'et uploader. Tryk for at ændre.</string>
+  <string name="settings_screen_limit">Daglig grænse for skærmtid</string>
+  <string name="settings_off">Fra</string>
+  <string name="settings_theme">Tema</string>
+  <string name="settings_theme_dark">Mørkt</string>
+  <string name="settings_theme_light">Lyst</string>
+  <string name="settings_language">Sprog</string>
+  <string name="settings_language_system">Systemstandard</string>
+  <string name="settings_server">Server</string>
+  <string name="settings_server_helper">Hvis du skifter server, afpares dette TV.</string>
+  <string name="settings_apps">Apps</string>
+  <string name="settings_apps_helper">Udeluk apps fra sporing, eller sæt en daglig grænse pr. app.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d udelukket</item>
+    <item quantity="other">%1$d udelukket</item>
+  </plurals>
+  <string name="settings_unpair">Afpar dette TV</string>
+  <string name="settings_unpair_helper">Stopper synkroniseringen. Lokale data bliver på TV\'et.</string>
+  <string name="settings_delete">Slet lokale data</string>
+  <string name="settings_delete_helper">Fjerner alle timer, der er gemt på dette TV. Data, der allerede ligger på din server, bliver der.</string>
+  <string name="settings_demo">Indlæs demouge</string>
+  <string name="settings_demo_helper">Kun debug-builds: erstatter lokale data med en genereret uge.</string>
+  <string name="settings_run">Kør</string>
+  <string name="confirm_unpair_title">Afpare dette TV?</string>
+  <string name="confirm_unpair_body">TV\'et holder op med at synkronisere og viser parringsskærmen. For at parre igen skal du bruge en ny kode fra din server.</string>
+  <string name="confirm_delete_title">Slette lokale data?</string>
+  <string name="confirm_delete_body">Alle brugstimer, tasttællinger og appnavne, der er gemt på dette TV, fjernes. Det kan ikke fortrydes.</string>
+  <string name="confirm_server_title">Skifte server?</string>
+  <string name="confirm_server_body">Dette TV afpares fra %1$s.</string>
+  <string name="confirm_yes">Bekræft</string>
+  <string name="confirm_cancel">Annuller</string>
+  <string name="apps_title">Apps</string>
+  <string name="apps_body">Udelukkede apps registreres eller uploades aldrig, og deres gemte timer på dette TV fjernes.</string>
+  <string name="apps_tracked">Spores</string>
+  <string name="apps_excluded">Udelukket</string>
+  <string name="apps_limit">Grænse: %1$s</string>
+  <string name="apps_empty">Ingen apps set endnu.</string>
+  <string name="back">Tilbage</string>
+  <string name="settings_on">Til</string>
+  <string name="settings_weekend_value">Værdi i weekenden</string>
+  <string name="settings_bedtime">Sengetid</string>
+  <string name="settings_bedtime_helper">Påmindelse, mens TV\'et er tændt inden for dette tidsrum. Tryk for at sætte start og slut.</string>
+  <string name="settings_bedtime_value">%1$s til %2$s</string>
+  <string name="settings_reminders">Påmindelser</string>
+  <string name="settings_reminders_helper">Et banner ved 80%% og 100%% af en grænse og ved sengetid. Grænserne gælder også, når påmindelserne er slået fra.</string>
+  <string name="entry_minutes_helper">Skriv minutter fra 1 til 1440, og tryk derefter på fluebenet.</string>
+  <string name="entry_clock_helper">Skriv tiden som HHMM, for eksempel 2230, og tryk derefter på fluebenet.</string>
+  <string name="entry_error_minutes">Indtast 1 til 1440 minutter. Den gamle værdi bliver.</string>
+  <string name="entry_error_clock">Indtast et klokkeslæt fra 0000 til 2359. Den gamle værdi bliver.</string>
+  <string name="entry_remove">Fjern</string>
+  <string name="settings_screen_limit_weekend">Grænse for skærmtid, weekend</string>
+  <string name="settings_weekend_value_set">Weekend: %1$s</string>
+  <string name="entry_app_limit">Grænse for %1$s</string>
+  <string name="entry_app_limit_weekend">Grænse for %1$s, weekend</string>
+  <string name="entry_bedtime_start">Sengetid begynder</string>
+  <string name="entry_bedtime_end">Sengetid slutter</string>
+
+  <!-- About -->
+  <string name="about_title">Om</string>
+  <string name="about_version">Version %1$s (%2$d)</string>
+  <string name="about_body">Open source-brugsanalyse til Android TV. Dine data går kun til den server, du parrer med.</string>
+  <string name="about_license">Udgivet under MIT-licensen.</string>
+  <string name="about_fonts">Skrifttyper: Inter og Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Hvor skal StreamTrack gemme dine data?</string>
+  <string name="storage_body">Du kan ændre det senere i Indstillinger.</string>
+  <string name="storage_local">Behold dem kun på dette TV</string>
+  <string name="storage_local_body">Brugen bliver på dette TV, og intet sendes. Data, der er ældre end 365 dage, slettes. Du kan tilslutte en server senere.</string>
+  <string name="storage_server">Send dem til min server</string>
+  <string name="storage_server_body">TV\'et uploader timetotaler til den server, du har sat op. Du parrer TV\'et med den som det næste.</string>
+  <string name="settings_connect">Opret forbindelse til en server</string>
+  <string name="settings_connect_helper">Upload dette TV\'s data til den server, du har sat op, og par derefter TV\'et med den.</string>
+</resources>

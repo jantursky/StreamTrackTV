@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">StreamTrack TV távirányító-számláló</string>
+  <string name="key_press_service_description">A távirányító gombnyomásait csak osztályonként számolja: D-Pad, kiválasztás, vissza, kezdőlap, média, hangerő vagy egyéb. Rövid emlékeztetőt mutathat egy korlátról vagy a lefekvésről. Soha nem rögzíti, melyik gombot nyomták meg, soha nem olvas szöveget vagy képernyőtartalmat, és soha nem tilt le gombot.</string>
+  <string name="reminder_screen_near">Képernyőidő: ma még %1$s maradt.</string>
+  <string name="reminder_screen_full">A mai képernyőidő-korlát elfogyott.</string>
+  <string name="reminder_app_near">%1$s: ma még %2$s maradt.</string>
+  <string name="reminder_app_full">%1$s: a mai korlát elfogyott.</string>
+  <string name="reminder_bedtime">Lefekvés ideje van. Fontold meg a tévé kikapcsolását.</string>
+  <string name="reminder_duration_minutes">%1$d perc</string>
+  <string name="reminder_duration_hours">%1$d óra %2$d perc</string>
+</resources>

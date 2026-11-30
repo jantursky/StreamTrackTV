@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">Compteur de télécommande StreamTrack TV</string>
+  <string name="key_press_service_description">Compte les appuis sur la télécommande par classe uniquement : D-Pad, sélection, retour, accueil, média, volume ou autre. Il peut afficher un court rappel concernant une limite ou l\'heure du coucher. Il n\'enregistre jamais la touche pressée, ne lit ni le texte ni le contenu de l\'écran, et ne bloque aucune touche.</string>
+  <string name="reminder_screen_near">Temps d\'écran : il reste %1$s aujourd\'hui.</string>
+  <string name="reminder_screen_full">La limite de temps d\'écran du jour est atteinte.</string>
+  <string name="reminder_app_near">%1$s : il reste %2$s aujourd\'hui.</string>
+  <string name="reminder_app_full">%1$s : la limite du jour est atteinte.</string>
+  <string name="reminder_bedtime">C\'est l\'heure du coucher. Pensez à éteindre le téléviseur.</string>
+  <string name="reminder_duration_minutes">%1$d min</string>
+  <string name="reminder_duration_hours">%1$d h %2$d min</string>
+</resources>

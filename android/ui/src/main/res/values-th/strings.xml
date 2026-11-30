@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">วันนี้</string>
+  <string name="nav_history">ประวัติ</string>
+  <string name="nav_setup">การตั้งค่าเริ่มต้น</string>
+  <string name="nav_privacy">ความเป็นส่วนตัว</string>
+  <string name="nav_settings">การตั้งค่า</string>
+  <string name="nav_about">เกี่ยวกับ</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">เชื่อมต่อกับเซิร์ฟเวอร์ของคุณ</string>
+  <string name="pair_server_body">ป้อนที่อยู่ของเว็บแอป StreamTrack TV ของคุณ เช่น stats.example.com กดปุ่มกลางบนช่องนี้เพื่อเปิดแป้นพิมพ์</string>
+  <string name="pair_server_label">ที่อยู่เซิร์ฟเวอร์</string>
+  <string name="pair_server_invalid">ที่อยู่เซิร์ฟเวอร์ไม่ถูกต้อง</string>
+  <string name="pair_server_invalid_https">ใช้ที่อยู่แบบ https://</string>
+  <string name="pair_continue">ต่อไป</string>
+  <string name="pair_code_title">จับคู่ทีวีเครื่องนี้</string>
+  <string name="pair_code_body">สแกนรหัสด้วยโทรศัพท์ หรือเปิด %1$s แล้วป้อนรหัสนี้:</string>
+  <string name="pair_code_expires">รหัสจะหมดอายุใน %1$s รหัสใหม่จะแสดงขึ้นอัตโนมัติ</string>
+  <string name="pair_code_waiting">กำลังรอการยืนยัน…</string>
+  <string name="pair_requesting">กำลังขอรหัสจากเซิร์ฟเวอร์…</string>
+  <string name="pair_qr_description">คิวอาร์โค้ดที่เปิดหน้าจับคู่สำหรับรหัส %1$s</string>
+  <string name="pair_change_server">เปลี่ยนเซิร์ฟเวอร์</string>
+  <string name="pair_retry">ลองอีกครั้ง</string>
+  <string name="pair_failed_network">เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ ตรวจสอบที่อยู่และเครือข่ายของทีวี</string>
+  <string name="pair_failed_rate_limited">เซิร์ฟเวอร์ขอให้ช้าลง ลองอีกครั้งในอีกหนึ่งนาที</string>
+  <string name="pair_failed_server">เซิร์ฟเวอร์มีปัญหา ลองอีกครั้งภายหลัง</string>
+  <string name="pair_failed_expired">ไม่มีใครยืนยันรหัสภายในหนึ่งชั่วโมง ทีวีจึงหยุดขอรหัสใหม่ เริ่มใหม่เมื่อคุณพร้อม</string>
+  <string name="pair_failed_rejected">เซิร์ฟเวอร์ปฏิเสธคำขอ นี่คือเซิร์ฟเวอร์ StreamTrack TV หรือไม่</string>
+
+  <!-- Today -->
+  <string name="today_title">วันนี้</string>
+  <string name="today_screen_time">เวลาหน้าจอ</string>
+  <string name="today_key_presses">การกดรีโมต</string>
+  <string name="today_sync">ซิงก์</string>
+  <string name="today_top_apps">แอปที่ใช้มากที่สุด</string>
+  <string name="today_no_apps">วันนี้ยังไม่มีการบันทึกเวลาใช้แอป</string>
+  <string name="today_by_hour">ชั่วโมงที่ใช้งาน</string>
+  <string name="today_no_windows">ยังไม่มีชั่วโมงที่ใช้งาน</string>
+  <string name="today_windows">ใช้งาน: %1$s</string>
+  <string name="today_goals">ขีดจำกัดรายวัน</string>
+  <string name="today_no_goals">ยังไม่ได้ตั้งขีดจำกัด เพิ่มได้ในการตั้งค่า</string>
+  <string name="today_insights">สัปดาห์นี้</string>
+  <string name="today_no_insights">สัปดาห์นี้ไม่มีการดูต่อเนื่องนาน และไม่มีทีวีที่เปิดทิ้งไว้</string>
+  <plurals name="today_binge">
+    <item quantity="other">%1$s ต่อเนื่อง %2$d ชั่วโมง, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="other">เปิดหน้าจอโดยไม่ใช้รีโมต %1$d ชั่วโมง, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="other">การตั้งค่าเริ่มต้นยังไม่เสร็จ: เหลืออีก %1$d ขั้นตอน เปิดการตั้งค่าเริ่มต้น</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="other">%1$d เปอร์เซ็นต์</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">เปิดหน้าจอ %1$s, ใช้งาน %2$s</string>
+  <string name="a11y_hourly_none">เปิดหน้าจอ %1$s, ไม่มีชั่วโมงที่ใช้งาน</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">ประวัติ</string>
+  <string name="history_range_day">วัน</string>
+  <string name="history_range_week">7 วัน</string>
+  <string name="history_range_month">30 วัน</string>
+  <string name="history_previous">วันก่อนหน้า</string>
+  <string name="history_next">วันถัดไป</string>
+  <string name="history_today">วันนี้</string>
+  <string name="history_foreground">เวลาใช้แอป</string>
+  <string name="history_by_hour">รายชั่วโมง</string>
+  <string name="history_by_day">รายวัน</string>
+  <string name="history_legend">เปิดหน้าจอ · เวลาใช้แอป</string>
+  <string name="history_apps">แอป</string>
+  <string name="history_filter_hint">เลือกแอปเพื่อดูเฉพาะเวลาของแอปนั้น</string>
+  <string name="history_filtered">แสดงเฉพาะ %1$s</string>
+  <string name="history_clear_filter">แสดงทุกแอป</string>
+  <string name="history_keys">การกดรีโมตแยกตามปุ่ม</string>
+  <string name="history_no_keys">ไม่มีการกดรีโมตในช่วงนี้</string>
+  <string name="history_empty">ไม่มีการบันทึกในช่วงนี้ ลองไปที่วันอื่น</string>
+  <string name="history_yesterday">เมื่อวาน</string>
+  <string name="history_this_week">สัปดาห์นี้</string>
+  <string name="history_last_week">สัปดาห์ที่แล้ว</string>
+  <string name="history_this_month">เดือนนี้</string>
+  <string name="history_last_month">เดือนที่แล้ว</string>
+  <string name="history_previous_week">สัปดาห์ก่อนหน้า</string>
+  <string name="history_next_week">สัปดาห์ถัดไป</string>
+  <string name="history_previous_month">เดือนก่อนหน้า</string>
+  <string name="history_next_month">เดือนถัดไป</string>
+  <string name="history_compare_title">เทียบกับช่วงก่อนหน้า</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">ข้อมูลเด่น</string>
+  <string name="history_daily_average">ค่าเฉลี่ยรายวัน</string>
+  <string name="history_busiest_day">วันที่ใช้มากที่สุด</string>
+  <string name="history_peak_hour">ชั่วโมงที่ใช้มากที่สุด</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">วัน</string>
+  <string name="history_days_hint">เลือกวันเพื่อเปิดดู</string>
+  <string name="history_day_row">%1$s: หน้าจอ %2$s, แอป %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">ป้อน PIN ของคุณ</string>
+  <string name="pin_lock_hint">StreamTrack TV ถูกล็อกอยู่</string>
+  <string name="pin_wrong">PIN ไม่ถูกต้อง ลองอีกครั้ง</string>
+  <string name="pin_wait">ลองหลายครั้งเกินไป ลองอีกครั้งใน %1$s</string>
+  <string name="pin_too_short">ใช้ตัวเลข 4 ถึง 8 หลัก</string>
+  <string name="pin_mismatch">PIN ทั้งสองไม่ตรงกัน เริ่มใหม่</string>
+  <string name="pin_forgot">ลืม PIN</string>
+  <string name="pin_flow_current">ป้อน PIN ปัจจุบันของคุณ</string>
+  <string name="pin_flow_new">เลือก PIN ใหม่</string>
+  <string name="pin_flow_repeat">ป้อน PIN ใหม่อีกครั้ง</string>
+  <string name="pin_flow_hint">ตัวเลข 4 ถึง 8 หลัก ใช้แป้นตัวเลขหรือปุ่มตัวเลขบนรีโมต</string>
+  <string name="pin_reset_title">รีเซ็ต PIN ของคุณ</string>
+  <string name="pin_reset_requesting">กำลังขอรหัสจากเซิร์ฟเวอร์…</string>
+  <string name="pin_reset_body">สแกนรหัสด้วยโทรศัพท์ หรือเปิดหน้ารีเซ็ตบนเว็บไซต์ StreamTrack TV ของคุณแล้วป้อนรหัส ลงชื่อเข้าใช้ด้วยบัญชีที่จับคู่กับทีวีเครื่องนี้</string>
+  <string name="pin_reset_waiting">กำลังรอการยืนยัน…</string>
+  <string name="pin_reset_qr_description">คิวอาร์โค้ดที่เปิดหน้ารีเซ็ต PIN สำหรับรหัส %1$s</string>
+  <string name="pin_reset_failed_unpaired">ทีวีเครื่องนี้ยังไม่ได้จับคู่ หรือเซิร์ฟเวอร์ไม่รู้จักแล้ว จึงขอรีเซ็ตไม่ได้ การล้างข้อมูลของแอปในการตั้งค่าระบบของทีวีจะลบ PIN</string>
+  <string name="pin_reset_failed_network">เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง PIN ของคุณไม่เปลี่ยนแปลง</string>
+  <string name="pin_reset_failed_rate_limited">เซิร์ฟเวอร์ขอให้ช้าลง ลองอีกครั้งในอีกสองสามนาที</string>
+  <string name="pin_reset_failed_server">เซิร์ฟเวอร์มีปัญหา ลองอีกครั้งภายหลัง</string>
+  <string name="pin_reset_failed_expired">รหัสหมดอายุก่อนที่ใครจะยืนยัน PIN ของคุณไม่เปลี่ยนแปลง</string>
+  <string name="settings_pin">ล็อกด้วย PIN</string>
+  <string name="settings_pin_helper">ขอ PIN เมื่อเปิดแอปหรือกลับมาที่แอป</string>
+  <string name="settings_pin_on">เปิด</string>
+  <string name="settings_pin_change">เปลี่ยน PIN</string>
+  <string name="settings_pin_turn_off">ปิด PIN</string>
+  <string name="goal_screen_time">เวลาหน้าจอ</string>
+  <string name="goal_progress">%1$s จาก %2$s</string>
+  <string name="goal_on_track">เป็นไปตามเป้า</string>
+  <string name="goal_near_limit">ใกล้ถึงขีดจำกัด</string>
+  <string name="goal_exceeded">เกินขีดจำกัด</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">เลือก</string>
+  <string name="key_class_back">ย้อนกลับ</string>
+  <string name="key_class_home">หน้าแรก</string>
+  <string name="key_class_media">สื่อ</string>
+  <string name="key_class_volume">ระดับเสียง</string>
+  <string name="key_class_other">อื่น ๆ</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">ซิงก์ล่าสุด: %1$s</string>
+  <string name="sync_last_failed">ความพยายามล่าสุดเมื่อ %1$s ไม่สำเร็จ: %2$s</string>
+  <string name="sync_never">ยังไม่เคยซิงก์</string>
+  <string name="sync_next">ซิงก์ครั้งถัดไป: %1$s</string>
+  <string name="sync_next_unknown">ซิงก์ครั้งถัดไป: รอเครือข่าย</string>
+  <plurals name="sync_pending">
+    <item quantity="other">%1$d แถวรอการอัปโหลด</item>
+  </plurals>
+  <string name="sync_now">ซิงก์ตอนนี้</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">การตั้งค่าเริ่มต้น</string>
+  <string name="setup_body">StreamTrack TV ต้องการสิทธิ์สามอย่าง แต่ละอย่างจะเปิดหน้าจอการตั้งค่าของทีวีเอง เมื่อเสร็จแล้วให้กลับมาที่นี่</string>
+  <string name="setup_usage_title">การเข้าถึงข้อมูลการใช้งาน</string>
+  <string name="setup_usage_body">ให้แอปอ่านได้ว่าแต่ละแอปอยู่เบื้องหน้านานเท่าใด และหน้าจอเปิดอยู่เมื่อใด</string>
+  <string name="setup_accessibility_title">ตัวนับรีโมต</string>
+  <string name="setup_accessibility_body">บริการการช่วยเหลือพิเศษที่นับการกดรีโมตตามประเภทปุ่ม ไม่สามารถอ่านหน้าจอหรือสิ่งที่คุณพิมพ์ได้</string>
+  <string name="setup_battery_title">การเพิ่มประสิทธิภาพแบตเตอรี่</string>
+  <string name="setup_battery_body">ให้การซิงก์รายชั่วโมงทำงานต่อไปขณะที่ทีวีอยู่ในโหมดสแตนด์บาย</string>
+  <string name="setup_done">เสร็จแล้ว</string>
+  <string name="setup_needed">ต้องตั้งค่า</string>
+  <string name="setup_open">เปิดการตั้งค่า</string>
+  <string name="setup_manual">ทีวีเครื่องนี้ไม่มีหน้าจอการตั้งค่าสำหรับเรื่องนี้ รันคำสั่งด้านล่างจากคอมพิวเตอร์ที่มี adb แล้วกลับมาที่นี่:</string>
+  <string name="setup_qr_hint">สแกนรหัสด้วยโทรศัพท์เพื่อคัดลอกคำสั่ง แล้ววางในเทอร์มินัล</string>
+  <string name="setup_qr_description">คิวอาร์โค้ดที่มีคำสั่ง adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">ความเป็นส่วนตัว</string>
+  <string name="privacy_collected_title">ข้อมูลที่เก็บรวบรวม</string>
+  <string name="privacy_collected_1">เวลาที่อยู่เบื้องหน้าต่อแอปและต่อชั่วโมง พร้อมชื่อแอป</string>
+  <string name="privacy_collected_2">เวลาที่เปิดหน้าจอต่อชั่วโมง</string>
+  <string name="privacy_collected_3">จำนวนการกดรีโมตต่อชั่วโมงและต่อประเภทปุ่ม</string>
+  <string name="privacy_collected_4">เขตเวลาของทีวี</string>
+  <string name="privacy_collected_5">เหตุการณ์ความปลอดภัย: เมื่อเปิดแอป การลอง PIN ผิด และการเปลี่ยน PIN พร้อมเวลา</string>
+  <string name="privacy_never_title">ไม่เก็บรวบรวมเด็ดขาด</string>
+  <string name="privacy_never_1">ปุ่มที่กดจริง นอกเหนือจากประเภทของปุ่ม</string>
+  <string name="privacy_never_2">ข้อความที่คุณพิมพ์ รหัสผ่าน หรือคำค้นหา</string>
+  <string name="privacy_never_3">เนื้อหาบนหน้าจอ ภาพหน้าจอ หรือชื่อหน้าต่าง</string>
+  <string name="privacy_never_4">สิ่งที่คุณดูในแอป: ชื่อเรื่อง ช่อง หรือ URL</string>
+  <string name="privacy_never_5">ตำแหน่ง ไมโครโฟน กล้อง รายชื่อติดต่อ หรือบัญชี</string>
+  <string name="privacy_never_6">รหัสโฆษณาหรือข้อมูลใด ๆ สำหรับบุคคลที่สาม</string>
+  <string name="privacy_never_7">PIN ของคุณหรือตัวเลขใดที่คุณพิมพ์บนหน้าจอล็อก</string>
+  <string name="privacy_payload_title">การอัปโหลดครั้งถัดไป</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="other">นี่คือ JSON ที่การซิงก์ครั้งถัดไปจะส่งไปยังเซิร์ฟเวอร์ของคุณทุกประการ จำนวน %1$d แถว เวลาประทับจะถูกกำหนดเมื่อส่ง</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="other">เซิร์ฟเวอร์ปฏิเสธ %1$d แถวทีละแถว แถวเหล่านั้นถูกพักไว้ และจะส่งอีกครั้งเมื่อค่าเปลี่ยนเท่านั้น</item>
+  </plurals>
+  <string name="privacy_payload_empty">ไม่มีข้อมูลที่รอการอัปโหลด</string>
+  <string name="privacy_events_title">เหตุการณ์ความปลอดภัยที่รออยู่</string>
+  <string name="privacy_events_empty">ไม่มีเหตุการณ์ความปลอดภัยที่รอการอัปโหลด</string>
+  <plurals name="privacy_events_body">
+    <item quantity="other">มีเหตุการณ์ความปลอดภัยรออยู่ %1$d รายการ นี่คือสิ่งที่เซิร์ฟเวอร์จะได้รับทุกประการ:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">การตั้งค่า</string>
+  <string name="settings_interval">ช่วงเวลาซิงก์</string>
+  <string name="settings_interval_helper">ความถี่ที่ทีวีอัปโหลดข้อมูล กดเพื่อเปลี่ยน</string>
+  <string name="settings_screen_limit">ขีดจำกัดเวลาหน้าจอรายวัน</string>
+  <string name="settings_off">ปิด</string>
+  <string name="settings_theme">ธีม</string>
+  <string name="settings_theme_dark">มืด</string>
+  <string name="settings_theme_light">สว่าง</string>
+  <string name="settings_language">ภาษา</string>
+  <string name="settings_language_system">ค่าเริ่มต้นของระบบ</string>
+  <string name="settings_server">เซิร์ฟเวอร์</string>
+  <string name="settings_server_helper">การเปลี่ยนเซิร์ฟเวอร์จะยกเลิกการจับคู่ทีวีเครื่องนี้</string>
+  <string name="settings_apps">แอป</string>
+  <string name="settings_apps_helper">ยกเว้นแอปจากการติดตาม หรือตั้งขีดจำกัดรายวันต่อแอป</string>
+  <plurals name="settings_apps_value">
+    <item quantity="other">ยกเว้น %1$d แอป</item>
+  </plurals>
+  <string name="settings_unpair">ยกเลิกการจับคู่ทีวีเครื่องนี้</string>
+  <string name="settings_unpair_helper">หยุดซิงก์ ข้อมูลในเครื่องยังอยู่บนทีวี</string>
+  <string name="settings_delete">ลบข้อมูลในเครื่อง</string>
+  <string name="settings_delete_helper">ลบทุกชั่วโมงที่เก็บไว้บนทีวีเครื่องนี้ ข้อมูลที่อยู่บนเซิร์ฟเวอร์ของคุณแล้วจะยังคงอยู่</string>
+  <string name="settings_demo">โหลดสัปดาห์สาธิต</string>
+  <string name="settings_demo_helper">เฉพาะบิลด์ดีบัก: แทนที่ข้อมูลในเครื่องด้วยข้อมูลหนึ่งสัปดาห์ที่สร้างขึ้น</string>
+  <string name="settings_run">เรียกใช้</string>
+  <string name="confirm_unpair_title">ยกเลิกการจับคู่ทีวีเครื่องนี้หรือไม่</string>
+  <string name="confirm_unpair_body">ทีวีจะหยุดซิงก์และแสดงหน้าจอการจับคู่ หากต้องการจับคู่อีกครั้งคุณต้องมีรหัสใหม่จากเซิร์ฟเวอร์</string>
+  <string name="confirm_delete_title">ลบข้อมูลในเครื่องหรือไม่</string>
+  <string name="confirm_delete_body">ชั่วโมงการใช้งาน จำนวนการกดปุ่ม และชื่อแอปทั้งหมดที่เก็บไว้บนทีวีเครื่องนี้จะถูกลบ ไม่สามารถยกเลิกได้</string>
+  <string name="confirm_server_title">เปลี่ยนเซิร์ฟเวอร์หรือไม่</string>
+  <string name="confirm_server_body">ทีวีเครื่องนี้จะถูกยกเลิกการจับคู่จาก %1$s</string>
+  <string name="confirm_yes">ยืนยัน</string>
+  <string name="confirm_cancel">ยกเลิก</string>
+  <string name="apps_title">แอป</string>
+  <string name="apps_body">แอปที่ยกเว้นจะไม่ถูกบันทึกหรืออัปโหลด และชั่วโมงที่เก็บไว้บนทีวีเครื่องนี้จะถูกลบ</string>
+  <string name="apps_tracked">ติดตามอยู่</string>
+  <string name="apps_excluded">ยกเว้น</string>
+  <string name="apps_limit">ขีดจำกัด: %1$s</string>
+  <string name="apps_empty">ยังไม่พบแอป</string>
+  <string name="back">ย้อนกลับ</string>
+  <string name="settings_on">เปิด</string>
+  <string name="settings_weekend_value">ค่าสำหรับสุดสัปดาห์</string>
+  <string name="settings_bedtime">เวลาเข้านอน</string>
+  <string name="settings_bedtime_helper">การเตือนขณะที่ทีวีเปิดอยู่ภายในช่วงเวลานี้ กดเพื่อตั้งเวลาเริ่มและเวลาสิ้นสุด</string>
+  <string name="settings_bedtime_value">%1$s ถึง %2$s</string>
+  <string name="settings_reminders">การเตือน</string>
+  <string name="settings_reminders_helper">แบนเนอร์เมื่อถึง 80%% และ 100%% ของขีดจำกัด และเมื่อถึงเวลาเข้านอน ขีดจำกัดยังทำงานอยู่แม้ปิดการเตือน</string>
+  <string name="entry_minutes_helper">พิมพ์จำนวนนาทีตั้งแต่ 1 ถึง 1440 แล้วกดเครื่องหมายถูก</string>
+  <string name="entry_clock_helper">พิมพ์เวลาในรูปแบบ HHMM เช่น 2230 แล้วกดเครื่องหมายถูก</string>
+  <string name="entry_error_minutes">ป้อน 1 ถึง 1440 นาที ค่าเดิมจะคงอยู่</string>
+  <string name="entry_error_clock">ป้อนเวลาตั้งแต่ 0000 ถึง 2359 ค่าเดิมจะคงอยู่</string>
+  <string name="entry_remove">ลบ</string>
+  <string name="settings_screen_limit_weekend">ขีดจำกัดเวลาหน้าจอ สุดสัปดาห์</string>
+  <string name="settings_weekend_value_set">สุดสัปดาห์: %1$s</string>
+  <string name="entry_app_limit">ขีดจำกัดของ %1$s</string>
+  <string name="entry_app_limit_weekend">ขีดจำกัดของ %1$s สุดสัปดาห์</string>
+  <string name="entry_bedtime_start">เวลาเข้านอนเริ่ม</string>
+  <string name="entry_bedtime_end">เวลาเข้านอนสิ้นสุด</string>
+
+  <!-- About -->
+  <string name="about_title">เกี่ยวกับ</string>
+  <string name="about_version">เวอร์ชัน %1$s (%2$d)</string>
+  <string name="about_body">การวิเคราะห์การใช้งานแบบโอเพนซอร์สสำหรับ Android TV ข้อมูลของคุณจะไปยังเซิร์ฟเวอร์ที่คุณจับคู่เท่านั้น</string>
+  <string name="about_license">เผยแพร่ภายใต้สัญญาอนุญาต MIT</string>
+  <string name="about_fonts">ฟอนต์: Inter และ Inter Tight, SIL Open Font License 1.1</string>
+  <string name="storage_title">ให้ StreamTrack เก็บข้อมูลของคุณไว้ที่ไหน</string>
+  <string name="storage_body">คุณเปลี่ยนได้ภายหลังในการตั้งค่า</string>
+  <string name="storage_local">เก็บไว้บนทีวีเครื่องนี้เท่านั้น</string>
+  <string name="storage_local_body">ข้อมูลการใช้งานอยู่บนทีวีเครื่องนี้และไม่มีการส่งออกไป ข้อมูลที่เก่ากว่า 365 วันจะถูกลบ คุณเชื่อมต่อเซิร์ฟเวอร์ภายหลังได้</string>
+  <string name="storage_server">ส่งไปยังเซิร์ฟเวอร์ของฉัน</string>
+  <string name="storage_server_body">ทีวีจะอัปโหลดยอดรวมรายชั่วโมงไปยังเซิร์ฟเวอร์ที่คุณตั้งไว้ ขั้นต่อไปคุณจะจับคู่ทีวีกับเซิร์ฟเวอร์นั้น</string>
+  <string name="settings_connect">เชื่อมต่อกับเซิร์ฟเวอร์</string>
+  <string name="settings_connect_helper">อัปโหลดข้อมูลของทีวีเครื่องนี้ไปยังเซิร์ฟเวอร์ที่คุณตั้งไว้ แล้วจับคู่ทีวีกับเซิร์ฟเวอร์นั้น</string>
+</resources>

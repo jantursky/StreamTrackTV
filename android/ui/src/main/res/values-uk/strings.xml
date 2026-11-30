@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Сьогодні</string>
+  <string name="nav_history">Історія</string>
+  <string name="nav_setup">Налаштування</string>
+  <string name="nav_privacy">Приватність</string>
+  <string name="nav_settings">Параметри</string>
+  <string name="nav_about">Про застосунок</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Підключіться до сервера</string>
+  <string name="pair_server_body">Введіть адресу вашого вебзастосунку StreamTrack TV, наприклад stats.example.com. Натисніть центральну кнопку на полі, щоб відкрити клавіатуру.</string>
+  <string name="pair_server_label">Адреса сервера</string>
+  <string name="pair_server_invalid">Це не схоже на адресу сервера.</string>
+  <string name="pair_server_invalid_https">Використайте адресу з https://.</string>
+  <string name="pair_continue">Продовжити</string>
+  <string name="pair_code_title">Зв\'яжіть цей телевізор</string>
+  <string name="pair_code_body">Скануйте код телефоном або відкрийте %1$s і введіть цей код:</string>
+  <string name="pair_code_expires">Код діє ще %1$s. Новий з\'явиться автоматично.</string>
+  <string name="pair_code_waiting">Очікуємо підтвердження…</string>
+  <string name="pair_requesting">Запит коду на сервері…</string>
+  <string name="pair_qr_description">QR-код, що відкриває сторінку зв\'язування для коду %1$s</string>
+  <string name="pair_change_server">Змінити сервер</string>
+  <string name="pair_retry">Спробувати ще раз</string>
+  <string name="pair_failed_network">Сервер недоступний. Перевірте адресу та мережу телевізора.</string>
+  <string name="pair_failed_rate_limited">Сервер просить сповільнитися. Спробуйте за хвилину.</string>
+  <string name="pair_failed_server">На сервері сталася помилка. Спробуйте пізніше.</string>
+  <string name="pair_failed_expired">Протягом години ніхто не підтвердив код, тому телевізор перестав запитувати нові. Почніть знову, коли будете готові.</string>
+  <string name="pair_failed_rejected">Сервер відхилив запит. Це сервер StreamTrack TV?</string>
+
+  <!-- Today -->
+  <string name="today_title">Сьогодні</string>
+  <string name="today_screen_time">Час перед екраном</string>
+  <string name="today_key_presses">Натискання на пульті</string>
+  <string name="today_sync">Синхронізація</string>
+  <string name="today_top_apps">Найпопулярніші застосунки</string>
+  <string name="today_no_apps">Сьогодні ще немає записаного часу в застосунках.</string>
+  <string name="today_by_hour">Активні години</string>
+  <string name="today_no_windows">Активних годин ще немає.</string>
+  <string name="today_windows">Активно: %1$s</string>
+  <string name="today_goals">Денні ліміти</string>
+  <string name="today_no_goals">Лімітів немає. Додайте їх у параметрах.</string>
+  <string name="today_insights">Цей тиждень</string>
+  <string name="today_no_insights">Цього тижня немає довгих сеансів і залишеного ввімкненим телевізора.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s, %2$d година поспіль, %3$s</item>
+    <item quantity="few">%1$s, %2$d години поспіль, %3$s</item>
+    <item quantity="many">%1$s, %2$d годин поспіль, %3$s</item>
+    <item quantity="other">%1$s, %2$d години поспіль, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Екран увімкнений без користування пультом %1$d годину, %2$s</item>
+    <item quantity="few">Екран увімкнений без користування пультом %1$d години, %2$s</item>
+    <item quantity="many">Екран увімкнений без користування пультом %1$d годин, %2$s</item>
+    <item quantity="other">Екран увімкнений без користування пультом %1$d години, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Налаштування не завершено: залишився %1$d крок. Відкрийте налаштування.</item>
+    <item quantity="few">Налаштування не завершено: залишилися %1$d кроки. Відкрийте налаштування.</item>
+    <item quantity="many">Налаштування не завершено: залишилося %1$d кроків. Відкрийте налаштування.</item>
+    <item quantity="other">Налаштування не завершено: залишилося %1$d кроку. Відкрийте налаштування.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d відсоток</item>
+    <item quantity="few">%1$d відсотки</item>
+    <item quantity="many">%1$d відсотків</item>
+    <item quantity="other">%1$d відсотка</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Екран увімкнений %1$s, активний %2$s</string>
+  <string name="a11y_hourly_none">Екран увімкнений %1$s, активних годин немає</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Історія</string>
+  <string name="history_range_day">День</string>
+  <string name="history_range_week">7 днів</string>
+  <string name="history_range_month">30 днів</string>
+  <string name="history_previous">Попередній день</string>
+  <string name="history_next">Наступний день</string>
+  <string name="history_today">Сьогодні</string>
+  <string name="history_foreground">Час у застосунках</string>
+  <string name="history_by_hour">За годинами</string>
+  <string name="history_by_day">За днями</string>
+  <string name="history_legend">Екран увімкнений · час у застосунках</string>
+  <string name="history_apps">Застосунки</string>
+  <string name="history_filter_hint">Виберіть застосунок, щоб побачити лише його час.</string>
+  <string name="history_filtered">Показано лише %1$s</string>
+  <string name="history_clear_filter">Показати всі застосунки</string>
+  <string name="history_keys">Натискання на пульті за клавішами</string>
+  <string name="history_no_keys">У цьому проміжку немає натискань на пульті.</string>
+  <string name="history_empty">У цьому проміжку нічого не записано. Перейдіть на інший день.</string>
+  <string name="history_yesterday">Вчора</string>
+  <string name="history_this_week">Цей тиждень</string>
+  <string name="history_last_week">Минулий тиждень</string>
+  <string name="history_this_month">Цей місяць</string>
+  <string name="history_last_month">Минулий місяць</string>
+  <string name="history_previous_week">Попередній тиждень</string>
+  <string name="history_next_week">Наступний тиждень</string>
+  <string name="history_previous_month">Попередній місяць</string>
+  <string name="history_next_month">Наступний місяць</string>
+  <string name="history_compare_title">Порівняно з попереднім періодом</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Головне</string>
+  <string name="history_daily_average">Середнє за день</string>
+  <string name="history_busiest_day">Найактивніший день</string>
+  <string name="history_peak_hour">Пікова година</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Дні</string>
+  <string name="history_days_hint">Виберіть день, щоб відкрити його.</string>
+  <string name="history_day_row">%1$s: екран %2$s, застосунки %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Введіть PIN-код</string>
+  <string name="pin_lock_hint">StreamTrack TV заблоковано.</string>
+  <string name="pin_wrong">Неправильний PIN-код. Спробуйте ще раз.</string>
+  <string name="pin_wait">Забагато спроб. Спробуйте знову через %1$s.</string>
+  <string name="pin_too_short">Використайте від 4 до 8 цифр.</string>
+  <string name="pin_mismatch">Два PIN-коди не збігаються. Почніть знову.</string>
+  <string name="pin_forgot">Забули PIN-код</string>
+  <string name="pin_flow_current">Введіть поточний PIN-код</string>
+  <string name="pin_flow_new">Виберіть новий PIN-код</string>
+  <string name="pin_flow_repeat">Введіть новий PIN-код ще раз</string>
+  <string name="pin_flow_hint">Від 4 до 8 цифр. Користуйтеся екранною клавіатурою або цифровими клавішами пульта.</string>
+  <string name="pin_reset_title">Скиньте PIN-код</string>
+  <string name="pin_reset_requesting">Запит коду на сервері…</string>
+  <string name="pin_reset_body">Скануйте код телефоном або відкрийте сторінку скидання на вашому сайті StreamTrack TV і введіть код. Увійдіть в обліковий запис, з яким зв\'язано цей телевізор.</string>
+  <string name="pin_reset_waiting">Очікуємо підтвердження…</string>
+  <string name="pin_reset_qr_description">QR-код, що відкриває сторінку скидання PIN-коду для коду %1$s</string>
+  <string name="pin_reset_failed_unpaired">Цей телевізор не зв\'язано, або сервер його більше не знає, тому він не може запросити скидання. Очищення даних застосунку в системних параметрах телевізора прибирає PIN-код.</string>
+  <string name="pin_reset_failed_network">Сервер недоступний. Перевірте з\'єднання й спробуйте ще раз. PIN-код не змінено.</string>
+  <string name="pin_reset_failed_rate_limited">Сервер просить сповільнитися. Спробуйте за кілька хвилин.</string>
+  <string name="pin_reset_failed_server">На сервері сталася помилка. Спробуйте пізніше.</string>
+  <string name="pin_reset_failed_expired">Код закінчився, поки його ніхто не підтвердив. PIN-код не змінено.</string>
+  <string name="settings_pin">PIN-код</string>
+  <string name="settings_pin_helper">Запитувати PIN-код, коли застосунок відкривається або повертається.</string>
+  <string name="settings_pin_on">Увімкнено</string>
+  <string name="settings_pin_change">Змінити PIN-код</string>
+  <string name="settings_pin_turn_off">Вимкнути PIN-код</string>
+  <string name="goal_screen_time">Час перед екраном</string>
+  <string name="goal_progress">%1$s з %2$s</string>
+  <string name="goal_on_track">У межах норми</string>
+  <string name="goal_near_limit">Близько до ліміту</string>
+  <string name="goal_exceeded">Ліміт перевищено</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Вибір</string>
+  <string name="key_class_back">Назад</string>
+  <string name="key_class_home">Головна</string>
+  <string name="key_class_media">Медіа</string>
+  <string name="key_class_volume">Гучність</string>
+  <string name="key_class_other">Інше</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Остання синхронізація: %1$s</string>
+  <string name="sync_last_failed">Остання спроба %1$s не вдалася: %2$s</string>
+  <string name="sync_never">Ще не синхронізовано</string>
+  <string name="sync_next">Наступна синхронізація: %1$s</string>
+  <string name="sync_next_unknown">Наступна синхронізація: очікуємо мережу</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d рядок очікує надсилання</item>
+    <item quantity="few">%1$d рядки очікують надсилання</item>
+    <item quantity="many">%1$d рядків очікують надсилання</item>
+    <item quantity="other">%1$d рядка очікують надсилання</item>
+  </plurals>
+  <string name="sync_now">Синхронізувати зараз</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Налаштування</string>
+  <string name="setup_body">StreamTrack TV потрібні три дозволи. Кожен відкриває власний екран параметрів телевізора; після завершення поверніться сюди.</string>
+  <string name="setup_usage_title">Доступ до статистики використання</string>
+  <string name="setup_usage_body">Дозволяє застосунку читати, як довго кожен застосунок працює на передньому плані і коли екран увімкнений.</string>
+  <string name="setup_accessibility_title">Лічильник пульта</string>
+  <string name="setup_accessibility_body">Служба спеціальних можливостей, що рахує натискання на пульті за класами. Вона не бачить екран і не читає, що ви вводите.</string>
+  <string name="setup_battery_title">Оптимізація батареї</string>
+  <string name="setup_battery_body">Підтримує щогодинну синхронізацію, поки телевізор у режимі очікування.</string>
+  <string name="setup_done">Готово</string>
+  <string name="setup_needed">Потрібно</string>
+  <string name="setup_open">Відкрити параметри</string>
+  <string name="setup_manual">У цьому телевізорі немає для цього екрана параметрів. Виконайте наведену нижче команду на комп\'ютері з adb, а потім поверніться:</string>
+  <string name="setup_qr_hint">Скануйте код телефоном, щоб скопіювати команду, і вставте її в термінал.</string>
+  <string name="setup_qr_description">QR-код із командою adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Приватність</string>
+  <string name="privacy_collected_title">Що збирається</string>
+  <string name="privacy_collected_1">Час на передньому плані за застосунком і годиною, з назвою застосунку</string>
+  <string name="privacy_collected_2">Час увімкненого екрана за годиною</string>
+  <string name="privacy_collected_3">Кількість натискань на пульті за годиною та класом клавіші</string>
+  <string name="privacy_collected_4">Часовий пояс телевізора</string>
+  <string name="privacy_collected_5">Події безпеки: відкриття застосунку, неправильні спроби PIN-коду та його зміни, з часом події</string>
+  <string name="privacy_never_title">Ніколи не збирається</string>
+  <string name="privacy_never_1">Яку саме клавішу натиснуто, крім її класу</string>
+  <string name="privacy_never_2">Текст, який ви вводите, паролі чи пошукові запити</string>
+  <string name="privacy_never_3">Вміст екрана, знімки екрана чи заголовки вікон</string>
+  <string name="privacy_never_4">Що ви дивитеся всередині застосунку: назви, канали чи URL</string>
+  <string name="privacy_never_5">Місцезнаходження, мікрофон, камера, контакти чи облікові записи</string>
+  <string name="privacy_never_6">Рекламні ідентифікатори чи будь-які дані для третіх сторін</string>
+  <string name="privacy_never_7">Ваш PIN-код чи будь-яка цифра, введена на екрані блокування</string>
+  <string name="privacy_payload_title">Наступне надсилання</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Це точний JSON, який наступна синхронізація надішле на ваш сервер, %1$d рядок. Позначка часу ставиться під час надсилання.</item>
+    <item quantity="few">Це точний JSON, який наступна синхронізація надішле на ваш сервер, %1$d рядки. Позначка часу ставиться під час надсилання.</item>
+    <item quantity="many">Це точний JSON, який наступна синхронізація надішле на ваш сервер, %1$d рядків. Позначка часу ставиться під час надсилання.</item>
+    <item quantity="other">Це точний JSON, який наступна синхронізація надішле на ваш сервер, %1$d рядка. Позначка часу ставиться під час надсилання.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Сервер окремо відхилив %1$d рядок. Його відкладено, і він надсилається знову, лише якщо його значення зміниться.</item>
+    <item quantity="few">Сервер по одному відхилив %1$d рядки. Їх відкладено, і вони надсилаються знову, лише якщо їхні значення зміняться.</item>
+    <item quantity="many">Сервер по одному відхилив %1$d рядків. Їх відкладено, і вони надсилаються знову, лише якщо їхні значення зміняться.</item>
+    <item quantity="other">Сервер по одному відхилив %1$d рядка. Їх відкладено, і вони надсилаються знову, лише якщо їхні значення зміняться.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Нічого не очікує надсилання.</string>
+  <string name="privacy_events_title">Події безпеки в черзі</string>
+  <string name="privacy_events_empty">Немає подій безпеки, що очікують надсилання.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d подія безпеки очікує надсилання. Сервер отримає саме це:</item>
+    <item quantity="few">%1$d події безпеки очікують надсилання. Сервер отримає саме це:</item>
+    <item quantity="many">%1$d подій безпеки очікують надсилання. Сервер отримає саме це:</item>
+    <item quantity="other">%1$d події безпеки очікують надсилання. Сервер отримає саме це:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Параметри</string>
+  <string name="settings_interval">Інтервал синхронізації</string>
+  <string name="settings_interval_helper">Як часто телевізор надсилає дані. Натисніть, щоб змінити.</string>
+  <string name="settings_screen_limit">Денний ліміт часу перед екраном</string>
+  <string name="settings_off">Вимкнено</string>
+  <string name="settings_theme">Тема</string>
+  <string name="settings_theme_dark">Темна</string>
+  <string name="settings_theme_light">Світла</string>
+  <string name="settings_language">Мова</string>
+  <string name="settings_language_system">Як у системі</string>
+  <string name="settings_server">Сервер</string>
+  <string name="settings_server_helper">Зміна сервера скасовує зв\'язування цього телевізора.</string>
+  <string name="settings_apps">Застосунки</string>
+  <string name="settings_apps_helper">Виключайте застосунки з обліку або встановлюйте денний ліміт для кожного.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d виключено</item>
+    <item quantity="few">%1$d виключено</item>
+    <item quantity="many">%1$d виключено</item>
+    <item quantity="other">%1$d виключено</item>
+  </plurals>
+  <string name="settings_unpair">Скасувати зв\'язування телевізора</string>
+  <string name="settings_unpair_helper">Зупиняє синхронізацію. Локальні дані залишаються на телевізорі.</string>
+  <string name="settings_delete">Видалити локальні дані</string>
+  <string name="settings_delete_helper">Видаляє всі години, збережені на цьому телевізорі. Дані, що вже є на вашому сервері, там залишаються.</string>
+  <string name="settings_demo">Завантажити демотиждень</string>
+  <string name="settings_demo_helper">Лише для збірок для налагодження: замінює локальні дані згенерованим тижнем.</string>
+  <string name="settings_run">Запустити</string>
+  <string name="confirm_unpair_title">Скасувати зв\'язування телевізора?</string>
+  <string name="confirm_unpair_body">Телевізор припинить синхронізацію й покаже екран зв\'язування. Щоб зв\'язати його знову, потрібен новий код від вашого сервера.</string>
+  <string name="confirm_delete_title">Видалити локальні дані?</string>
+  <string name="confirm_delete_body">Усі години використання, кількість натискань і назви застосунків, збережені на цьому телевізорі, буде видалено. Цю дію не можна скасувати.</string>
+  <string name="confirm_server_title">Змінити сервер?</string>
+  <string name="confirm_server_body">Зв\'язування цього телевізора з %1$s буде скасовано.</string>
+  <string name="confirm_yes">Підтвердити</string>
+  <string name="confirm_cancel">Скасувати</string>
+  <string name="apps_title">Застосунки</string>
+  <string name="apps_body">Виключені застосунки ніколи не записуються й не надсилаються, а їхні години, збережені на цьому телевізорі, видаляються.</string>
+  <string name="apps_tracked">В обліку</string>
+  <string name="apps_excluded">Виключені</string>
+  <string name="apps_limit">Ліміт: %1$s</string>
+  <string name="apps_empty">Застосунків ще не виявлено.</string>
+  <string name="back">Назад</string>
+  <string name="settings_on">Увімкнено</string>
+  <string name="settings_weekend_value">Значення для вихідних</string>
+  <string name="settings_bedtime">Час сну</string>
+  <string name="settings_bedtime_helper">Нагадування, поки телевізор увімкнений у цьому проміжку. Натисніть, щоб задати початок і кінець.</string>
+  <string name="settings_bedtime_value">%1$s - %2$s</string>
+  <string name="settings_reminders">Нагадування</string>
+  <string name="settings_reminders_helper">Банер на 80%% і 100%% ліміту та в час сну. Коли нагадування вимкнено, ліміти діють.</string>
+  <string name="entry_minutes_helper">Введіть хвилини від 1 до 1440, потім натисніть позначку підтвердження.</string>
+  <string name="entry_clock_helper">Введіть час як ГГХХ, наприклад 2230, потім натисніть позначку підтвердження.</string>
+  <string name="entry_error_minutes">Введіть від 1 до 1440 хвилин. Старе значення залишається.</string>
+  <string name="entry_error_clock">Введіть час від 0000 до 2359. Старе значення залишається.</string>
+  <string name="entry_remove">Прибрати</string>
+  <string name="settings_screen_limit_weekend">Ліміт часу перед екраном, вихідні</string>
+  <string name="settings_weekend_value_set">Вихідні: %1$s</string>
+  <string name="entry_app_limit">Ліміт для %1$s</string>
+  <string name="entry_app_limit_weekend">Ліміт для %1$s, вихідні</string>
+  <string name="entry_bedtime_start">Початок часу сну</string>
+  <string name="entry_bedtime_end">Кінець часу сну</string>
+
+  <!-- About -->
+  <string name="about_title">Про застосунок</string>
+  <string name="about_version">Версія %1$s (%2$d)</string>
+  <string name="about_body">Аналітика використання Android TV з відкритим кодом. Ваші дані надходять лише на сервер, з яким ви зв\'язали телевізор.</string>
+  <string name="about_license">Поширюється за ліцензією MIT.</string>
+  <string name="about_fonts">Шрифти: Inter та Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Де StreamTrack має зберігати ваші дані?</string>
+  <string name="storage_body">Це можна змінити пізніше в параметрах.</string>
+  <string name="storage_local">Зберігати лише на цьому телевізорі</string>
+  <string name="storage_local_body">Дані про використання залишаються на цьому телевізорі, нічого не надсилається. Дані старші за 365 днів видаляються. Сервер можна підключити пізніше.</string>
+  <string name="storage_server">Надсилати на мій сервер</string>
+  <string name="storage_server_body">Телевізор надсилає погодинні підсумки на сервер, який ви налаштували. Далі ви зв\'язуєте з ним телевізор.</string>
+  <string name="settings_connect">Підключитися до сервера</string>
+  <string name="settings_connect_helper">Надсилайте дані цього телевізора на налаштований вами сервер, а потім зв\'яжіть телевізор із ним.</string>
+</resources>

@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Dnes</string>
+  <string name="nav_history">História</string>
+  <string name="nav_setup">Nastavenie</string>
+  <string name="nav_privacy">Súkromie</string>
+  <string name="nav_settings">Nastavenia</string>
+  <string name="nav_about">O aplikácii</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Pripojenie k serveru</string>
+  <string name="pair_server_body">Zadajte adresu webovej aplikácie StreamTrack TV, napríklad stats.example.com. Stlačením stredového tlačidla na poli otvoríte klávesnicu.</string>
+  <string name="pair_server_label">Adresa servera</string>
+  <string name="pair_server_invalid">Toto nie je platná adresa servera.</string>
+  <string name="pair_server_invalid_https">Použite adresu https://.</string>
+  <string name="pair_continue">Pokračovať</string>
+  <string name="pair_code_title">Spárovanie tohto televízora</string>
+  <string name="pair_code_body">Naskenujte kód telefónom alebo otvorte %1$s a zadajte tento kód:</string>
+  <string name="pair_code_expires">Kód vyprší o %1$s. Nový sa zobrazí automaticky.</string>
+  <string name="pair_code_waiting">Čaká sa na potvrdenie…</string>
+  <string name="pair_requesting">Žiada sa kód zo servera…</string>
+  <string name="pair_qr_description">QR kód, ktorý otvorí stránku párovania pre kód %1$s</string>
+  <string name="pair_change_server">Zmeniť server</string>
+  <string name="pair_retry">Skúsiť znova</string>
+  <string name="pair_failed_network">Server nie je dostupný. Skontrolujte adresu a sieť televízora.</string>
+  <string name="pair_failed_rate_limited">Server žiada o spomalenie. Skúste to znova o minútu.</string>
+  <string name="pair_failed_server">Na serveri nastala chyba. Skúste to neskôr.</string>
+  <string name="pair_failed_expired">Hodinu nikto nepotvrdil kód, preto televízor prestal žiadať nové. Začnite znova, keď budete pripravení.</string>
+  <string name="pair_failed_rejected">Server žiadosť odmietol. Je to server StreamTrack TV?</string>
+
+  <!-- Today -->
+  <string name="today_title">Dnes</string>
+  <string name="today_screen_time">Čas pri obrazovke</string>
+  <string name="today_key_presses">Stlačenia ovládača</string>
+  <string name="today_sync">Synchronizácia</string>
+  <string name="today_top_apps">Najpoužívanejšie aplikácie</string>
+  <string name="today_no_apps">Dnes zatiaľ nie je zaznamenaný žiadny čas v aplikáciách.</string>
+  <string name="today_by_hour">Aktívne hodiny</string>
+  <string name="today_no_windows">Zatiaľ žiadne aktívne hodiny.</string>
+  <string name="today_windows">Aktívne: %1$s</string>
+  <string name="today_goals">Denné limity</string>
+  <string name="today_no_goals">Žiadne limity nie sú nastavené. Pridajte ich v Nastaveniach.</string>
+  <string name="today_insights">Tento týždeň</string>
+  <string name="today_no_insights">Tento týždeň žiadne dlhé relácie ani zabudnutý zapnutý televízor.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s %2$d hodinu v kuse, %3$s</item>
+    <item quantity="few">%1$s %2$d hodiny v kuse, %3$s</item>
+    <item quantity="other">%1$s %2$d hodín v kuse, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Obrazovka zapnutá bez použitia ovládača %1$d hodinu, %2$s</item>
+    <item quantity="few">Obrazovka zapnutá bez použitia ovládača %1$d hodiny, %2$s</item>
+    <item quantity="other">Obrazovka zapnutá bez použitia ovládača %1$d hodín, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Nastavenie nie je dokončené: otvorený je ešte %1$d krok. Otvorte Nastavenie.</item>
+    <item quantity="few">Nastavenie nie je dokončené: otvorené sú ešte %1$d kroky. Otvorte Nastavenie.</item>
+    <item quantity="other">Nastavenie nie je dokončené: otvorených je ešte %1$d krokov. Otvorte Nastavenie.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d percento</item>
+    <item quantity="few">%1$d percentá</item>
+    <item quantity="other">%1$d percent</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Obrazovka zapnutá %1$s, aktívne %2$s</string>
+  <string name="a11y_hourly_none">Obrazovka zapnutá %1$s, žiadne aktívne hodiny</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">História</string>
+  <string name="history_range_day">Deň</string>
+  <string name="history_range_week">7 dní</string>
+  <string name="history_range_month">30 dní</string>
+  <string name="history_previous">Predchádzajúci deň</string>
+  <string name="history_next">Nasledujúci deň</string>
+  <string name="history_today">Dnes</string>
+  <string name="history_foreground">Čas v aplikáciách</string>
+  <string name="history_by_hour">Podľa hodín</string>
+  <string name="history_by_day">Podľa dní</string>
+  <string name="history_legend">Obrazovka zapnutá · čas v aplikáciách</string>
+  <string name="history_apps">Aplikácie</string>
+  <string name="history_filter_hint">Vyberte aplikáciu, aby sa zobrazil len jej čas.</string>
+  <string name="history_filtered">Zobrazuje sa len %1$s</string>
+  <string name="history_clear_filter">Zobraziť všetky aplikácie</string>
+  <string name="history_keys">Stlačenia ovládača podľa tlačidla</string>
+  <string name="history_no_keys">V tomto období žiadne stlačenia ovládača.</string>
+  <string name="history_empty">V tomto období nič nebolo zaznamenané. Prejdite na iný deň.</string>
+  <string name="history_yesterday">Včera</string>
+  <string name="history_this_week">Tento týždeň</string>
+  <string name="history_last_week">Minulý týždeň</string>
+  <string name="history_this_month">Tento mesiac</string>
+  <string name="history_last_month">Minulý mesiac</string>
+  <string name="history_previous_week">Predchádzajúci týždeň</string>
+  <string name="history_next_week">Nasledujúci týždeň</string>
+  <string name="history_previous_month">Predchádzajúci mesiac</string>
+  <string name="history_next_month">Nasledujúci mesiac</string>
+  <string name="history_compare_title">Porovnanie s predchádzajúcim obdobím</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Prehľad</string>
+  <string name="history_daily_average">Denný priemer</string>
+  <string name="history_busiest_day">Najrušnejší deň</string>
+  <string name="history_peak_hour">Najvyťaženejšia hodina</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Dni</string>
+  <string name="history_days_hint">Vyberte deň, aby sa otvoril.</string>
+  <string name="history_day_row">%1$s: obrazovka %2$s, aplikácie %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Zadajte PIN</string>
+  <string name="pin_lock_hint">StreamTrack TV je zamknutý.</string>
+  <string name="pin_wrong">Nesprávny PIN. Skúste to znova.</string>
+  <string name="pin_wait">Príliš veľa pokusov. Skúste to znova o %1$s.</string>
+  <string name="pin_too_short">Použite 4 až 8 číslic.</string>
+  <string name="pin_mismatch">Oba PIN kódy sa líšia. Začnite znova.</string>
+  <string name="pin_forgot">Zabudnutý PIN</string>
+  <string name="pin_flow_current">Zadajte aktuálny PIN</string>
+  <string name="pin_flow_new">Zvoľte nový PIN</string>
+  <string name="pin_flow_repeat">Zadajte nový PIN ešte raz</string>
+  <string name="pin_flow_hint">4 až 8 číslic. Použite klávesnicu alebo číselné tlačidlá na ovládači.</string>
+  <string name="pin_reset_title">Obnovenie PIN</string>
+  <string name="pin_reset_requesting">Žiada sa kód zo servera…</string>
+  <string name="pin_reset_body">Naskenujte kód telefónom alebo otvorte stránku obnovenia na svojom webe StreamTrack TV a zadajte kód. Prihláste sa účtom, s ktorým je tento televízor spárovaný.</string>
+  <string name="pin_reset_waiting">Čaká sa na potvrdenie…</string>
+  <string name="pin_reset_qr_description">QR kód, ktorý otvorí stránku obnovenia PIN pre kód %1$s</string>
+  <string name="pin_reset_failed_unpaired">Tento televízor nie je spárovaný alebo ho server už nepozná, preto nemôže požiadať o obnovenie. PIN odstránite vymazaním údajov aplikácie v systémových nastaveniach televízora.</string>
+  <string name="pin_reset_failed_network">Server nie je dostupný. Skontrolujte pripojenie a skúste to znova. PIN zostal nezmenený.</string>
+  <string name="pin_reset_failed_rate_limited">Server žiada o spomalenie. Skúste to znova o niekoľko minút.</string>
+  <string name="pin_reset_failed_server">Na serveri nastala chyba. Skúste to neskôr.</string>
+  <string name="pin_reset_failed_expired">Kód vypršal skôr, než ho niekto potvrdil. PIN zostal nezmenený.</string>
+  <string name="settings_pin">Zámok PIN</string>
+  <string name="settings_pin_helper">Pýtať PIN pri otvorení aplikácie alebo pri návrate do nej.</string>
+  <string name="settings_pin_on">Zapnuté</string>
+  <string name="settings_pin_change">Zmeniť PIN</string>
+  <string name="settings_pin_turn_off">Vypnúť PIN</string>
+  <string name="goal_screen_time">Čas pri obrazovke</string>
+  <string name="goal_progress">%1$s z %2$s</string>
+  <string name="goal_on_track">V norme</string>
+  <string name="goal_near_limit">Blízko limitu</string>
+  <string name="goal_exceeded">Nad limitom</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Výber</string>
+  <string name="key_class_back">Späť</string>
+  <string name="key_class_home">Domov</string>
+  <string name="key_class_media">Médiá</string>
+  <string name="key_class_volume">Hlasitosť</string>
+  <string name="key_class_other">Iné</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Posledná synchronizácia: %1$s</string>
+  <string name="sync_last_failed">Posledný pokus %1$s zlyhal: %2$s</string>
+  <string name="sync_never">Zatiaľ nesynchronizované</string>
+  <string name="sync_next">Ďalšia synchronizácia: %1$s</string>
+  <string name="sync_next_unknown">Ďalšia synchronizácia: čaká sa na sieť</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d riadok čaká na odoslanie</item>
+    <item quantity="few">%1$d riadky čakajú na odoslanie</item>
+    <item quantity="other">%1$d riadkov čaká na odoslanie</item>
+  </plurals>
+  <string name="sync_now">Synchronizovať teraz</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Nastavenie</string>
+  <string name="setup_body">StreamTrack TV potrebuje tri povolenia. Každé otvorí vlastnú obrazovku nastavení televízora; po dokončení sa vráťte sem.</string>
+  <string name="setup_usage_title">Prístup k využitiu</string>
+  <string name="setup_usage_body">Umožní aplikácii čítať, ako dlho je každá aplikácia v popredí a kedy je obrazovka zapnutá.</string>
+  <string name="setup_accessibility_title">Počítadlo ovládača</string>
+  <string name="setup_accessibility_body">Služba dostupnosti, ktorá počíta stlačenia ovládača podľa triedy. Nevidí obrazovku ani to, čo píšete.</string>
+  <string name="setup_battery_title">Optimalizácia batérie</string>
+  <string name="setup_battery_body">Udrží hodinovú synchronizáciu v chode, kým je televízor v pohotovostnom režime.</string>
+  <string name="setup_done">Hotovo</string>
+  <string name="setup_needed">Potrebné</string>
+  <string name="setup_open">Otvoriť nastavenia</string>
+  <string name="setup_manual">Tento televízor na to nemá obrazovku nastavení. Spustite nižšie uvedený príkaz z počítača s adb a potom sa vráťte:</string>
+  <string name="setup_qr_hint">Naskenujte kód telefónom, skopírujte príkaz a vložte ho do terminálu.</string>
+  <string name="setup_qr_description">QR kód s príkazom adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Súkromie</string>
+  <string name="privacy_collected_title">Čo sa zbiera</string>
+  <string name="privacy_collected_1">Čas v popredí podľa aplikácie a hodiny, s názvom aplikácie</string>
+  <string name="privacy_collected_2">Čas so zapnutou obrazovkou za hodinu</string>
+  <string name="privacy_collected_3">Počet stlačení ovládača za hodinu a triedu tlačidla</string>
+  <string name="privacy_collected_4">Časové pásmo televízora</string>
+  <string name="privacy_collected_5">Bezpečnostné udalosti: otvorenie aplikácie, nesprávne pokusy o PIN a zmeny PIN, s časom</string>
+  <string name="privacy_never_title">Nikdy sa nezbiera</string>
+  <string name="privacy_never_1">Ktoré tlačidlo bolo stlačené, nad rámec jeho triedy</string>
+  <string name="privacy_never_2">Text, ktorý píšete, heslá alebo vyhľadávané výrazy</string>
+  <string name="privacy_never_3">Obsah obrazovky, snímky obrazovky alebo názvy okien</string>
+  <string name="privacy_never_4">Čo pozeráte v aplikácii: tituly, kanály alebo adresy URL</string>
+  <string name="privacy_never_5">Poloha, mikrofón, kamera, kontakty alebo účty</string>
+  <string name="privacy_never_6">Reklamné ID ani údaje pre tretie strany</string>
+  <string name="privacy_never_7">Váš PIN ani žiadna číslica zadaná na zamknutej obrazovke</string>
+  <string name="privacy_payload_title">Ďalšie odoslanie</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Toto je presný JSON, ktorý ďalšia synchronizácia pošle na váš server, %1$d riadok. Časová pečiatka sa nastaví pri odoslaní.</item>
+    <item quantity="few">Toto je presný JSON, ktorý ďalšia synchronizácia pošle na váš server, %1$d riadky. Časová pečiatka sa nastaví pri odoslaní.</item>
+    <item quantity="other">Toto je presný JSON, ktorý ďalšia synchronizácia pošle na váš server, %1$d riadkov. Časová pečiatka sa nastaví pri odoslaní.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Server samostatne odmietol %1$d riadok. Bol odložený a pošle sa znova, len ak sa zmení jeho hodnota.</item>
+    <item quantity="few">Server po jednom odmietol %1$d riadky. Boli odložené a pošlú sa znova, len ak sa zmenia ich hodnoty.</item>
+    <item quantity="other">Server po jednom odmietol %1$d riadkov. Boli odložené a pošlú sa znova, len ak sa zmenia ich hodnoty.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Nič nečaká na odoslanie.</string>
+  <string name="privacy_events_title">Čakajúce bezpečnostné udalosti</string>
+  <string name="privacy_events_empty">Žiadne bezpečnostné udalosti nečakajú na odoslanie.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">Čaká %1$d bezpečnostná udalosť. Presne toto server dostane:</item>
+    <item quantity="few">Čakajú %1$d bezpečnostné udalosti. Presne toto server dostane:</item>
+    <item quantity="other">Čaká %1$d bezpečnostných udalostí. Presne toto server dostane:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Nastavenia</string>
+  <string name="settings_interval">Interval synchronizácie</string>
+  <string name="settings_interval_helper">Ako často televízor odosiela údaje. Stlačením zmeníte.</string>
+  <string name="settings_screen_limit">Denný limit času pri obrazovke</string>
+  <string name="settings_off">Vypnuté</string>
+  <string name="settings_theme">Motív</string>
+  <string name="settings_theme_dark">Tmavý</string>
+  <string name="settings_theme_light">Svetlý</string>
+  <string name="settings_language">Jazyk</string>
+  <string name="settings_language_system">Predvolené systémom</string>
+  <string name="settings_server">Server</string>
+  <string name="settings_server_helper">Zmena servera zruší spárovanie tohto televízora.</string>
+  <string name="settings_apps">Aplikácie</string>
+  <string name="settings_apps_helper">Vylúčte aplikácie zo sledovania alebo nastavte denný limit pre aplikáciu.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d vylúčená</item>
+    <item quantity="few">%1$d vylúčené</item>
+    <item quantity="other">%1$d vylúčených</item>
+  </plurals>
+  <string name="settings_unpair">Zrušiť spárovanie televízora</string>
+  <string name="settings_unpair_helper">Zastaví synchronizáciu. Lokálne údaje zostanú v televízore.</string>
+  <string name="settings_delete">Vymazať lokálne údaje</string>
+  <string name="settings_delete_helper">Odstráni všetky hodiny uložené v tomto televízore. Údaje už odoslané na server tam zostanú.</string>
+  <string name="settings_demo">Načítať ukážkový týždeň</string>
+  <string name="settings_demo_helper">Len ladiace zostavenia: nahradí lokálne údaje vygenerovaným týždňom.</string>
+  <string name="settings_run">Spustiť</string>
+  <string name="confirm_unpair_title">Zrušiť spárovanie televízora?</string>
+  <string name="confirm_unpair_body">Televízor prestane synchronizovať a zobrazí obrazovku párovania. Na nové spárovanie potrebujete nový kód zo svojho servera.</string>
+  <string name="confirm_delete_title">Vymazať lokálne údaje?</string>
+  <string name="confirm_delete_body">Všetky hodiny využitia, počty stlačení a názvy aplikácií uložené v tomto televízore sa odstránia. Túto akciu nie je možné vrátiť.</string>
+  <string name="confirm_server_title">Zmeniť server?</string>
+  <string name="confirm_server_body">Spárovanie tohto televízora so serverom %1$s sa zruší.</string>
+  <string name="confirm_yes">Potvrdiť</string>
+  <string name="confirm_cancel">Zrušiť</string>
+  <string name="apps_title">Aplikácie</string>
+  <string name="apps_body">Vylúčené aplikácie sa nikdy nezaznamenávajú ani neodosielajú a ich hodiny uložené v tomto televízore sa odstránia.</string>
+  <string name="apps_tracked">Sledované</string>
+  <string name="apps_excluded">Vylúčené</string>
+  <string name="apps_limit">Limit: %1$s</string>
+  <string name="apps_empty">Zatiaľ žiadne aplikácie.</string>
+  <string name="back">Späť</string>
+  <string name="settings_on">Zapnuté</string>
+  <string name="settings_weekend_value">Hodnota na víkend</string>
+  <string name="settings_bedtime">Čas spánku</string>
+  <string name="settings_bedtime_helper">Pripomienka, kým je televízor zapnutý v tomto čase. Stlačením nastavíte začiatok a koniec.</string>
+  <string name="settings_bedtime_value">%1$s až %2$s</string>
+  <string name="settings_reminders">Pripomienky</string>
+  <string name="settings_reminders_helper">Oznam pri 80 %% a 100 %% limitu a v čase spánku. Limity zostanú zapnuté aj po vypnutí.</string>
+  <string name="entry_minutes_helper">Zadajte minúty od 1 do 1440 a stlačte začiarknutie.</string>
+  <string name="entry_clock_helper">Zadajte čas ako HHMM, napríklad 2230, a stlačte začiarknutie.</string>
+  <string name="entry_error_minutes">Zadajte 1 až 1440 minút. Pôvodná hodnota zostane.</string>
+  <string name="entry_error_clock">Zadajte čas od 0000 do 2359. Pôvodná hodnota zostane.</string>
+  <string name="entry_remove">Odstrániť</string>
+  <string name="settings_screen_limit_weekend">Limit času pri obrazovke, víkend</string>
+  <string name="settings_weekend_value_set">Víkend: %1$s</string>
+  <string name="entry_app_limit">Limit pre %1$s</string>
+  <string name="entry_app_limit_weekend">Limit pre %1$s, víkend</string>
+  <string name="entry_bedtime_start">Čas spánku začína</string>
+  <string name="entry_bedtime_end">Čas spánku končí</string>
+
+  <!-- About -->
+  <string name="about_title">O aplikácii</string>
+  <string name="about_version">Verzia %1$s (%2$d)</string>
+  <string name="about_body">Open-source analytika používania pre Android TV. Vaše údaje idú len na server, s ktorým aplikáciu spárujete.</string>
+  <string name="about_license">Vydané pod licenciou MIT.</string>
+  <string name="about_fonts">Písma: Inter a Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Kde má StreamTrack uchovávať vaše údaje?</string>
+  <string name="storage_body">Môžete to neskôr zmeniť v Nastaveniach.</string>
+  <string name="storage_local">Uchovať len v tomto televízore</string>
+  <string name="storage_local_body">Používanie zostane v tomto televízore a nič sa neodosiela. Údaje staršie ako 365 dní sa vymažú. Server môžete pripojiť neskôr.</string>
+  <string name="storage_server">Odosielať na môj server</string>
+  <string name="storage_server_body">Televízor odosiela hodinové súčty na server, ktorý ste si nastavili. Televízor s ním spárujete v ďalšom kroku.</string>
+  <string name="settings_connect">Pripojiť k serveru</string>
+  <string name="settings_connect_helper">Odosielať údaje tohto televízora na server, ktorý ste si nastavili, a potom s ním televízor spárovať.</string>
+</resources>

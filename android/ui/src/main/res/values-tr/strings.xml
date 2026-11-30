@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Bugün</string>
+  <string name="nav_history">Geçmiş</string>
+  <string name="nav_setup">Kurulum</string>
+  <string name="nav_privacy">Gizlilik</string>
+  <string name="nav_settings">Ayarlar</string>
+  <string name="nav_about">Hakkında</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Sunucunuza bağlanın</string>
+  <string name="pair_server_body">StreamTrack TV web uygulamanızın adresini girin, örneğin stats.example.com. Klavyeyi açmak için alandaki orta tuşa basın.</string>
+  <string name="pair_server_label">Sunucu adresi</string>
+  <string name="pair_server_invalid">Bu geçerli bir sunucu adresi değil.</string>
+  <string name="pair_server_invalid_https">https:// ile başlayan bir adres kullanın.</string>
+  <string name="pair_continue">Devam</string>
+  <string name="pair_code_title">Bu TV\'yi eşleştirin</string>
+  <string name="pair_code_body">Kodu telefonunuzla tarayın veya %1$s adresini açıp şu kodu girin:</string>
+  <string name="pair_code_expires">Kodun süresi %1$s içinde dolacak. Yenisi otomatik olarak görünür.</string>
+  <string name="pair_code_waiting">Onay bekleniyor…</string>
+  <string name="pair_requesting">Sunucudan kod isteniyor…</string>
+  <string name="pair_qr_description">%1$s kodu için eşleştirme sayfasını açan QR kodu</string>
+  <string name="pair_change_server">Sunucuyu değiştir</string>
+  <string name="pair_retry">Tekrar dene</string>
+  <string name="pair_failed_network">Sunucuya ulaşılamıyor. Adresi ve TV\'nin ağ bağlantısını kontrol edin.</string>
+  <string name="pair_failed_rate_limited">Sunucu yavaşlamanızı istedi. Bir dakika sonra tekrar deneyin.</string>
+  <string name="pair_failed_server">Sunucuda bir sorun oluştu. Daha sonra tekrar deneyin.</string>
+  <string name="pair_failed_expired">Bir saat boyunca hiçbir kod onaylanmadı, bu yüzden TV yeni kod istemeyi bıraktı. Hazır olduğunuzda baştan başlayın.</string>
+  <string name="pair_failed_rejected">Sunucu isteği reddetti. Bu bir StreamTrack TV sunucusu mu?</string>
+
+  <!-- Today -->
+  <string name="today_title">Bugün</string>
+  <string name="today_screen_time">Ekran süresi</string>
+  <string name="today_key_presses">Kumanda basışları</string>
+  <string name="today_sync">Senkronizasyon</string>
+  <string name="today_top_apps">En çok kullanılan uygulamalar</string>
+  <string name="today_no_apps">Bugün henüz uygulama süresi kaydedilmedi.</string>
+  <string name="today_by_hour">Etkin saatler</string>
+  <string name="today_no_windows">Henüz etkin saat yok.</string>
+  <string name="today_windows">Etkin: %1$s</string>
+  <string name="today_goals">Günlük sınırlar</string>
+  <string name="today_no_goals">Sınır belirlenmedi. Ayarlar\'dan ekleyin.</string>
+  <string name="today_insights">Bu hafta</string>
+  <string name="today_no_insights">Bu hafta uzun oturum ya da açık bırakılmış TV yok.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s, %2$d saat üst üste, %3$s</item>
+    <item quantity="other">%1$s, %2$d saat üst üste, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Ekran %1$d saat kumanda kullanılmadan açık kaldı, %2$s</item>
+    <item quantity="other">Ekran %1$d saat kumanda kullanılmadan açık kaldı, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Kurulum bitmedi: %1$d adım açık. Kurulum\'u açın.</item>
+    <item quantity="other">Kurulum bitmedi: %1$d adım açık. Kurulum\'u açın.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">yüzde %1$d</item>
+    <item quantity="other">yüzde %1$d</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Ekran açık %1$s, etkin %2$s</string>
+  <string name="a11y_hourly_none">Ekran açık %1$s, etkin saat yok</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Geçmiş</string>
+  <string name="history_range_day">Gün</string>
+  <string name="history_range_week">7 gün</string>
+  <string name="history_range_month">30 gün</string>
+  <string name="history_previous">Önceki gün</string>
+  <string name="history_next">Sonraki gün</string>
+  <string name="history_today">Bugün</string>
+  <string name="history_foreground">Uygulama süresi</string>
+  <string name="history_by_hour">Saate göre</string>
+  <string name="history_by_day">Güne göre</string>
+  <string name="history_legend">Ekran açık · uygulama süresi</string>
+  <string name="history_apps">Uygulamalar</string>
+  <string name="history_filter_hint">Yalnızca süresini görmek için bir uygulama seçin.</string>
+  <string name="history_filtered">Yalnızca %1$s gösteriliyor</string>
+  <string name="history_clear_filter">Tüm uygulamaları göster</string>
+  <string name="history_keys">Tuşa göre kumanda basışları</string>
+  <string name="history_no_keys">Bu aralıkta kumanda basışı yok.</string>
+  <string name="history_empty">Bu aralıkta bir şey kaydedilmedi. Başka bir güne geçin.</string>
+  <string name="history_yesterday">Dün</string>
+  <string name="history_this_week">Bu hafta</string>
+  <string name="history_last_week">Geçen hafta</string>
+  <string name="history_this_month">Bu ay</string>
+  <string name="history_last_month">Geçen ay</string>
+  <string name="history_previous_week">Önceki hafta</string>
+  <string name="history_next_week">Sonraki hafta</string>
+  <string name="history_previous_month">Önceki ay</string>
+  <string name="history_next_month">Sonraki ay</string>
+  <string name="history_compare_title">Önceki dönemle karşılaştırma</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Öne çıkanlar</string>
+  <string name="history_daily_average">Günlük ortalama</string>
+  <string name="history_busiest_day">En yoğun gün</string>
+  <string name="history_peak_hour">En yoğun saat</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Günler</string>
+  <string name="history_days_hint">Açmak için bir gün seçin.</string>
+  <string name="history_day_row">%1$s: ekran %2$s, uygulamalar %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">PIN\'inizi girin</string>
+  <string name="pin_lock_hint">StreamTrack TV kilitli.</string>
+  <string name="pin_wrong">Yanlış PIN. Tekrar deneyin.</string>
+  <string name="pin_wait">Çok fazla deneme. %1$s sonra tekrar deneyin.</string>
+  <string name="pin_too_short">4 ile 8 arasında rakam kullanın.</string>
+  <string name="pin_mismatch">İki PIN birbirinden farklı. Baştan başlayın.</string>
+  <string name="pin_forgot">PIN\'imi unuttum</string>
+  <string name="pin_flow_current">Mevcut PIN\'inizi girin</string>
+  <string name="pin_flow_new">Yeni bir PIN seçin</string>
+  <string name="pin_flow_repeat">Yeni PIN\'i tekrar girin</string>
+  <string name="pin_flow_hint">4 ile 8 rakam. Tuş takımını veya kumandanızdaki sayı tuşlarını kullanın.</string>
+  <string name="pin_reset_title">PIN\'inizi sıfırlayın</string>
+  <string name="pin_reset_requesting">Sunucudan kod isteniyor…</string>
+  <string name="pin_reset_body">Kodu telefonunuzla tarayın veya StreamTrack TV sitenizdeki sıfırlama sayfasını açıp kodu girin. Bu TV\'nin eşleştirildiği hesapla oturum açın.</string>
+  <string name="pin_reset_waiting">Onay bekleniyor…</string>
+  <string name="pin_reset_qr_description">%1$s kodu için PIN sıfırlama sayfasını açan QR kodu</string>
+  <string name="pin_reset_failed_unpaired">Bu TV eşleştirilmemiş ya da sunucu onu artık tanımıyor, bu yüzden sıfırlama isteyemez. TV\'nin sistem ayarlarında uygulama verilerini silmek PIN\'i kaldırır.</string>
+  <string name="pin_reset_failed_network">Sunucuya ulaşılamıyor. Bağlantıyı kontrol edip tekrar deneyin. PIN\'iniz değişmedi.</string>
+  <string name="pin_reset_failed_rate_limited">Sunucu yavaşlamanızı istedi. Birkaç dakika sonra tekrar deneyin.</string>
+  <string name="pin_reset_failed_server">Sunucuda bir sorun oluştu. Daha sonra tekrar deneyin.</string>
+  <string name="pin_reset_failed_expired">Kodun süresi, kimse onaylamadan doldu. PIN\'iniz değişmedi.</string>
+  <string name="settings_pin">PIN kilidi</string>
+  <string name="settings_pin_helper">Uygulama açıldığında veya geri geldiğinde PIN iste.</string>
+  <string name="settings_pin_on">Açık</string>
+  <string name="settings_pin_change">PIN\'i değiştir</string>
+  <string name="settings_pin_turn_off">PIN\'i kapat</string>
+  <string name="goal_screen_time">Ekran süresi</string>
+  <string name="goal_progress">%1$s / %2$s</string>
+  <string name="goal_on_track">Yolunda</string>
+  <string name="goal_near_limit">Sınıra yakın</string>
+  <string name="goal_exceeded">Sınır aşıldı</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Seç</string>
+  <string name="key_class_back">Geri</string>
+  <string name="key_class_home">Ana ekran</string>
+  <string name="key_class_media">Medya</string>
+  <string name="key_class_volume">Ses</string>
+  <string name="key_class_other">Diğer</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Son senkronizasyon: %1$s</string>
+  <string name="sync_last_failed">Son deneme %1$s başarısız oldu: %2$s</string>
+  <string name="sync_never">Henüz senkronize edilmedi</string>
+  <string name="sync_next">Sonraki senkronizasyon: %1$s</string>
+  <string name="sync_next_unknown">Sonraki senkronizasyon: ağ bekleniyor</string>
+  <plurals name="sync_pending">
+    <item quantity="one">Yüklenmeyi bekleyen %1$d satır</item>
+    <item quantity="other">Yüklenmeyi bekleyen %1$d satır</item>
+  </plurals>
+  <string name="sync_now">Şimdi senkronize et</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Kurulum</string>
+  <string name="setup_body">StreamTrack TV üç izne ihtiyaç duyar. Her biri TV\'nin kendi ayar ekranını açar; işiniz bitince buraya dönün.</string>
+  <string name="setup_usage_title">Kullanım erişimi</string>
+  <string name="setup_usage_body">Uygulamanın her uygulamanın ne kadar süre ön planda kaldığını ve ekranın ne zaman açık olduğunu okumasını sağlar.</string>
+  <string name="setup_accessibility_title">Kumanda sayacı</string>
+  <string name="setup_accessibility_body">Kumanda basışlarını sınıfa göre sayan bir erişilebilirlik hizmeti. Ekranı veya yazdıklarınızı okuyamaz.</string>
+  <string name="setup_battery_title">Pil optimizasyonu</string>
+  <string name="setup_battery_body">TV bekleme modundayken saatlik senkronizasyonun çalışmasını sağlar.</string>
+  <string name="setup_done">Tamam</string>
+  <string name="setup_needed">Gerekli</string>
+  <string name="setup_open">Ayarları aç</string>
+  <string name="setup_manual">Bu TV\'de bunun için bir ayar ekranı yok. Aşağıdaki komutu adb bulunan bir bilgisayardan çalıştırın, sonra buraya dönün:</string>
+  <string name="setup_qr_hint">Komutu kopyalamak için kodu telefonunuzla tarayın, sonra bir terminale yapıştırın.</string>
+  <string name="setup_qr_description">adb komutunu içeren QR kodu</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Gizlilik</string>
+  <string name="privacy_collected_title">Toplananlar</string>
+  <string name="privacy_collected_1">Uygulama ve saat başına ön plan süresi, uygulamanın adıyla birlikte</string>
+  <string name="privacy_collected_2">Saat başına ekran açık kalma süresi</string>
+  <string name="privacy_collected_3">Saat ve tuş sınıfı başına kumanda basış sayısı</string>
+  <string name="privacy_collected_4">TV\'nin saat dilimi</string>
+  <string name="privacy_collected_5">Güvenlik olayları: uygulamanın açılması, yanlış PIN denemeleri ve PIN değişiklikleri, saatiyle birlikte</string>
+  <string name="privacy_never_title">Hiç toplanmayanlar</string>
+  <string name="privacy_never_1">Sınıfının ötesinde hangi tuşa basıldığı</string>
+  <string name="privacy_never_2">Yazdığınız metinler, parolalar veya arama sorguları</string>
+  <string name="privacy_never_3">Ekran içeriği, ekran görüntüleri veya pencere başlıkları</string>
+  <string name="privacy_never_4">Bir uygulamada ne izlediğiniz: başlıklar, kanallar veya URL\'ler</string>
+  <string name="privacy_never_5">Konum, mikrofon, kamera, kişiler veya hesaplar</string>
+  <string name="privacy_never_6">Reklam kimlikleri veya üçüncü taraflara yönelik herhangi bir veri</string>
+  <string name="privacy_never_7">PIN\'iniz veya kilit ekranında girdiğiniz herhangi bir rakam</string>
+  <string name="privacy_payload_title">Sonraki yükleme</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Bu, sonraki senkronizasyonun sunucunuza göndereceği JSON\'un aynısıdır, %1$d satır. Zaman damgası gönderildiği anda ayarlanır.</item>
+    <item quantity="other">Bu, sonraki senkronizasyonun sunucunuza göndereceği JSON\'un aynısıdır, %1$d satır. Zaman damgası gönderildiği anda ayarlanır.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Sunucu %1$d satırı tek başına reddetti. Ayrı tutuldu ve yalnızca değeri değişirse tekrar gönderilir.</item>
+    <item quantity="other">Sunucu %1$d satırı tek tek reddetti. Ayrı tutuldu ve yalnızca değerleri değişirse tekrar gönderilir.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Yüklenmeyi bekleyen bir şey yok.</string>
+  <string name="privacy_events_title">Bekleyen güvenlik olayları</string>
+  <string name="privacy_events_empty">Yüklenmeyi bekleyen güvenlik olayı yok.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d güvenlik olayı bekliyor. Sunucunun alacağı veri tam olarak şudur:</item>
+    <item quantity="other">%1$d güvenlik olayı bekliyor. Sunucunun alacağı veri tam olarak şudur:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Ayarlar</string>
+  <string name="settings_interval">Senkronizasyon aralığı</string>
+  <string name="settings_interval_helper">TV\'nin ne sıklıkla yükleme yaptığı. Değiştirmek için basın.</string>
+  <string name="settings_screen_limit">Günlük ekran süresi sınırı</string>
+  <string name="settings_off">Kapalı</string>
+  <string name="settings_theme">Tema</string>
+  <string name="settings_theme_dark">Koyu</string>
+  <string name="settings_theme_light">Açık</string>
+  <string name="settings_language">Dil</string>
+  <string name="settings_language_system">Sistem varsayılanı</string>
+  <string name="settings_server">Sunucu</string>
+  <string name="settings_server_helper">Sunucuyu değiştirmek bu TV\'nin eşleşmesini kaldırır.</string>
+  <string name="settings_apps">Uygulamalar</string>
+  <string name="settings_apps_helper">Uygulamaları takipten çıkarın veya uygulama başına günlük sınır belirleyin.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d hariç tutuldu</item>
+    <item quantity="other">%1$d hariç tutuldu</item>
+  </plurals>
+  <string name="settings_unpair">Bu TV\'nin eşleşmesini kaldır</string>
+  <string name="settings_unpair_helper">Senkronizasyonu durdurur. Yerel veriler TV\'de kalır.</string>
+  <string name="settings_delete">Yerel verileri sil</string>
+  <string name="settings_delete_helper">Bu TV\'de saklanan tüm saatleri kaldırır. Sunucunuzdaki veriler orada kalır.</string>
+  <string name="settings_demo">Demo haftasını yükle</string>
+  <string name="settings_demo_helper">Yalnızca hata ayıklama sürümlerinde: yerel verileri oluşturulmuş bir haftayla değiştirir.</string>
+  <string name="settings_run">Çalıştır</string>
+  <string name="confirm_unpair_title">Bu TV\'nin eşleşmesi kaldırılsın mı?</string>
+  <string name="confirm_unpair_body">TV senkronizasyonu durdurur ve eşleştirme ekranını gösterir. Tekrar eşleştirmek için sunucunuzdan yeni bir kod gerekir.</string>
+  <string name="confirm_delete_title">Yerel veriler silinsin mi?</string>
+  <string name="confirm_delete_body">Bu TV\'de saklanan tüm kullanım saatleri, tuş sayıları ve uygulama adları kaldırılır. Bu işlem geri alınamaz.</string>
+  <string name="confirm_server_title">Sunucu değiştirilsin mi?</string>
+  <string name="confirm_server_body">Bu TV\'nin %1$s ile eşleşmesi kaldırılacak.</string>
+  <string name="confirm_yes">Onayla</string>
+  <string name="confirm_cancel">İptal</string>
+  <string name="apps_title">Uygulamalar</string>
+  <string name="apps_body">Hariç tutulan uygulamalar hiçbir zaman kaydedilmez veya yüklenmez, bu TV\'de saklanan saatleri de kaldırılır.</string>
+  <string name="apps_tracked">Takipte</string>
+  <string name="apps_excluded">Hariç tutulan</string>
+  <string name="apps_limit">Sınır: %1$s</string>
+  <string name="apps_empty">Henüz görülen uygulama yok.</string>
+  <string name="back">Geri</string>
+  <string name="settings_on">Açık</string>
+  <string name="settings_weekend_value">Hafta sonu değeri</string>
+  <string name="settings_bedtime">Uyku saati</string>
+  <string name="settings_bedtime_helper">TV bu aralıkta açıkken hatırlatma verir. Başlangıcı ve bitişi ayarlamak için basın.</string>
+  <string name="settings_bedtime_value">%1$s - %2$s</string>
+  <string name="settings_reminders">Hatırlatmalar</string>
+  <string name="settings_reminders_helper">Sınırın %%80 ve %%100\'ünde ve uyku saatinde bir bildirim. Kapalıyken sınırlar yine de geçerli kalır.</string>
+  <string name="entry_minutes_helper">1 ile 1440 arasında dakika yazın, sonra onay işaretine basın.</string>
+  <string name="entry_clock_helper">Saati SSDD biçiminde yazın, örneğin 2230, sonra onay işaretine basın.</string>
+  <string name="entry_error_minutes">1 ile 1440 arasında dakika girin. Eski değer korunur.</string>
+  <string name="entry_error_clock">0000 ile 2359 arasında bir saat girin. Eski değer korunur.</string>
+  <string name="entry_remove">Kaldır</string>
+  <string name="settings_screen_limit_weekend">Ekran süresi sınırı, hafta sonu</string>
+  <string name="settings_weekend_value_set">Hafta sonu: %1$s</string>
+  <string name="entry_app_limit">%1$s sınırı</string>
+  <string name="entry_app_limit_weekend">%1$s sınırı, hafta sonu</string>
+  <string name="entry_bedtime_start">Uyku saati başlangıcı</string>
+  <string name="entry_bedtime_end">Uyku saati bitişi</string>
+
+  <!-- About -->
+  <string name="about_title">Hakkında</string>
+  <string name="about_version">Sürüm %1$s (%2$d)</string>
+  <string name="about_body">Android TV için açık kaynaklı kullanım analitiği. Verileriniz yalnızca eşleştirdiğiniz sunucuya gider.</string>
+  <string name="about_license">MIT Lisansı ile yayımlanmıştır.</string>
+  <string name="about_fonts">Yazı tipleri: Inter ve Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">StreamTrack verilerinizi nerede saklasın?</string>
+  <string name="storage_body">Bunu daha sonra Ayarlar\'dan değiştirebilirsiniz.</string>
+  <string name="storage_local">Yalnızca bu TV\'de tut</string>
+  <string name="storage_local_body">Kullanım verisi bu TV\'de kalır ve hiçbir şey gönderilmez. 365 günden eski veriler silinir. Sunucuyu daha sonra bağlayabilirsiniz.</string>
+  <string name="storage_server">Sunucuma gönder</string>
+  <string name="storage_server_body">TV, saatlik toplamları kurduğunuz sunucuya yükler. TV\'yi sıradaki adımda onunla eşleştirirsiniz.</string>
+  <string name="settings_connect">Bir sunucuya bağlan</string>
+  <string name="settings_connect_helper">Bu TV\'nin verilerini kurduğunuz sunucuya yükleyin, sonra TV\'yi onunla eşleştirin.</string>
+</resources>

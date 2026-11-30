@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Idag</string>
+  <string name="nav_history">Historik</string>
+  <string name="nav_setup">Konfiguration</string>
+  <string name="nav_privacy">Integritet</string>
+  <string name="nav_settings">Inställningar</string>
+  <string name="nav_about">Om</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Anslut till din server</string>
+  <string name="pair_server_body">Ange adressen till din StreamTrack TV-webbapp, till exempel stats.example.com. Tryck på mittenknappen på fältet för att öppna tangentbordet.</string>
+  <string name="pair_server_label">Serveradress</string>
+  <string name="pair_server_invalid">Det här är inte en giltig serveradress.</string>
+  <string name="pair_server_invalid_https">Använd en https://-adress.</string>
+  <string name="pair_continue">Fortsätt</string>
+  <string name="pair_code_title">Para ihop den här TV:n</string>
+  <string name="pair_code_body">Skanna koden med telefonen, eller öppna %1$s och ange den här koden:</string>
+  <string name="pair_code_expires">Koden går ut om %1$s. En ny visas automatiskt.</string>
+  <string name="pair_code_waiting">Väntar på bekräftelse…</string>
+  <string name="pair_requesting">Hämtar en kod från servern…</string>
+  <string name="pair_qr_description">QR-kod som öppnar parningssidan för koden %1$s</string>
+  <string name="pair_change_server">Byt server</string>
+  <string name="pair_retry">Försök igen</string>
+  <string name="pair_failed_network">Servern kan inte nås. Kontrollera adressen och TV:ns nätverk.</string>
+  <string name="pair_failed_rate_limited">Servern bad om lägre takt. Försök igen om en minut.</string>
+  <string name="pair_failed_server">Servern hade ett problem. Försök igen senare.</string>
+  <string name="pair_failed_expired">Ingen bekräftade en kod på en timme, så TV:n slutade be om nya. Börja om när du är redo.</string>
+  <string name="pair_failed_rejected">Servern avvisade begäran. Är det här en StreamTrack TV-server?</string>
+
+  <!-- Today -->
+  <string name="today_title">Idag</string>
+  <string name="today_screen_time">Skärmtid</string>
+  <string name="today_key_presses">Knapptryck på fjärren</string>
+  <string name="today_sync">Synk</string>
+  <string name="today_top_apps">Mest använda appar</string>
+  <string name="today_no_apps">Ingen apptid har registrerats ännu idag.</string>
+  <string name="today_by_hour">Aktiva timmar</string>
+  <string name="today_no_windows">Inga aktiva timmar ännu.</string>
+  <string name="today_windows">Aktiv: %1$s</string>
+  <string name="today_goals">Dagliga gränser</string>
+  <string name="today_no_goals">Inga gränser inställda. Lägg till dem i Inställningar.</string>
+  <string name="today_insights">Denna vecka</string>
+  <string name="today_no_insights">Inga långa pass och ingen TV som lämnats på den här veckan.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s i %2$d timme i följd, %3$s</item>
+    <item quantity="other">%1$s i %2$d timmar i följd, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Skärmen på utan fjärranvändning i %1$d timme, %2$s</item>
+    <item quantity="other">Skärmen på utan fjärranvändning i %1$d timmar, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Konfigurationen är inte klar: %1$d steg återstår. Öppna Konfiguration.</item>
+    <item quantity="other">Konfigurationen är inte klar: %1$d steg återstår. Öppna Konfiguration.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d procent</item>
+    <item quantity="other">%1$d procent</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Skärmen på %1$s, aktiv %2$s</string>
+  <string name="a11y_hourly_none">Skärmen på %1$s, inga aktiva timmar</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">Historik</string>
+  <string name="history_range_day">Dag</string>
+  <string name="history_range_week">7 dagar</string>
+  <string name="history_range_month">30 dagar</string>
+  <string name="history_previous">Föregående dag</string>
+  <string name="history_next">Nästa dag</string>
+  <string name="history_today">Idag</string>
+  <string name="history_foreground">Apptid</string>
+  <string name="history_by_hour">Per timme</string>
+  <string name="history_by_day">Per dag</string>
+  <string name="history_legend">Skärmen på · apptid</string>
+  <string name="history_apps">Appar</string>
+  <string name="history_filter_hint">Välj en app för att bara se dess tid.</string>
+  <string name="history_filtered">Visar bara %1$s</string>
+  <string name="history_clear_filter">Visa alla appar</string>
+  <string name="history_keys">Knapptryck på fjärren per knapp</string>
+  <string name="history_no_keys">Inga knapptryck på fjärren i det här intervallet.</string>
+  <string name="history_empty">Inget registrerades i det här intervallet. Gå till en annan dag.</string>
+  <string name="history_yesterday">Igår</string>
+  <string name="history_this_week">Denna vecka</string>
+  <string name="history_last_week">Förra veckan</string>
+  <string name="history_this_month">Denna månad</string>
+  <string name="history_last_month">Förra månaden</string>
+  <string name="history_previous_week">Föregående vecka</string>
+  <string name="history_next_week">Nästa vecka</string>
+  <string name="history_previous_month">Föregående månad</string>
+  <string name="history_next_month">Nästa månad</string>
+  <string name="history_compare_title">Jämfört med perioden innan</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Höjdpunkter</string>
+  <string name="history_daily_average">Dagligt genomsnitt</string>
+  <string name="history_busiest_day">Mest aktiva dag</string>
+  <string name="history_peak_hour">Mest aktiva timme</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Dagar</string>
+  <string name="history_days_hint">Välj en dag för att öppna den.</string>
+  <string name="history_day_row">%1$s: skärm %2$s, appar %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Ange din PIN-kod</string>
+  <string name="pin_lock_hint">StreamTrack TV är låst.</string>
+  <string name="pin_wrong">Fel PIN-kod. Försök igen.</string>
+  <string name="pin_wait">För många försök. Försök igen om %1$s.</string>
+  <string name="pin_too_short">Använd 4 till 8 siffror.</string>
+  <string name="pin_mismatch">De två PIN-koderna skiljer sig åt. Börja om.</string>
+  <string name="pin_forgot">Glömt PIN-kod</string>
+  <string name="pin_flow_current">Ange din nuvarande PIN-kod</string>
+  <string name="pin_flow_new">Välj en ny PIN-kod</string>
+  <string name="pin_flow_repeat">Ange den nya PIN-koden igen</string>
+  <string name="pin_flow_hint">4 till 8 siffror. Använd knappsatsen eller sifferknapparna på fjärren.</string>
+  <string name="pin_reset_title">Återställ din PIN-kod</string>
+  <string name="pin_reset_requesting">Hämtar en kod från servern…</string>
+  <string name="pin_reset_body">Skanna koden med telefonen, eller öppna återställningssidan på din StreamTrack TV-webbplats och ange koden. Logga in med kontot som den här TV:n är ihopparad med.</string>
+  <string name="pin_reset_waiting">Väntar på bekräftelse…</string>
+  <string name="pin_reset_qr_description">QR-kod som öppnar sidan för PIN-återställning för koden %1$s</string>
+  <string name="pin_reset_failed_unpaired">Den här TV:n är inte ihopparad, eller så känner servern inte längre igen den, så den kan inte be om en återställning. Om du rensar appens data i TV:ns systeminställningar tas PIN-koden bort.</string>
+  <string name="pin_reset_failed_network">Servern kan inte nås. Kontrollera anslutningen och försök igen. Din PIN-kod är oförändrad.</string>
+  <string name="pin_reset_failed_rate_limited">Servern bad om lägre takt. Försök igen om några minuter.</string>
+  <string name="pin_reset_failed_server">Servern hade ett problem. Försök igen senare.</string>
+  <string name="pin_reset_failed_expired">Koden gick ut innan någon bekräftade den. Din PIN-kod är oförändrad.</string>
+  <string name="settings_pin">PIN-lås</string>
+  <string name="settings_pin_helper">Be om PIN-kod när appen öppnas eller kommer tillbaka.</string>
+  <string name="settings_pin_on">På</string>
+  <string name="settings_pin_change">Ändra PIN-kod</string>
+  <string name="settings_pin_turn_off">Stäng av PIN-kod</string>
+  <string name="goal_screen_time">Skärmtid</string>
+  <string name="goal_progress">%1$s av %2$s</string>
+  <string name="goal_on_track">På rätt spår</string>
+  <string name="goal_near_limit">Nära gränsen</string>
+  <string name="goal_exceeded">Över gränsen</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Välj</string>
+  <string name="key_class_back">Tillbaka</string>
+  <string name="key_class_home">Hem</string>
+  <string name="key_class_media">Media</string>
+  <string name="key_class_volume">Volym</string>
+  <string name="key_class_other">Övrigt</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Senaste synk: %1$s</string>
+  <string name="sync_last_failed">Senaste försöket %1$s misslyckades: %2$s</string>
+  <string name="sync_never">Inte synkad ännu</string>
+  <string name="sync_next">Nästa synk: %1$s</string>
+  <string name="sync_next_unknown">Nästa synk: väntar på nätverk</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d rad väntar på uppladdning</item>
+    <item quantity="other">%1$d rader väntar på uppladdning</item>
+  </plurals>
+  <string name="sync_now">Synka nu</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Konfiguration</string>
+  <string name="setup_body">StreamTrack TV behöver tre behörigheter. Var och en öppnar TV:ns egen inställningsskärm. Kom tillbaka hit när du är klar.</string>
+  <string name="setup_usage_title">Användningsåtkomst</string>
+  <string name="setup_usage_body">Låter appen läsa hur länge varje app är i förgrunden och när skärmen är på.</string>
+  <string name="setup_accessibility_title">Fjärrräknare</string>
+  <string name="setup_accessibility_body">En tillgänglighetstjänst som räknar knapptryck på fjärren per klass. Den kan inte läsa skärmen eller vad du skriver.</string>
+  <string name="setup_battery_title">Batterioptimering</string>
+  <string name="setup_battery_body">Håller den timvisa synken igång medan TV:n är i viloläge.</string>
+  <string name="setup_done">Klart</string>
+  <string name="setup_needed">Behövs</string>
+  <string name="setup_open">Öppna inställningar</string>
+  <string name="setup_manual">Den här TV:n har ingen inställningsskärm för detta. Kör kommandot nedan från en dator med adb och kom sedan tillbaka:</string>
+  <string name="setup_qr_hint">Skanna koden med telefonen för att kopiera kommandot och klistra in det i en terminal.</string>
+  <string name="setup_qr_description">QR-kod med adb-kommandot</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Integritet</string>
+  <string name="privacy_collected_title">Vad som samlas in</string>
+  <string name="privacy_collected_1">Förgrundstid per app och timme, med appens namn</string>
+  <string name="privacy_collected_2">Tid med skärmen på per timme</string>
+  <string name="privacy_collected_3">Antal knapptryck på fjärren per timme och knappklass</string>
+  <string name="privacy_collected_4">TV:ns tidszon</string>
+  <string name="privacy_collected_5">Säkerhetshändelser: när appen öppnas, felaktiga PIN-försök och PIN-ändringar, med tidpunkt</string>
+  <string name="privacy_never_title">Samlas aldrig in</string>
+  <string name="privacy_never_1">Vilken knapp som trycktes, utöver dess klass</string>
+  <string name="privacy_never_2">Text du skriver, lösenord eller sökfrågor</string>
+  <string name="privacy_never_3">Skärminnehåll, skärmbilder eller fönstertitlar</string>
+  <string name="privacy_never_4">Vad du tittar på i en app: titlar, kanaler eller URL:er</string>
+  <string name="privacy_never_5">Plats, mikrofon, kamera, kontakter eller konton</string>
+  <string name="privacy_never_6">Reklam-ID eller data till tredje part</string>
+  <string name="privacy_never_7">Din PIN-kod eller någon siffra du skriver på låsskärmen</string>
+  <string name="privacy_payload_title">Nästa uppladdning</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Det här är exakt den JSON som nästa synk skickar till din server, %1$d rad. Tidsstämpeln sätts när den skickas.</item>
+    <item quantity="other">Det här är exakt den JSON som nästa synk skickar till din server, %1$d rader. Tidsstämpeln sätts när den skickas.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Servern avvisade %1$d rad på egen hand. Den lades åt sidan och skickas bara igen om dess värde ändras.</item>
+    <item quantity="other">Servern avvisade %1$d rader en och en. De lades åt sidan och skickas bara igen om deras värden ändras.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Inget väntar på uppladdning.</string>
+  <string name="privacy_events_title">Säkerhetshändelser som väntar</string>
+  <string name="privacy_events_empty">Inga säkerhetshändelser väntar på uppladdning.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d säkerhetshändelse väntar. Det här är exakt vad servern tar emot:</item>
+    <item quantity="other">%1$d säkerhetshändelser väntar. Det här är exakt vad servern tar emot:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Inställningar</string>
+  <string name="settings_interval">Synkintervall</string>
+  <string name="settings_interval_helper">Hur ofta TV:n laddar upp. Tryck för att ändra.</string>
+  <string name="settings_screen_limit">Daglig gräns för skärmtid</string>
+  <string name="settings_off">Av</string>
+  <string name="settings_theme">Tema</string>
+  <string name="settings_theme_dark">Mörkt</string>
+  <string name="settings_theme_light">Ljust</string>
+  <string name="settings_language">Språk</string>
+  <string name="settings_language_system">Systemstandard</string>
+  <string name="settings_server">Server</string>
+  <string name="settings_server_helper">Om du byter server avparas den här TV:n.</string>
+  <string name="settings_apps">Appar</string>
+  <string name="settings_apps_helper">Undanta appar från spårning eller ange en daglig gräns per app.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d undantagen</item>
+    <item quantity="other">%1$d undantagna</item>
+  </plurals>
+  <string name="settings_unpair">Avpara den här TV:n</string>
+  <string name="settings_unpair_helper">Slutar synka. Lokala data stannar kvar på TV:n.</string>
+  <string name="settings_delete">Ta bort lokala data</string>
+  <string name="settings_delete_helper">Tar bort alla timmar som sparats på den här TV:n. Data som redan finns på din server stannar där.</string>
+  <string name="settings_demo">Läs in demovecka</string>
+  <string name="settings_demo_helper">Endast debug-byggen: ersätter lokala data med en genererad vecka.</string>
+  <string name="settings_run">Kör</string>
+  <string name="confirm_unpair_title">Avpara den här TV:n?</string>
+  <string name="confirm_unpair_body">TV:n slutar synka och visar parningsskärmen. För att para igen behöver du en ny kod från din server.</string>
+  <string name="confirm_delete_title">Ta bort lokala data?</string>
+  <string name="confirm_delete_body">Alla användningstimmar, knappräkningar och appnamn som sparats på den här TV:n tas bort. Det går inte att ångra.</string>
+  <string name="confirm_server_title">Byta server?</string>
+  <string name="confirm_server_body">Den här TV:n avparas från %1$s.</string>
+  <string name="confirm_yes">Bekräfta</string>
+  <string name="confirm_cancel">Avbryt</string>
+  <string name="apps_title">Appar</string>
+  <string name="apps_body">Undantagna appar registreras eller laddas aldrig upp, och deras sparade timmar på den här TV:n tas bort.</string>
+  <string name="apps_tracked">Spåras</string>
+  <string name="apps_excluded">Undantagna</string>
+  <string name="apps_limit">Gräns: %1$s</string>
+  <string name="apps_empty">Inga appar har setts ännu.</string>
+  <string name="back">Tillbaka</string>
+  <string name="settings_on">På</string>
+  <string name="settings_weekend_value">Värde för helgen</string>
+  <string name="settings_bedtime">Läggdags</string>
+  <string name="settings_bedtime_helper">Påminnelse medan TV:n är på inom det här tidsfönstret. Tryck för att ange start och slut.</string>
+  <string name="settings_bedtime_value">%1$s till %2$s</string>
+  <string name="settings_reminders">Påminnelser</string>
+  <string name="settings_reminders_helper">En banderoll vid 80%% och 100%% av en gräns, och vid läggdags. Gränserna gäller även när påminnelserna är av.</string>
+  <string name="entry_minutes_helper">Skriv minuter från 1 till 1440 och tryck sedan på bocken.</string>
+  <string name="entry_clock_helper">Skriv tiden som HHMM, till exempel 2230, och tryck sedan på bocken.</string>
+  <string name="entry_error_minutes">Ange 1 till 1440 minuter. Det gamla värdet behålls.</string>
+  <string name="entry_error_clock">Ange en tid från 0000 till 2359. Det gamla värdet behålls.</string>
+  <string name="entry_remove">Ta bort</string>
+  <string name="settings_screen_limit_weekend">Gräns för skärmtid, helg</string>
+  <string name="settings_weekend_value_set">Helg: %1$s</string>
+  <string name="entry_app_limit">Gräns för %1$s</string>
+  <string name="entry_app_limit_weekend">Gräns för %1$s, helg</string>
+  <string name="entry_bedtime_start">Läggdags börjar</string>
+  <string name="entry_bedtime_end">Läggdags slutar</string>
+
+  <!-- About -->
+  <string name="about_title">Om</string>
+  <string name="about_version">Version %1$s (%2$d)</string>
+  <string name="about_body">Användningsanalys med öppen källkod för Android TV. Dina data skickas bara till den server du paras ihop med.</string>
+  <string name="about_license">Utgiven under MIT-licensen.</string>
+  <string name="about_fonts">Typsnitt: Inter och Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Var ska StreamTrack lagra dina data?</string>
+  <string name="storage_body">Du kan ändra detta senare i Inställningar.</string>
+  <string name="storage_local">Behåll på bara den här TV:n</string>
+  <string name="storage_local_body">Användningen stannar på den här TV:n och inget skickas. Data som är äldre än 365 dagar raderas. Du kan ansluta en server senare.</string>
+  <string name="storage_server">Skicka till min server</string>
+  <string name="storage_server_body">TV:n laddar upp timtotaler till servern du har satt upp. Du paras ihop med den härnäst.</string>
+  <string name="settings_connect">Anslut till en server</string>
+  <string name="settings_connect_helper">Ladda upp den här TV:ns data till servern du har satt upp och para sedan ihop TV:n med den.</string>
+</resources>

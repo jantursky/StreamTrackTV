@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Сегодня</string>
+  <string name="nav_history">История</string>
+  <string name="nav_setup">Настройка</string>
+  <string name="nav_privacy">Конфиденциальность</string>
+  <string name="nav_settings">Настройки</string>
+  <string name="nav_about">О приложении</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Подключение к вашему серверу</string>
+  <string name="pair_server_body">Введите адрес вашего веб-приложения StreamTrack TV, например stats.example.com. Нажмите центральную кнопку на поле, чтобы открыть клавиатуру.</string>
+  <string name="pair_server_label">Адрес сервера</string>
+  <string name="pair_server_invalid">Это недопустимый адрес сервера.</string>
+  <string name="pair_server_invalid_https">Используйте адрес https://.</string>
+  <string name="pair_continue">Продолжить</string>
+  <string name="pair_code_title">Сопряжение этого телевизора</string>
+  <string name="pair_code_body">Отсканируйте код телефоном или откройте %1$s и введите этот код:</string>
+  <string name="pair_code_expires">Код действует ещё %1$s. Новый появится автоматически.</string>
+  <string name="pair_code_waiting">Ожидание подтверждения…</string>
+  <string name="pair_requesting">Запрос кода у сервера…</string>
+  <string name="pair_qr_description">QR-код, который открывает страницу сопряжения для кода %1$s</string>
+  <string name="pair_change_server">Сменить сервер</string>
+  <string name="pair_retry">Повторить</string>
+  <string name="pair_failed_network">Не удаётся связаться с сервером. Проверьте адрес и сеть телевизора.</string>
+  <string name="pair_failed_rate_limited">Сервер попросил снизить частоту запросов. Повторите через минуту.</string>
+  <string name="pair_failed_server">На сервере возникла проблема. Повторите позже.</string>
+  <string name="pair_failed_expired">В течение часа никто не подтвердил код, поэтому телевизор перестал запрашивать новые. Начните заново, когда будете готовы.</string>
+  <string name="pair_failed_rejected">Сервер отклонил запрос. Это сервер StreamTrack TV?</string>
+
+  <!-- Today -->
+  <string name="today_title">Сегодня</string>
+  <string name="today_screen_time">Время экрана</string>
+  <string name="today_key_presses">Нажатия на пульте</string>
+  <string name="today_sync">Синхронизация</string>
+  <string name="today_top_apps">Частые приложения</string>
+  <string name="today_no_apps">Сегодня время приложений ещё не записано.</string>
+  <string name="today_by_hour">Активные часы</string>
+  <string name="today_no_windows">Активных часов пока нет.</string>
+  <string name="today_windows">Активность: %1$s</string>
+  <string name="today_goals">Дневные лимиты</string>
+  <string name="today_no_goals">Лимиты не заданы. Добавьте их в Настройках.</string>
+  <string name="today_insights">Эта неделя</string>
+  <string name="today_no_insights">На этой неделе не было долгих сеансов и забытого включённого телевизора.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s, %2$d час подряд, %3$s</item>
+    <item quantity="few">%1$s, %2$d часа подряд, %3$s</item>
+    <item quantity="many">%1$s, %2$d часов подряд, %3$s</item>
+    <item quantity="other">%1$s, %2$d часа подряд, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Экран включён без нажатий на пульте %1$d час, %2$s</item>
+    <item quantity="few">Экран включён без нажатий на пульте %1$d часа, %2$s</item>
+    <item quantity="many">Экран включён без нажатий на пульте %1$d часов, %2$s</item>
+    <item quantity="other">Экран включён без нажатий на пульте %1$d часа, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Настройка не завершена: остался %1$d шаг. Откройте Настройку.</item>
+    <item quantity="few">Настройка не завершена: осталось %1$d шага. Откройте Настройку.</item>
+    <item quantity="many">Настройка не завершена: осталось %1$d шагов. Откройте Настройку.</item>
+    <item quantity="other">Настройка не завершена: осталось %1$d шага. Откройте Настройку.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d процент</item>
+    <item quantity="few">%1$d процента</item>
+    <item quantity="many">%1$d процентов</item>
+    <item quantity="other">%1$d процента</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Экран включён %1$s, активность %2$s</string>
+  <string name="a11y_hourly_none">Экран включён %1$s, активных часов нет</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">История</string>
+  <string name="history_range_day">День</string>
+  <string name="history_range_week">7 дней</string>
+  <string name="history_range_month">30 дней</string>
+  <string name="history_previous">Предыдущий день</string>
+  <string name="history_next">Следующий день</string>
+  <string name="history_today">Сегодня</string>
+  <string name="history_foreground">Время приложений</string>
+  <string name="history_by_hour">По часам</string>
+  <string name="history_by_day">По дням</string>
+  <string name="history_legend">Экран включён · время приложений</string>
+  <string name="history_apps">Приложения</string>
+  <string name="history_filter_hint">Выберите приложение, чтобы увидеть только его время.</string>
+  <string name="history_filtered">Показано только: %1$s</string>
+  <string name="history_clear_filter">Показать все приложения</string>
+  <string name="history_keys">Нажатия на пульте по клавишам</string>
+  <string name="history_no_keys">За этот период нажатий на пульте нет.</string>
+  <string name="history_empty">За этот период ничего не записано. Перейдите на другой день.</string>
+  <string name="history_yesterday">Вчера</string>
+  <string name="history_this_week">Эта неделя</string>
+  <string name="history_last_week">Прошлая неделя</string>
+  <string name="history_this_month">Этот месяц</string>
+  <string name="history_last_month">Прошлый месяц</string>
+  <string name="history_previous_week">Предыдущая неделя</string>
+  <string name="history_next_week">Следующая неделя</string>
+  <string name="history_previous_month">Предыдущий месяц</string>
+  <string name="history_next_month">Следующий месяц</string>
+  <string name="history_compare_title">В сравнении с предыдущим периодом</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Главное</string>
+  <string name="history_daily_average">Среднее за день</string>
+  <string name="history_busiest_day">Самый активный день</string>
+  <string name="history_peak_hour">Час пик</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Дни</string>
+  <string name="history_days_hint">Выберите день, чтобы открыть его.</string>
+  <string name="history_day_row">%1$s: экран %2$s, приложения %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Введите PIN-код</string>
+  <string name="pin_lock_hint">StreamTrack TV заблокирован.</string>
+  <string name="pin_wrong">Неверный PIN-код. Повторите попытку.</string>
+  <string name="pin_wait">Слишком много попыток. Повторите через %1$s.</string>
+  <string name="pin_too_short">Используйте от 4 до 8 цифр.</string>
+  <string name="pin_mismatch">Два PIN-кода не совпадают. Начните заново.</string>
+  <string name="pin_forgot">Забыли PIN-код</string>
+  <string name="pin_flow_current">Введите текущий PIN-код</string>
+  <string name="pin_flow_new">Задайте новый PIN-код</string>
+  <string name="pin_flow_repeat">Введите новый PIN-код ещё раз</string>
+  <string name="pin_flow_hint">От 4 до 8 цифр. Используйте экранную клавиатуру или цифровые кнопки на пульте.</string>
+  <string name="pin_reset_title">Сброс PIN-кода</string>
+  <string name="pin_reset_requesting">Запрос кода у сервера…</string>
+  <string name="pin_reset_body">Отсканируйте код телефоном или откройте страницу сброса на вашем сайте StreamTrack TV и введите код. Войдите в аккаунт, с которым сопряжён этот телевизор.</string>
+  <string name="pin_reset_waiting">Ожидание подтверждения…</string>
+  <string name="pin_reset_qr_description">QR-код, который открывает страницу сброса PIN-кода для кода %1$s</string>
+  <string name="pin_reset_failed_unpaired">Этот телевизор не сопряжён, или сервер его больше не знает, поэтому запросить сброс нельзя. Если очистить данные приложения в системных настройках телевизора, PIN-код будет удалён.</string>
+  <string name="pin_reset_failed_network">Не удаётся связаться с сервером. Проверьте подключение и повторите попытку. PIN-код не изменён.</string>
+  <string name="pin_reset_failed_rate_limited">Сервер попросил снизить частоту запросов. Повторите через несколько минут.</string>
+  <string name="pin_reset_failed_server">На сервере возникла проблема. Повторите позже.</string>
+  <string name="pin_reset_failed_expired">Код истёк до того, как его подтвердили. PIN-код не изменён.</string>
+  <string name="settings_pin">Блокировка PIN-кодом</string>
+  <string name="settings_pin_helper">Запрашивать PIN-код при открытии приложения или возврате в него.</string>
+  <string name="settings_pin_on">Включено</string>
+  <string name="settings_pin_change">Сменить PIN-код</string>
+  <string name="settings_pin_turn_off">Отключить PIN-код</string>
+  <string name="goal_screen_time">Время экрана</string>
+  <string name="goal_progress">%1$s из %2$s</string>
+  <string name="goal_on_track">В пределах нормы</string>
+  <string name="goal_near_limit">Близко к лимиту</string>
+  <string name="goal_exceeded">Лимит превышен</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Выбор</string>
+  <string name="key_class_back">Назад</string>
+  <string name="key_class_home">Домой</string>
+  <string name="key_class_media">Медиа</string>
+  <string name="key_class_volume">Громкость</string>
+  <string name="key_class_other">Прочие</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Последняя синхронизация: %1$s</string>
+  <string name="sync_last_failed">Последняя попытка %1$s не удалась: %2$s</string>
+  <string name="sync_never">Ещё не синхронизировано</string>
+  <string name="sync_next">Следующая синхронизация: %1$s</string>
+  <string name="sync_next_unknown">Следующая синхронизация: ожидание сети</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d строка ожидает отправки</item>
+    <item quantity="few">%1$d строки ожидают отправки</item>
+    <item quantity="many">%1$d строк ожидают отправки</item>
+    <item quantity="other">%1$d строки ожидают отправки</item>
+  </plurals>
+  <string name="sync_now">Синхронизировать сейчас</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Настройка</string>
+  <string name="setup_body">Для StreamTrack TV нужны три разрешения. Каждое открывает экран настроек самого телевизора; когда закончите, вернитесь сюда.</string>
+  <string name="setup_usage_title">Доступ к данным об использовании</string>
+  <string name="setup_usage_body">Позволяет приложению считывать, как долго каждое приложение находится на переднем плане и когда экран включён.</string>
+  <string name="setup_accessibility_title">Счётчик пульта</string>
+  <string name="setup_accessibility_body">Служба специальных возможностей, которая считает нажатия на пульте по классам. Она не может читать экран и то, что вы вводите.</string>
+  <string name="setup_battery_title">Оптимизация батареи</string>
+  <string name="setup_battery_body">Позволяет почасовой синхронизации работать, пока телевизор в режиме ожидания.</string>
+  <string name="setup_done">Готово</string>
+  <string name="setup_needed">Требуется</string>
+  <string name="setup_open">Открыть настройки</string>
+  <string name="setup_manual">На этом телевизоре нет экрана настроек для этого разрешения. Выполните команду ниже на компьютере с adb и вернитесь сюда:</string>
+  <string name="setup_qr_hint">Отсканируйте код телефоном, чтобы скопировать команду, и вставьте её в терминал.</string>
+  <string name="setup_qr_description">QR-код с командой adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Конфиденциальность</string>
+  <string name="privacy_collected_title">Что собирается</string>
+  <string name="privacy_collected_1">Время на переднем плане по приложениям и часам, с названием приложения</string>
+  <string name="privacy_collected_2">Время включённого экрана по часам</string>
+  <string name="privacy_collected_3">Число нажатий на пульте по часам и классам клавиш</string>
+  <string name="privacy_collected_4">Часовой пояс телевизора</string>
+  <string name="privacy_collected_5">События безопасности: открытие приложения, неверные попытки ввода PIN-кода и его смена, с указанием времени</string>
+  <string name="privacy_never_title">Не собирается никогда</string>
+  <string name="privacy_never_1">Какая именно клавиша нажата, кроме её класса</string>
+  <string name="privacy_never_2">Вводимый текст, пароли и поисковые запросы</string>
+  <string name="privacy_never_3">Содержимое экрана, снимки экрана и заголовки окон</string>
+  <string name="privacy_never_4">Что вы смотрите внутри приложения: названия, каналы и URL</string>
+  <string name="privacy_never_5">Местоположение, микрофон, камера, контакты и аккаунты</string>
+  <string name="privacy_never_6">Рекламные идентификаторы и любые данные для третьих лиц</string>
+  <string name="privacy_never_7">Ваш PIN-код и любая цифра, введённая на экране блокировки</string>
+  <string name="privacy_payload_title">Следующая отправка</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Это точный JSON, который следующая синхронизация отправит на ваш сервер, %1$d строка. Отметка времени ставится в момент отправки.</item>
+    <item quantity="few">Это точный JSON, который следующая синхронизация отправит на ваш сервер, %1$d строки. Отметка времени ставится в момент отправки.</item>
+    <item quantity="many">Это точный JSON, который следующая синхронизация отправит на ваш сервер, %1$d строк. Отметка времени ставится в момент отправки.</item>
+    <item quantity="other">Это точный JSON, который следующая синхронизация отправит на ваш сервер, %1$d строки. Отметка времени ставится в момент отправки.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Сервер сам отклонил %1$d строку. Она отложена и будет отправлена снова, только если изменится её значение.</item>
+    <item quantity="few">Сервер отклонил %1$d строки по одной. Они отложены и будут отправлены снова, только если изменятся их значения.</item>
+    <item quantity="many">Сервер отклонил %1$d строк по одной. Они отложены и будут отправлены снова, только если изменятся их значения.</item>
+    <item quantity="other">Сервер отклонил %1$d строки по одной. Они отложены и будут отправлены снова, только если изменятся их значения.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Ничего не ожидает отправки.</string>
+  <string name="privacy_events_title">События безопасности в очереди</string>
+  <string name="privacy_events_empty">События безопасности не ожидают отправки.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d событие безопасности ожидает отправки. Именно это получит сервер:</item>
+    <item quantity="few">%1$d события безопасности ожидают отправки. Именно это получит сервер:</item>
+    <item quantity="many">%1$d событий безопасности ожидают отправки. Именно это получит сервер:</item>
+    <item quantity="other">%1$d события безопасности ожидают отправки. Именно это получит сервер:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Настройки</string>
+  <string name="settings_interval">Интервал синхронизации</string>
+  <string name="settings_interval_helper">Как часто телевизор отправляет данные. Нажмите, чтобы изменить.</string>
+  <string name="settings_screen_limit">Дневной лимит времени экрана</string>
+  <string name="settings_off">Выкл.</string>
+  <string name="settings_theme">Тема</string>
+  <string name="settings_theme_dark">Тёмная</string>
+  <string name="settings_theme_light">Светлая</string>
+  <string name="settings_language">Язык</string>
+  <string name="settings_language_system">Как в системе</string>
+  <string name="settings_server">Сервер</string>
+  <string name="settings_server_helper">При смене сервера сопряжение этого телевизора отменяется.</string>
+  <string name="settings_apps">Приложения</string>
+  <string name="settings_apps_helper">Исключайте приложения из учёта или задавайте дневной лимит для каждого.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">Исключено: %1$d</item>
+    <item quantity="few">Исключено: %1$d</item>
+    <item quantity="many">Исключено: %1$d</item>
+    <item quantity="other">Исключено: %1$d</item>
+  </plurals>
+  <string name="settings_unpair">Отменить сопряжение телевизора</string>
+  <string name="settings_unpair_helper">Останавливает синхронизацию. Локальные данные остаются на телевизоре.</string>
+  <string name="settings_delete">Удалить локальные данные</string>
+  <string name="settings_delete_helper">Удаляет все часы, сохранённые на этом телевизоре. Данные, уже находящиеся на вашем сервере, остаются там.</string>
+  <string name="settings_demo">Загрузить демонстрационную неделю</string>
+  <string name="settings_demo_helper">Только отладочные сборки: заменяет локальные данные созданной неделей.</string>
+  <string name="settings_run">Запустить</string>
+  <string name="confirm_unpair_title">Отменить сопряжение телевизора?</string>
+  <string name="confirm_unpair_body">Телевизор перестанет синхронизироваться и покажет экран сопряжения. Чтобы сопрячь его снова, нужен новый код с вашего сервера.</string>
+  <string name="confirm_delete_title">Удалить локальные данные?</string>
+  <string name="confirm_delete_body">Все часы использования, счётчики клавиш и названия приложений, сохранённые на этом телевизоре, будут удалены. Это действие нельзя отменить.</string>
+  <string name="confirm_server_title">Сменить сервер?</string>
+  <string name="confirm_server_body">Сопряжение этого телевизора с %1$s будет отменено.</string>
+  <string name="confirm_yes">Подтвердить</string>
+  <string name="confirm_cancel">Отмена</string>
+  <string name="apps_title">Приложения</string>
+  <string name="apps_body">Исключённые приложения никогда не записываются и не отправляются, а их сохранённые на этом телевизоре часы удаляются.</string>
+  <string name="apps_tracked">Учитываются</string>
+  <string name="apps_excluded">Исключены</string>
+  <string name="apps_limit">Лимит: %1$s</string>
+  <string name="apps_empty">Приложений пока не обнаружено.</string>
+  <string name="back">Назад</string>
+  <string name="settings_on">Вкл.</string>
+  <string name="settings_weekend_value">Значение для выходных</string>
+  <string name="settings_bedtime">Время сна</string>
+  <string name="settings_bedtime_helper">Напоминание, пока телевизор включён в этом промежутке. Нажмите, чтобы задать начало и конец.</string>
+  <string name="settings_bedtime_value">С %1$s до %2$s</string>
+  <string name="settings_reminders">Напоминания</string>
+  <string name="settings_reminders_helper">Уведомление при 80%% и 100%% лимита и во время сна. Лимиты продолжают действовать, когда напоминания выключены.</string>
+  <string name="entry_minutes_helper">Введите минуты от 1 до 1440 и нажмите галочку.</string>
+  <string name="entry_clock_helper">Введите время как ЧЧММ, например 2230, и нажмите галочку.</string>
+  <string name="entry_error_minutes">Введите от 1 до 1440 минут. Прежнее значение сохраняется.</string>
+  <string name="entry_error_clock">Введите время от 0000 до 2359. Прежнее значение сохраняется.</string>
+  <string name="entry_remove">Удалить</string>
+  <string name="settings_screen_limit_weekend">Лимит времени экрана, выходные</string>
+  <string name="settings_weekend_value_set">Выходные: %1$s</string>
+  <string name="entry_app_limit">Лимит: %1$s</string>
+  <string name="entry_app_limit_weekend">Лимит: %1$s, выходные</string>
+  <string name="entry_bedtime_start">Начало времени сна</string>
+  <string name="entry_bedtime_end">Конец времени сна</string>
+
+  <!-- About -->
+  <string name="about_title">О приложении</string>
+  <string name="about_version">Версия %1$s (%2$d)</string>
+  <string name="about_body">Анализ использования с открытым исходным кодом для Android TV. Ваши данные уходят только на сервер, с которым вы выполняете сопряжение.</string>
+  <string name="about_license">Выпущено под лицензией MIT.</string>
+  <string name="about_fonts">Шрифты: Inter и Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Где StreamTrack должен хранить ваши данные?</string>
+  <string name="storage_body">Это можно изменить позже в Настройках.</string>
+  <string name="storage_local">Только на этом телевизоре</string>
+  <string name="storage_local_body">Данные об использовании остаются на этом телевизоре, ничего не отправляется. Данные старше 365 дней удаляются. Сервер можно подключить позже.</string>
+  <string name="storage_server">Отправлять на мой сервер</string>
+  <string name="storage_server_body">Телевизор отправляет почасовые итоги на настроенный вами сервер. Затем вы сопрягаете с ним телевизор.</string>
+  <string name="settings_connect">Подключиться к серверу</string>
+  <string name="settings_connect_helper">Отправляйте данные этого телевизора на настроенный вами сервер, затем сопрягите с ним телевизор.</string>
+</resources>

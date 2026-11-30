@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">StreamTrack TV</string>
+
+  <!-- Navigation -->
+  <string name="nav_today">Днес</string>
+  <string name="nav_history">История</string>
+  <string name="nav_setup">Настройка</string>
+  <string name="nav_privacy">Поверителност</string>
+  <string name="nav_settings">Настройки</string>
+  <string name="nav_about">Относно</string>
+
+  <!-- Pairing -->
+  <string name="pair_server_title">Свързване със сървъра ви</string>
+  <string name="pair_server_body">Въведете адреса на уеб приложението StreamTrack TV, например stats.example.com. Натиснете централния бутон върху полето, за да отворите клавиатурата.</string>
+  <string name="pair_server_label">Адрес на сървъра</string>
+  <string name="pair_server_invalid">Това не е валиден адрес на сървър.</string>
+  <string name="pair_server_invalid_https">Използвайте адрес с https://.</string>
+  <string name="pair_continue">Напред</string>
+  <string name="pair_code_title">Сдвояване на този телевизор</string>
+  <string name="pair_code_body">Сканирайте кода с телефона си или отворете %1$s и въведете този код:</string>
+  <string name="pair_code_expires">Кодът изтича след %1$s. Нов код се появява автоматично.</string>
+  <string name="pair_code_waiting">Изчакване на потвърждение…</string>
+  <string name="pair_requesting">Искане на код от сървъра…</string>
+  <string name="pair_qr_description">QR код, който отваря страницата за сдвояване за код %1$s</string>
+  <string name="pair_change_server">Смяна на сървъра</string>
+  <string name="pair_retry">Опитайте отново</string>
+  <string name="pair_failed_network">Сървърът не може да бъде достигнат. Проверете адреса и мрежата на телевизора.</string>
+  <string name="pair_failed_rate_limited">Сървърът поиска да забавите темпото. Опитайте отново след минута.</string>
+  <string name="pair_failed_server">Сървърът има проблем. Опитайте отново по-късно.</string>
+  <string name="pair_failed_expired">Никой не потвърди код в продължение на час, затова телевизорът спря да иска нови. Започнете отначало, когато сте готови.</string>
+  <string name="pair_failed_rejected">Сървърът отказа заявката. Това сървър на StreamTrack TV ли е?</string>
+
+  <!-- Today -->
+  <string name="today_title">Днес</string>
+  <string name="today_screen_time">Време пред екрана</string>
+  <string name="today_key_presses">Натискания на дистанционното</string>
+  <string name="today_sync">Синхронизиране</string>
+  <string name="today_top_apps">Най-използвани приложения</string>
+  <string name="today_no_apps">Днес още няма записано време по приложения.</string>
+  <string name="today_by_hour">Активни часове</string>
+  <string name="today_no_windows">Още няма активни часове.</string>
+  <string name="today_windows">Активно: %1$s</string>
+  <string name="today_goals">Дневни лимити</string>
+  <string name="today_no_goals">Няма зададени лимити. Добавете ги в Настройки.</string>
+  <string name="today_insights">Тази седмица</string>
+  <string name="today_no_insights">Тази седмица няма дълги сесии и телевизорът не е оставал включен.</string>
+  <plurals name="today_binge">
+    <item quantity="one">%1$s в продължение на %2$d час, %3$s</item>
+    <item quantity="other">%1$s в продължение на %2$d часа, %3$s</item>
+  </plurals>
+  <plurals name="today_idle">
+    <item quantity="one">Включен екран без използване на дистанционното в продължение на %1$d час, %2$s</item>
+    <item quantity="other">Включен екран без използване на дистанционното в продължение на %1$d часа, %2$s</item>
+  </plurals>
+  <plurals name="today_setup_missing">
+    <item quantity="one">Настройката не е завършена: %1$d стъпка все още е отворена. Отворете Настройка.</item>
+    <item quantity="other">Настройката не е завършена: %1$d стъпки все още са отворени. Отворете Настройка.</item>
+  </plurals>
+  <!-- Accessibility descriptions (read by TalkBack) -->
+  <plurals name="a11y_percent">
+    <item quantity="one">%1$d процент</item>
+    <item quantity="other">%1$d процента</item>
+  </plurals>
+  <string name="a11y_stat_card">%1$s, %2$s</string>
+  <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
+  <string name="a11y_app_time">%1$s, %2$s</string>
+  <string name="a11y_hourly">Екран включен %1$s, активно %2$s</string>
+  <string name="a11y_hourly_none">Екран включен %1$s, няма активни часове</string>
+  <string name="a11y_goal">%1$s, %2$s, %3$s</string>
+  <string name="goal_state_progress">%1$s · %2$s</string>
+  <string name="history_title">История</string>
+  <string name="history_range_day">Ден</string>
+  <string name="history_range_week">7 дни</string>
+  <string name="history_range_month">30 дни</string>
+  <string name="history_previous">Предишен ден</string>
+  <string name="history_next">Следващ ден</string>
+  <string name="history_today">Днес</string>
+  <string name="history_foreground">Време в приложения</string>
+  <string name="history_by_hour">По часове</string>
+  <string name="history_by_day">По дни</string>
+  <string name="history_legend">Екран включен · време в приложения</string>
+  <string name="history_apps">Приложения</string>
+  <string name="history_filter_hint">Изберете приложение, за да видите само неговото време.</string>
+  <string name="history_filtered">Показва се само %1$s</string>
+  <string name="history_clear_filter">Покажи всички приложения</string>
+  <string name="history_keys">Натискания на дистанционното по бутон</string>
+  <string name="history_no_keys">Няма натискания на дистанционното в този период.</string>
+  <string name="history_empty">В този период нищо не е записано. Преминете към друг ден.</string>
+  <string name="history_yesterday">Вчера</string>
+  <string name="history_this_week">Тази седмица</string>
+  <string name="history_last_week">Миналата седмица</string>
+  <string name="history_this_month">Този месец</string>
+  <string name="history_last_month">Миналия месец</string>
+  <string name="history_previous_week">Предишна седмица</string>
+  <string name="history_next_week">Следваща седмица</string>
+  <string name="history_previous_month">Предишен месец</string>
+  <string name="history_next_month">Следващ месец</string>
+  <string name="history_compare_title">В сравнение с предишния период</string>
+  <string name="history_compare_value">%1$s: %2$s</string>
+  <string name="history_highlights">Основни моменти</string>
+  <string name="history_daily_average">Средно на ден</string>
+  <string name="history_busiest_day">Най-натоварен ден</string>
+  <string name="history_peak_hour">Пиков час</string>
+  <string name="history_busiest_day_value">%1$s, %2$s</string>
+  <string name="history_days">Дни</string>
+  <string name="history_days_hint">Изберете ден, за да го отворите.</string>
+  <string name="history_day_row">%1$s: екран %2$s, приложения %3$s</string>
+  <!-- PIN lock -->
+  <string name="pin_lock_title">Въведете своя ПИН</string>
+  <string name="pin_lock_hint">StreamTrack TV е заключено.</string>
+  <string name="pin_wrong">Грешен ПИН. Опитайте отново.</string>
+  <string name="pin_wait">Твърде много опити. Опитайте отново след %1$s.</string>
+  <string name="pin_too_short">Използвайте от 4 до 8 цифри.</string>
+  <string name="pin_mismatch">Двата ПИН кода се различават. Започнете отначало.</string>
+  <string name="pin_forgot">Забравен ПИН</string>
+  <string name="pin_flow_current">Въведете текущия си ПИН</string>
+  <string name="pin_flow_new">Изберете нов ПИН</string>
+  <string name="pin_flow_repeat">Въведете новия ПИН отново</string>
+  <string name="pin_flow_hint">От 4 до 8 цифри. Използвайте клавиатурата или цифровите бутони на дистанционното.</string>
+  <string name="pin_reset_title">Нулиране на ПИН</string>
+  <string name="pin_reset_requesting">Искане на код от сървъра…</string>
+  <string name="pin_reset_body">Сканирайте кода с телефона си или отворете страницата за нулиране на сайта си StreamTrack TV и въведете кода. Влезте с акаунта, с който е сдвоен този телевизор.</string>
+  <string name="pin_reset_waiting">Изчакване на потвърждение…</string>
+  <string name="pin_reset_qr_description">QR код, който отваря страницата за нулиране на ПИН за код %1$s</string>
+  <string name="pin_reset_failed_unpaired">Този телевизор не е сдвоен или сървърът вече не го познава, затова не може да поиска нулиране. Изчистването на данните на приложението от системните настройки на телевизора премахва ПИН.</string>
+  <string name="pin_reset_failed_network">Сървърът не може да бъде достигнат. Проверете връзката и опитайте отново. ПИН не е променен.</string>
+  <string name="pin_reset_failed_rate_limited">Сървърът поиска да забавите темпото. Опитайте отново след няколко минути.</string>
+  <string name="pin_reset_failed_server">Сървърът има проблем. Опитайте отново по-късно.</string>
+  <string name="pin_reset_failed_expired">Кодът изтече, преди някой да го потвърди. ПИН не е променен.</string>
+  <string name="settings_pin">Заключване с ПИН</string>
+  <string name="settings_pin_helper">Иска ПИН, когато приложението се отвори или се върне.</string>
+  <string name="settings_pin_on">Включено</string>
+  <string name="settings_pin_change">Смяна на ПИН</string>
+  <string name="settings_pin_turn_off">Изключване на ПИН</string>
+  <string name="goal_screen_time">Време пред екрана</string>
+  <string name="goal_progress">%1$s от %2$s</string>
+  <string name="goal_on_track">В рамките на лимита</string>
+  <string name="goal_near_limit">Близо до лимита</string>
+  <string name="goal_exceeded">Над лимита</string>
+  <string name="key_class_dpad">D-Pad</string>
+  <string name="key_class_select">Избор</string>
+  <string name="key_class_back">Назад</string>
+  <string name="key_class_home">Начало</string>
+  <string name="key_class_media">Медия</string>
+  <string name="key_class_volume">Сила на звука</string>
+  <string name="key_class_other">Други</string>
+
+  <!-- Sync status -->
+  <string name="sync_last">Последно синхронизиране: %1$s</string>
+  <string name="sync_last_failed">Последният опит %1$s е неуспешен: %2$s</string>
+  <string name="sync_never">Още не е синхронизирано</string>
+  <string name="sync_next">Следващо синхронизиране: %1$s</string>
+  <string name="sync_next_unknown">Следващо синхронизиране: изчаква мрежа</string>
+  <plurals name="sync_pending">
+    <item quantity="one">%1$d ред чака да бъде качен</item>
+    <item quantity="other">%1$d реда чакат да бъдат качени</item>
+  </plurals>
+  <string name="sync_now">Синхронизирай сега</string>
+
+  <!-- Setup checklist -->
+  <string name="setup_title">Настройка</string>
+  <string name="setup_body">StreamTrack TV се нуждае от три разрешения. Всяко отваря собствения екран с настройки на телевизора. Върнете се тук, когато приключите.</string>
+  <string name="setup_usage_title">Достъп до използването</string>
+  <string name="setup_usage_body">Позволява на приложението да чете колко дълго всяко приложение е на преден план и кога екранът е включен.</string>
+  <string name="setup_accessibility_title">Брояч на дистанционното</string>
+  <string name="setup_accessibility_body">Услуга за достъпност, която брои натисканията на дистанционното по клас. Не може да чете екрана, нито това, което въвеждате.</string>
+  <string name="setup_battery_title">Оптимизация на батерията</string>
+  <string name="setup_battery_body">Поддържа почасовото синхронизиране, докато телевизорът е в режим на готовност.</string>
+  <string name="setup_done">Готово</string>
+  <string name="setup_needed">Необходимо</string>
+  <string name="setup_open">Отвори настройките</string>
+  <string name="setup_manual">Този телевизор няма екран с настройки за това. Изпълнете командата по-долу от компютър с adb и се върнете:</string>
+  <string name="setup_qr_hint">Сканирайте кода с телефона си, за да копирате командата, и я поставете в терминал.</string>
+  <string name="setup_qr_description">QR код с командата adb</string>
+
+  <!-- Privacy -->
+  <string name="privacy_title">Поверителност</string>
+  <string name="privacy_collected_title">Какво се събира</string>
+  <string name="privacy_collected_1">Време на преден план по приложение и час, с името на приложението</string>
+  <string name="privacy_collected_2">Време с включен екран по час</string>
+  <string name="privacy_collected_3">Брой натискания на дистанционното по час и клас бутон</string>
+  <string name="privacy_collected_4">Часовата зона на телевизора</string>
+  <string name="privacy_collected_5">Събития по сигурността: кога е отворено приложението, грешни опити с ПИН и смени на ПИН, с часа</string>
+  <string name="privacy_never_title">Никога не се събира</string>
+  <string name="privacy_never_1">Кой бутон е натиснат, извън неговия клас</string>
+  <string name="privacy_never_2">Въведен текст, пароли или търсения</string>
+  <string name="privacy_never_3">Съдържание на екрана, екранни снимки или заглавия на прозорци</string>
+  <string name="privacy_never_4">Какво гледате в дадено приложение: заглавия, канали или URL адреси</string>
+  <string name="privacy_never_5">Местоположение, микрофон, камера, контакти или акаунти</string>
+  <string name="privacy_never_6">Рекламни идентификатори или каквито и да е данни за трети страни</string>
+  <string name="privacy_never_7">Вашият ПИН или всяка цифра, въведена на екрана за заключване</string>
+  <string name="privacy_payload_title">Следващо качване</string>
+  <plurals name="privacy_payload_body">
+    <item quantity="one">Това е точният JSON, който следващото синхронизиране изпраща до сървъра ви, %1$d ред. Времевият печат се задава при изпращането.</item>
+    <item quantity="other">Това е точният JSON, който следващото синхронизиране изпраща до сървъра ви, %1$d реда. Времевият печат се задава при изпращането.</item>
+  </plurals>
+  <plurals name="privacy_rejected_rows">
+    <item quantity="one">Сървърът отхвърли %1$d ред самостоятелно. Той е оставен настрана и се изпраща отново само ако стойността му се промени.</item>
+    <item quantity="other">Сървърът отхвърли %1$d реда един по един. Те са оставени настрана и се изпращат отново само ако стойностите им се променят.</item>
+  </plurals>
+  <string name="privacy_payload_empty">Нищо не чака да бъде качено.</string>
+  <string name="privacy_events_title">Чакащи събития по сигурността</string>
+  <string name="privacy_events_empty">Няма събития по сигурността, които чакат да бъдат качени.</string>
+  <plurals name="privacy_events_body">
+    <item quantity="one">%1$d събитие по сигурността чака. Точно това ще получи сървърът:</item>
+    <item quantity="other">%1$d събития по сигурността чакат. Точно това ще получи сървърът:</item>
+  </plurals>
+
+  <!-- Settings -->
+  <string name="settings_title">Настройки</string>
+  <string name="settings_interval">Интервал на синхронизиране</string>
+  <string name="settings_interval_helper">Колко често телевизорът качва данни. Натиснете, за да промените.</string>
+  <string name="settings_screen_limit">Дневен лимит за времето пред екрана</string>
+  <string name="settings_off">Изключено</string>
+  <string name="settings_theme">Тема</string>
+  <string name="settings_theme_dark">Тъмна</string>
+  <string name="settings_theme_light">Светла</string>
+  <string name="settings_language">Език</string>
+  <string name="settings_language_system">Системен по подразбиране</string>
+  <string name="settings_server">Сървър</string>
+  <string name="settings_server_helper">Смяната на сървъра премахва сдвояването на този телевизор.</string>
+  <string name="settings_apps">Приложения</string>
+  <string name="settings_apps_helper">Изключете приложения от проследяването или задайте дневен лимит за всяко приложение.</string>
+  <plurals name="settings_apps_value">
+    <item quantity="one">%1$d изключено</item>
+    <item quantity="other">%1$d изключени</item>
+  </plurals>
+  <string name="settings_unpair">Премахни сдвояването на този телевизор</string>
+  <string name="settings_unpair_helper">Спира синхронизирането. Локалните данни остават на телевизора.</string>
+  <string name="settings_delete">Изтрий локалните данни</string>
+  <string name="settings_delete_helper">Премахва всички часове, съхранени на този телевизор. Данните, които вече са на сървъра ви, остават там.</string>
+  <string name="settings_demo">Зареди демо седмица</string>
+  <string name="settings_demo_helper">Само за debug версии: замества локалните данни с генерирана седмица.</string>
+  <string name="settings_run">Изпълни</string>
+  <string name="confirm_unpair_title">Да се премахне ли сдвояването на този телевизор?</string>
+  <string name="confirm_unpair_body">Телевизорът спира синхронизирането и показва екрана за сдвояване. За ново сдвояване ви трябва нов код от сървъра.</string>
+  <string name="confirm_delete_title">Да се изтрият ли локалните данни?</string>
+  <string name="confirm_delete_body">Всички часове на използване, броячи на бутони и имена на приложения, съхранени на този телевизор, се премахват. Това не може да бъде отменено.</string>
+  <string name="confirm_server_title">Да се смени ли сървърът?</string>
+  <string name="confirm_server_body">Сдвояването на този телевизор с %1$s ще бъде премахнато.</string>
+  <string name="confirm_yes">Потвърди</string>
+  <string name="confirm_cancel">Отказ</string>
+  <string name="apps_title">Приложения</string>
+  <string name="apps_body">Изключените приложения никога не се записват и качват, а съхранените им часове на този телевизор се премахват.</string>
+  <string name="apps_tracked">Проследявани</string>
+  <string name="apps_excluded">Изключени</string>
+  <string name="apps_limit">Лимит: %1$s</string>
+  <string name="apps_empty">Още няма видени приложения.</string>
+  <string name="back">Назад</string>
+  <string name="settings_on">Включено</string>
+  <string name="settings_weekend_value">Стойност за почивни дни</string>
+  <string name="settings_bedtime">Час за лягане</string>
+  <string name="settings_bedtime_helper">Напомняне, докато телевизорът е включен в този интервал. Натиснете, за да зададете началото и края.</string>
+  <string name="settings_bedtime_value">%1$s до %2$s</string>
+  <string name="settings_reminders">Напомняния</string>
+  <string name="settings_reminders_helper">Банер при 80%% и 100%% от лимита и в часа за лягане. Лимитите остават активни, когато напомнянията са изключени.</string>
+  <string name="entry_minutes_helper">Въведете минути от 1 до 1440, след което натиснете отметката.</string>
+  <string name="entry_clock_helper">Въведете часа като ЧЧММ, например 2230, след което натиснете отметката.</string>
+  <string name="entry_error_minutes">Въведете от 1 до 1440 минути. Старата стойност остава.</string>
+  <string name="entry_error_clock">Въведете час от 0000 до 2359. Старата стойност остава.</string>
+  <string name="entry_remove">Премахни</string>
+  <string name="settings_screen_limit_weekend">Лимит за времето пред екрана, почивни дни</string>
+  <string name="settings_weekend_value_set">Почивни дни: %1$s</string>
+  <string name="entry_app_limit">Лимит за %1$s</string>
+  <string name="entry_app_limit_weekend">Лимит за %1$s, почивни дни</string>
+  <string name="entry_bedtime_start">Часът за лягане започва</string>
+  <string name="entry_bedtime_end">Часът за лягане свършва</string>
+
+  <!-- About -->
+  <string name="about_title">Относно</string>
+  <string name="about_version">Версия %1$s (%2$d)</string>
+  <string name="about_body">Статистика за използването на Android TV с отворен код. Данните ви отиват само на сървъра, с който сдвоявате.</string>
+  <string name="about_license">Издадено под лиценза MIT.</string>
+  <string name="about_fonts">Шрифтове: Inter и Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Къде да пази StreamTrack данните ви?</string>
+  <string name="storage_body">Можете да промените това по-късно в Настройки.</string>
+  <string name="storage_local">Само на този телевизор</string>
+  <string name="storage_local_body">Използването остава на този телевизор и нищо не се изпраща. Данните, по-стари от 365 дни, се изтриват. Можете да свържете сървър по-късно.</string>
+  <string name="storage_server">Изпращай към моя сървър</string>
+  <string name="storage_server_body">Телевизорът качва почасови общи стойности на сървъра, който сте настроили. След това сдвоявате телевизора с него.</string>
+  <string name="settings_connect">Свързване със сървър</string>
+  <string name="settings_connect_helper">Качете данните на този телевизор на сървъра, който сте настроили, след което сдвоете телевизора с него.</string>
+</resources>

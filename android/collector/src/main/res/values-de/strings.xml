@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">StreamTrack-TV-Fernbedienungszähler</string>
+  <string name="key_press_service_description">Zählt Tastendrücke der Fernbedienung nur nach Klasse: D-Pad, Auswahl, Zurück, Home, Medien, Lautstärke oder Sonstige. Er kann eine kurze Erinnerung zu einem Limit oder zur Schlafenszeit anzeigen. Er erfasst nie, welche Taste gedrückt wurde, liest weder Text noch Bildschirminhalt und blockiert keine Taste.</string>
+  <string name="reminder_screen_near">Bildschirmzeit: heute noch %1$s übrig.</string>
+  <string name="reminder_screen_full">Das heutige Limit für die Bildschirmzeit ist aufgebraucht.</string>
+  <string name="reminder_app_near">%1$s: heute noch %2$s übrig.</string>
+  <string name="reminder_app_full">%1$s: Das heutige Limit ist aufgebraucht.</string>
+  <string name="reminder_bedtime">Es ist Schlafenszeit. Schalten Sie den Fernseher doch aus.</string>
+  <string name="reminder_duration_minutes">%1$d Min.</string>
+  <string name="reminder_duration_hours">%1$d Std. %2$d Min.</string>
+</resources>

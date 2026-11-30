@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">StreamTrack TV fjärrräknare</string>
+  <string name="key_press_service_description">Räknar bara knapptryck på fjärren per klass: D-Pad, välj, tillbaka, hem, media, volym eller övrigt. Den kan visa en kort påminnelse om en gräns eller läggdags. Den registrerar aldrig vilken knapp som trycktes, läser aldrig text eller skärminnehåll och blockerar aldrig en knapp.</string>
+  <string name="reminder_screen_near">Skärmtid: %1$s kvar idag.</string>
+  <string name="reminder_screen_full">Dagens gräns för skärmtid är förbrukad.</string>
+  <string name="reminder_app_near">%1$s: %2$s kvar idag.</string>
+  <string name="reminder_app_full">%1$s: dagens gräns är förbrukad.</string>
+  <string name="reminder_bedtime">Det är läggdags. Överväg att stänga av TV:n.</string>
+  <string name="reminder_duration_minutes">%1$d min</string>
+  <string name="reminder_duration_hours">%1$d h %2$d min</string>
+</resources>

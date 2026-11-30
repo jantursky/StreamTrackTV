@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="key_press_service_label">StreamTrack TV 遥控器计数</string>
+  <string name="key_press_service_description">只按类别统计遥控器按键：D-Pad、确认、返回、主页、媒体、音量或其他。它可以显示关于限额或就寝时间的简短提醒。它不会记录具体按了哪个键，不会读取文字或屏幕内容，也不会拦截任何按键。</string>
+  <string name="reminder_screen_near">屏幕时间：今天还剩 %1$s。</string>
+  <string name="reminder_screen_full">今天的屏幕时间限额已用完。</string>
+  <string name="reminder_app_near">%1$s：今天还剩 %2$s。</string>
+  <string name="reminder_app_full">%1$s：今天的限额已用完。</string>
+  <string name="reminder_bedtime">就寝时间到了。请考虑关掉电视。</string>
+  <string name="reminder_duration_minutes">%1$d 分钟</string>
+  <string name="reminder_duration_hours">%1$d 小时 %2$d 分钟</string>
+</resources>
