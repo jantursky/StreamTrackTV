@@ -7,7 +7,7 @@ import { DeviceFilter } from '@/components/client/DeviceFilter'
 import { Headline } from '@/components/ui/Headline'
 import { Empty, Panel } from '@/components/ui/Panel'
 import { appShares, screenByHour, selectBuckets, totals } from '@/lib/analytics/aggregate'
-import type { Buckets } from '@/lib/data/types'
+import type { Buckets, DayBuckets } from '@/lib/data/types'
 import {
   formatDay,
   formatDuration,
@@ -18,7 +18,7 @@ import {
   formatSpanLabel,
 } from '@/lib/i18n/format'
 import { addDays, addMonths, isIsoDay, isIsoMonth, lastDayOfMonth, monthGrid, monthOf } from '@/lib/time/days'
-import { formatSpan, param, parseSpan, rangeLength, type DayRange } from '@/lib/time/range'
+import { DAY_GRAIN_MIN_DAYS, formatSpan, param, parseSpan, rangeLength, type DayRange } from '@/lib/time/range'
 import { withParams } from '@/lib/url'
 import { viewContext, type ViewContext, type Workspace } from '@/lib/workspace'
 import type { ViewProps } from './types'
@@ -39,7 +39,7 @@ function SpanSummary({
   ws: Workspace
   ctx: ViewContext
   span: DayRange
-  buckets: Buckets
+  buckets: Buckets | DayBuckets
   /** The day panel already names the day in its heading. */
   titled?: boolean
 }) {
@@ -91,12 +91,20 @@ export async function CalendarView({ ws, params, path }: ViewProps) {
   const b = parseSpan(param(params, 'b'), ctx.today)
   const compareRequested = param(params, 'a') !== undefined || param(params, 'b') !== undefined
 
-  const [monthBuckets, dayBuckets, aBuckets, bBuckets] = await Promise.all([
+  // A compare side over 31 days reads the per-day rollup: its totals and apps need no hour. Its hour-of-day
+  // chart needs hourly rows, so the chart is shown only when both sides are short enough to read them.
+  const longSpan = (span: DayRange | null): span is DayRange => span !== null && rangeLength(span) > DAY_GRAIN_MIN_DAYS
+  const shortSpan = (span: DayRange | null): span is DayRange => span !== null && !longSpan(span)
+  const [monthBuckets, dayBuckets, aHourly, bHourly, aDays, bDays] = await Promise.all([
     source.buckets({ from: `${month}-01`, to: monthEnd < ctx.today ? monthEnd : ctx.today }, ctx.deviceIds),
     day ? source.buckets({ from: day, to: day }, ctx.deviceIds) : null,
-    a ? source.buckets(a, ctx.deviceIds) : null,
-    b ? source.buckets(b, ctx.deviceIds) : null,
+    shortSpan(a) ? source.buckets(a, ctx.deviceIds) : null,
+    shortSpan(b) ? source.buckets(b, ctx.deviceIds) : null,
+    longSpan(a) ? source.dayBuckets(a, ctx.deviceIds) : null,
+    longSpan(b) ? source.dayBuckets(b, ctx.deviceIds) : null,
   ])
+  const aBuckets: Buckets | DayBuckets | null = aHourly ?? aDays
+  const bBuckets: Buckets | DayBuckets | null = bHourly ?? bDays
 
   const perDay = new Map<string, number>()
   for (const row of monthBuckets.screen) perDay.set(row.day, (perDay.get(row.day) ?? 0) + row.screenOnMs)
@@ -215,17 +223,19 @@ export async function CalendarView({ ws, params, path }: ViewProps) {
                 { name: formatSpanLabel(b, locale), tone: 2 },
               ]}
             />
-            <BarChart
-              caption={t('overview.hourly')}
-              labels={HOURS}
-              series={[
-                { name: formatSpanLabel(a, locale), tone: 0, values: hourlyAverage(aBuckets, a) },
-                { name: formatSpanLabel(b, locale), tone: 2, values: hourlyAverage(bBuckets, b) },
-              ]}
-              ticks={durationTicks(Math.max(...hourlyAverage(aBuckets, a), ...hourlyAverage(bBuckets, b), 1))}
-              format={(v) => formatDurationShort(v, t)}
-              labelEvery={3}
-            />
+            {aHourly && bHourly && (
+              <BarChart
+                caption={t('overview.hourly')}
+                labels={HOURS}
+                series={[
+                  { name: formatSpanLabel(a, locale), tone: 0, values: hourlyAverage(aHourly, a) },
+                  { name: formatSpanLabel(b, locale), tone: 2, values: hourlyAverage(bHourly, b) },
+                ]}
+                ticks={durationTicks(Math.max(...hourlyAverage(aHourly, a), ...hourlyAverage(bHourly, b), 1))}
+                format={(v) => formatDurationShort(v, t)}
+                labelEvery={3}
+              />
+            )}
           </div>
         ) : (
           compareRequested && (

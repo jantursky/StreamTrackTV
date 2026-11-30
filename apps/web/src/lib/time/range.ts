@@ -14,6 +14,8 @@ export type SearchParams = Record<string, string | string[] | undefined>
 
 /** Longest custom range, so one request never pulls more than a year of buckets. */
 export const MAX_RANGE_DAYS = 366
+/** Longer ranges read the per-day rollup, and show no hour-of-day chart, because no hour is needed for their totals. */
+export const DAY_GRAIN_MIN_DAYS = 31
 
 export function param(params: SearchParams, key: string): string | undefined {
   const value = params[key]
