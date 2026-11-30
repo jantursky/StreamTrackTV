@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.jantursky.streamtracktv.core.model.SyncInterval
 import com.jantursky.streamtracktv.data.settings.Settings
+import com.jantursky.streamtracktv.data.settings.StorageChoice
 import com.jantursky.streamtracktv.ui.UiGraph
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.SharingStarted
@@ -75,6 +76,9 @@ class SettingsViewModel(private val graph: UiGraph, ownPackage: String) : ViewMo
 
     /** Forgets the device token; the root then shows pairing with the server address filled in. */
     fun unpair() = launch { graph.credentials.clear() }
+
+    /** Leaves local-only mode: the start screen then asks for the server and pairing. */
+    fun connectServer() = launch { graph.settings.setStorageChoice(StorageChoice.SERVER) }
 
     fun deleteLocalData() = launch { graph.usage.deleteAll() }
 

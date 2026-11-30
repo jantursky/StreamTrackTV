@@ -20,8 +20,12 @@ import java.time.LocalDate
 /** Result of the last sync run, shown on the dashboard. */
 data class SyncRecord(val atMs: Long, val ok: Boolean, val message: String?)
 
+/** Where the TV keeps its data: on this TV only, or uploaded to the server the owner set up. `null` until chosen. */
+enum class StorageChoice { LOCAL, SERVER }
+
 data class Settings(
     val serverUrl: String? = null,
+    val storageChoice: StorageChoice? = null,
     val syncIntervalMinutes: Int = SyncInterval.DEFAULT_MINUTES,
     val excludedPackages: Set<String> = emptySet(),
     val screenLimitMinutes: Int? = null,
@@ -78,6 +82,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         store.edit { prefs ->
             if (url == null) prefs.remove(SERVER_URL) else prefs[SERVER_URL] = url
         }
+
+    suspend fun setStorageChoice(choice: StorageChoice) = store.edit { it[STORAGE_CHOICE] = choice.name }
 
     suspend fun setSyncInterval(minutes: Int) = store.edit { it[SYNC_INTERVAL] = SyncInterval.clamp(minutes) }
 
@@ -161,6 +167,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     private fun Preferences.toSettings() =
         Settings(
             serverUrl = this[SERVER_URL],
+            storageChoice = this[STORAGE_CHOICE]?.let { name -> StorageChoice.entries.firstOrNull { it.name == name } },
             syncIntervalMinutes = this[SYNC_INTERVAL] ?: SyncInterval.DEFAULT_MINUTES,
             excludedPackages = this[EXCLUDED].orEmpty(),
             screenLimitMinutes = this[SCREEN_LIMIT],
@@ -182,6 +189,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     private companion object {
         val SERVER_URL = stringPreferencesKey("server_url")
+        val STORAGE_CHOICE = stringPreferencesKey("storage_choice")
         val SYNC_INTERVAL = intPreferencesKey("sync_interval_minutes")
         val EXCLUDED = stringSetPreferencesKey("excluded_packages")
         val SCREEN_LIMIT = intPreferencesKey("screen_limit_minutes")

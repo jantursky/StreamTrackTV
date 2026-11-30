@@ -58,9 +58,9 @@ class SyncWorkerTest {
                     workerClassName: String,
                     workerParameters: WorkerParameters,
                 ) =
-                    SyncWorker(appContext, workerParameters, collect, engine, retries::add) { cutoff ->
+                    SyncWorker(appContext, workerParameters, collect, engine, retries::add, { cutoff ->
                         stores.usage.pruneSent(cutoff)
-                    }
+                    }, { cutoff -> stores.usage.pruneUnsent(cutoff) })
             }
         return TestListenableWorkerBuilder<SyncWorker>(context).setWorkerFactory(factory).build().doWork()
     }
@@ -103,6 +103,20 @@ class SyncWorkerTest {
         scheduler.cancel()
         assertTrue(workManager.getWorkInfosForUniqueWork(SyncScheduler.RETRY_NAME).get().all { it.state == WorkInfo.State.CANCELLED })
     }
+
+    @Test
+    fun `a TV without a server keeps recent unsent rows and deletes the ones older than a year`() =
+        runTest {
+            val stores = Stores(backgroundScope, folder.newFolder())
+            stores.usage.record(BucketSet(screen = listOf(ScreenBucket(HourSlot(LocalDate.parse("2020-01-01"), 1), 1000))))
+            assertEquals(ListenableWorker.Result.success(), run(ok, stores))
+            val kept =
+                stores.usage
+                    .pending()
+                    .screen
+                    .map { it.slot.day }
+            assertEquals(listOf(LocalDate.parse("2026-11-08")), kept)
+        }
 
     @Test
     fun `a revoked device ends the run quietly`() =

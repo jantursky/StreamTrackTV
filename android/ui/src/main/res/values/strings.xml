@@ -271,4 +271,12 @@
   <string name="about_body">Open-source usage analytics for Android TV. Your data goes only to the server you pair with.</string>
   <string name="about_license">Released under the MIT License.</string>
   <string name="about_fonts">Fonts: Inter and Inter Tight, SIL Open Font License 1.1.</string>
+  <string name="storage_title">Where should StreamTrack keep your data?</string>
+  <string name="storage_body">You can change this later in Settings.</string>
+  <string name="storage_local">Keep it on this TV only</string>
+  <string name="storage_local_body">Usage stays on this TV and nothing is sent. Data older than 365 days is deleted. You can connect a server later.</string>
+  <string name="storage_server">Send it to my server</string>
+  <string name="storage_server_body">The TV uploads hourly totals to the server you set up. You pair the TV with it next.</string>
+  <string name="settings_connect">Connect to a server</string>
+  <string name="settings_connect_helper">Upload this TV\'s data to the server you set up, then pair the TV with it.</string>
 </resources>

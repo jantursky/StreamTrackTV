@@ -28,6 +28,7 @@ import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.jantursky.streamtracktv.collector.PackageManagerAppCatalog
 import com.jantursky.streamtracktv.data.settings.Settings
+import com.jantursky.streamtracktv.data.settings.StorageChoice
 import com.jantursky.streamtracktv.ui.R
 import com.jantursky.streamtracktv.ui.UiGraph
 import com.jantursky.streamtracktv.ui.components.AppIcon
@@ -54,6 +55,7 @@ class SettingsActions(
     val deleteLocalData: () -> Unit,
     val loadDemoWeek: (() -> Unit)?,
     val openPin: (PinFlowMode) -> Unit = {},
+    val connectServer: () -> Unit = {},
 )
 
 /** The entry screen before [edit] in the same flow, or null for the list it was opened from. */
@@ -97,6 +99,7 @@ fun SettingsRoute(viewModel: SettingsViewModel, graph: UiGraph, demoAvailable: B
                 deleteLocalData = viewModel::deleteLocalData,
                 loadDemoWeek = if (demoAvailable) viewModel::loadDemoWeek else null,
                 openPin = { pinMode = it },
+                connectServer = viewModel::connectServer,
             ),
         )
     }
@@ -244,18 +247,29 @@ fun SettingsScreen(model: SettingsModel, actions: SettingsActions) {
             )
         }
         pinRows(model.pinEnabled, actions.openPin)
-        item {
-            OptionRow(
-                stringResource(R.string.settings_server),
-                settings.serverUrl.orEmpty(),
-                { pending = Pending.CHANGE_SERVER },
-                helper = stringResource(R.string.settings_server_helper),
-            )
-        }
-        item {
-            OptionRow(stringResource(R.string.settings_unpair), "", {
-                pending = Pending.UNPAIR
-            }, helper = stringResource(R.string.settings_unpair_helper))
+        if (settings.storageChoice == StorageChoice.LOCAL) {
+            item {
+                OptionRow(
+                    stringResource(R.string.settings_connect),
+                    "",
+                    { actions.connectServer() },
+                    helper = stringResource(R.string.settings_connect_helper),
+                )
+            }
+        } else {
+            item {
+                OptionRow(
+                    stringResource(R.string.settings_server),
+                    settings.serverUrl.orEmpty(),
+                    { pending = Pending.CHANGE_SERVER },
+                    helper = stringResource(R.string.settings_server_helper),
+                )
+            }
+            item {
+                OptionRow(stringResource(R.string.settings_unpair), "", {
+                    pending = Pending.UNPAIR
+                }, helper = stringResource(R.string.settings_unpair_helper))
+            }
         }
         item {
             OptionRow(stringResource(R.string.settings_delete), "", {

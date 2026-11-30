@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-01
+
+### Added
+
+- TV: the first start asks whether to keep data on this TV only or to send it to a server. Without a server nothing leaves the TV, and unsent data older than 365 days is deleted. Settings offers Connect to a server later.
+
 ## [1.6.1] - 2026-12-01
 
 ### Changed

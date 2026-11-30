@@ -31,6 +31,8 @@ class SyncWorker(
     private val retryAfter: (seconds: Long) -> Unit,
     /** Deletes uploaded rows older than the cutoff day, called after each successful upload. */
     private val prune: suspend (cutoff: LocalDate) -> Unit,
+    /** Deletes unsent rows older than the cutoff while the TV is not paired: local-only data that no sync clears. */
+    private val pruneUnsent: suspend (cutoff: LocalDate) -> Unit = {},
 ) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {
         try {
@@ -44,7 +46,12 @@ class SyncWorker(
                 Result.success()
             }
 
-            SyncOutcome.NotPaired, SyncOutcome.Unauthorized -> {
+            SyncOutcome.NotPaired -> {
+                pruneUnsent(LocalDate.now(ZoneId.systemDefault()).minusDays(LOCAL_RETENTION_DAYS))
+                Result.success()
+            }
+
+            SyncOutcome.Unauthorized -> {
                 Result.success()
             }
 
@@ -63,6 +70,9 @@ class SyncWorker(
 
 /** Uploaded rows stay on the TV this many days, then are deleted; unsent rows are kept whatever their age. */
 const val UPLOADED_RETENTION_DAYS: Long = 90
+
+/** Data kept on a TV that is not connected to a server, unsent rows included, is deleted after this many days. */
+const val LOCAL_RETENTION_DAYS: Long = 365
 
 /** Periodic sync on the user's interval with exponential backoff, plus "sync now". */
 class SyncScheduler(private val workManager: WorkManager) {

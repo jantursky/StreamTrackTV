@@ -96,6 +96,9 @@ class UsageRepository(private val dao: BucketDao) {
     /** Deletes uploaded rows from before [cutoff], the day that must stay on the TV for the last 90 days. */
     suspend fun pruneSent(cutoff: LocalDate) = dao.pruneSentBefore(cutoff.toString())
 
+    /** Deletes rows that were never sent and are older than [cutoff]; only for a TV that keeps its data locally. */
+    suspend fun pruneUnsent(cutoff: LocalDate) = dao.pruneUnsentBefore(cutoff.toString())
+
     /** Drops usage and screen rows of the days from [from] to [to], inclusive. Used when the zone changes. */
     suspend fun deleteDays(from: LocalDate, to: LocalDate) = dao.deleteWindow(from.toString(), to.toString())
 
