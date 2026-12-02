@@ -179,6 +179,12 @@
   <string name="setup_qr_hint">Scanează codul cu telefonul pentru a copia comanda, apoi lipește-o într-un terminal.</string>
   <string name="setup_qr_description">Cod QR cu comanda adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Permisiunea contorului de telecomandă</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV folosește acest serviciu de accesibilitate doar pentru a număra apăsările de pe telecomandă pe clase: D-Pad, selectare, înapoi, acasă, media, volum sau altele. Nu înregistrează niciodată ce tastă a fost apăsată, nu citește ecranul sau textul și nu blochează nicio tastă. Poate afișa un memento scurt despre o limită sau ora de culcare. Acceptă pentru a deschide setările și a activa serviciul, sau refuză.</string>
+  <string name="disclosure_accessibility_agree">Sunt de acord, deschide setările</string>
+  <string name="disclosure_accessibility_decline">Nu, mulțumesc</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Confidențialitate</string>
   <string name="privacy_collected_title">Ce se colectează</string>

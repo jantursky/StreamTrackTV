@@ -111,13 +111,13 @@
   <string name="pin_lock_hint">StreamTrack TV on lukittu.</string>
   <string name="pin_wrong">Väärä PIN-koodi. Yritä uudelleen.</string>
   <string name="pin_wait">Liian monta yritystä. Yritä uudelleen %1$s kuluttua.</string>
-  <string name="pin_too_short">Käytä 4-8 numeroa.</string>
+  <string name="pin_too_short">Käytä 4–8 numeroa.</string>
   <string name="pin_mismatch">Kaksi PIN-koodia eivät täsmää. Aloita alusta.</string>
   <string name="pin_forgot">PIN-koodi unohtunut</string>
   <string name="pin_flow_current">Anna nykyinen PIN-koodi</string>
   <string name="pin_flow_new">Valitse uusi PIN-koodi</string>
   <string name="pin_flow_repeat">Anna uusi PIN-koodi uudelleen</string>
-  <string name="pin_flow_hint">4-8 numeroa. Käytä numeronäppäimistöä tai kaukosäätimen numeronäppäimiä.</string>
+  <string name="pin_flow_hint">4–8 numeroa. Käytä numeronäppäimistöä tai kaukosäätimen numeronäppäimiä.</string>
   <string name="pin_reset_title">Nollaa PIN-koodi</string>
   <string name="pin_reset_requesting">Pyydetään koodia palvelimelta…</string>
   <string name="pin_reset_body">Skannaa koodi puhelimellasi tai avaa nollaussivu StreamTrack TV -sivustollasi ja anna koodi. Kirjaudu sisään tilillä, johon tämä televisio on liitetty.</string>
@@ -173,6 +173,12 @@
   <string name="setup_manual">Tässä televisiossa ei ole tähän asetusnäyttöä. Suorita alla oleva komento tietokoneelta, jossa on adb, ja palaa sitten tänne:</string>
   <string name="setup_qr_hint">Skannaa koodi puhelimellasi kopioidaksesi komennon ja liitä se sitten päätteeseen.</string>
   <string name="setup_qr_description">QR-koodi, jossa on adb-komento</string>
+
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Kaukosäätimen laskurin lupa</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV käyttää tätä saavutettavuuspalvelua vain kaukosäätimen painallusten laskemiseen luokittain: D-Pad, valinta, takaisin, koti, media, äänenvoimakkuus tai muu. Se ei koskaan tallenna, mitä näppäintä painettiin, ei lue ruutua eikä tekstiä, eikä estä yhtään näppäintä. Se voi näyttää lyhyen muistutuksen rajasta tai nukkumaanmenoajasta. Hyväksy avataksesi asetukset ja ottaaksesi palvelun käyttöön, tai hylkää.</string>
+  <string name="disclosure_accessibility_agree">Hyväksyn, avaa asetukset</string>
+  <string name="disclosure_accessibility_decline">Ei kiitos</string>
 
   <!-- Privacy -->
   <string name="privacy_title">Tietosuoja</string>
@@ -255,10 +261,10 @@
   <string name="settings_bedtime_value">%1$s - %2$s</string>
   <string name="settings_reminders">Muistutukset</string>
   <string name="settings_reminders_helper">Banneri rajan 80 %% ja 100 %% kohdalla sekä nukkumaanmenoaikana. Rajat pysyvät voimassa, kun muistutukset ovat pois päältä.</string>
-  <string name="entry_minutes_helper">Kirjoita minuutit väliltä 1-1440 ja paina sitten valintamerkkiä.</string>
+  <string name="entry_minutes_helper">Kirjoita minuutit väliltä 1–1440 ja paina sitten valintamerkkiä.</string>
   <string name="entry_clock_helper">Kirjoita aika muodossa HHMM, esimerkiksi 2230, ja paina sitten valintamerkkiä.</string>
-  <string name="entry_error_minutes">Anna 1-1440 minuuttia. Vanha arvo säilyy.</string>
-  <string name="entry_error_clock">Anna kellonaika väliltä 0000-2359. Vanha arvo säilyy.</string>
+  <string name="entry_error_minutes">Anna 1–1440 minuuttia. Vanha arvo säilyy.</string>
+  <string name="entry_error_clock">Anna kellonaika väliltä 0000–2359. Vanha arvo säilyy.</string>
   <string name="entry_remove">Poista</string>
   <string name="settings_screen_limit_weekend">Ruutuaikaraja, viikonloppu</string>
   <string name="settings_weekend_value_set">Viikonloppu: %1$s</string>

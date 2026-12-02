@@ -2,6 +2,7 @@ package com.jantursky.streamtracktv.ui.setup
 
 import android.content.ActivityNotFoundException
 import android.content.Context
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -84,6 +85,7 @@ fun SetupScreen(statuses: List<RequirementStatus>, onOpen: (RequirementStatus) -
 private fun RequirementCard(status: RequirementStatus, onOpen: (RequirementStatus) -> Boolean) {
     val palette = LocalPalette.current
     var manual by remember(status.requirement) { mutableStateOf(status.settingsIntent == null) }
+    var disclosing by remember(status.requirement) { mutableStateOf(false) }
     Column(Modifier.fillMaxWidth()) {
         FocusSurface(onClick = null, modifier = Modifier.fillMaxWidth()) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -112,7 +114,60 @@ private fun RequirementCard(status: RequirementStatus, onOpen: (RequirementStatu
         }
         if (!status.granted && status.settingsIntent != null) {
             Spacer(Modifier.height(12.dp))
-            PillButton(stringResource(R.string.setup_open), onClick = { manual = !onOpen(status) }, primary = true)
+            if (status.requirement == Requirement.ACCESSIBILITY && disclosing) {
+                AccessibilityDisclosure(
+                    onAgree = {
+                        disclosing = false
+                        manual = !onOpen(status)
+                    },
+                    onDecline = { disclosing = false },
+                )
+            } else {
+                PillButton(
+                    stringResource(R.string.setup_open),
+                    onClick = {
+                        if (status.requirement == Requirement.ACCESSIBILITY) {
+                            disclosing = true
+                        } else {
+                            manual = !onOpen(status)
+                        }
+                    },
+                    primary = true,
+                )
+            }
+        }
+    }
+}
+
+/**
+ * Prominent disclosure shown before the accessibility settings open. Consent needs the explicit
+ * "Agree" button. Back, or any other way of leaving, is a decline: nothing is opened and nothing is consented to.
+ */
+@Composable
+private fun AccessibilityDisclosure(onAgree: () -> Unit, onDecline: () -> Unit) {
+    val palette = LocalPalette.current
+    BackHandler(onBack = onDecline)
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .background(palette.canvas, RoundedIcon)
+            .padding(16.dp),
+    ) {
+        Text(
+            stringResource(R.string.disclosure_accessibility_title),
+            style = MaterialTheme.typography.titleMedium,
+            color = palette.ink,
+        )
+        Spacer(Modifier.height(8.dp))
+        Text(
+            stringResource(R.string.disclosure_accessibility_body),
+            style = MaterialTheme.typography.bodyMedium,
+            color = palette.text,
+        )
+        Spacer(Modifier.height(16.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            PillButton(stringResource(R.string.disclosure_accessibility_agree), onClick = onAgree, primary = true)
+            PillButton(stringResource(R.string.disclosure_accessibility_decline), onClick = onDecline)
         }
     }
 }

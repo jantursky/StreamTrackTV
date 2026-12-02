@@ -169,6 +169,12 @@
   <string name="setup_qr_hint">スマートフォンでコードをスキャンしてコマンドをコピーし、ターミナルに貼り付けてください。</string>
   <string name="setup_qr_description">adb コマンドを含む QR コード</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">リモコンカウンターの許可</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV は、このユーザー補助サービスをリモコンの押下をクラス別（D-Pad、決定、戻る、ホーム、メディア、音量など）に数えるためだけに使用します。どのキーが押されたかは記録せず、画面や入力テキストを読み取らず、キーをブロックすることもありません。制限や就寝時刻に関する短いリマインダーを表示することがあります。同意して設定を開きサービスをオンにするか、拒否してください。</string>
+  <string name="disclosure_accessibility_agree">同意して設定を開く</string>
+  <string name="disclosure_accessibility_decline">いいえ</string>
+
   <!-- Privacy -->
   <string name="privacy_title">プライバシー</string>
   <string name="privacy_collected_title">収集する情報</string>

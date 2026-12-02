@@ -174,6 +174,12 @@
   <string name="setup_qr_hint">Σαρώστε τον κωδικό με το τηλέφωνό σας για να αντιγράψετε την εντολή και επικολλήστε την σε ένα τερματικό.</string>
   <string name="setup_qr_description">Κωδικός QR με την εντολή adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Άδεια μετρητή τηλεχειριστηρίου</string>
+  <string name="disclosure_accessibility_body">Το StreamTrack TV χρησιμοποιεί αυτήν την υπηρεσία προσβασιμότητας μόνο για να μετρά τα πατήματα του τηλεχειριστηρίου ανά κατηγορία: D-Pad, επιλογή, πίσω, αρχική, πολυμέσα, ένταση ή άλλο. Δεν καταγράφει ποιο πλήκτρο πατήθηκε, δεν διαβάζει την οθόνη ή κείμενο και δεν μπλοκάρει κανένα πλήκτρο. Μπορεί να εμφανίζει μια σύντομη υπενθύμιση για όριο ή ώρα ύπνου. Συμφωνήστε για να ανοίξετε τις ρυθμίσεις και να ενεργοποιήσετε την υπηρεσία, ή αρνηθείτε.</string>
+  <string name="disclosure_accessibility_agree">Συμφωνώ, άνοιγμα ρυθμίσεων</string>
+  <string name="disclosure_accessibility_decline">Όχι, ευχαριστώ</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Απόρρητο</string>
   <string name="privacy_collected_title">Τι συλλέγεται</string>

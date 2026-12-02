@@ -169,6 +169,12 @@
   <string name="setup_qr_hint">สแกนรหัสด้วยโทรศัพท์เพื่อคัดลอกคำสั่ง แล้ววางในเทอร์มินัล</string>
   <string name="setup_qr_description">คิวอาร์โค้ดที่มีคำสั่ง adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">สิทธิ์ตัวนับรีโมต</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV ใช้บริการการเข้าถึงนี้เพื่อนับการกดรีโมตตามประเภทเท่านั้น ได้แก่ D-Pad เลือก ย้อนกลับ หน้าแรก สื่อ เสียง หรืออื่นๆ ไม่บันทึกว่ากดปุ่มใด ไม่อ่านหน้าจอหรือข้อความใด และไม่บล็อกปุ่มใด อาจแสดงการเตือนสั้นๆ เกี่ยวกับขีดจำกัดหรือเวลาเข้านอน ยินยอมเพื่อเปิดการตั้งค่าและเปิดใช้บริการ หรือปฏิเสธ</string>
+  <string name="disclosure_accessibility_agree">ยินยอม เปิดการตั้งค่า</string>
+  <string name="disclosure_accessibility_decline">ไม่ ขอบคุณ</string>
+
   <!-- Privacy -->
   <string name="privacy_title">ความเป็นส่วนตัว</string>
   <string name="privacy_collected_title">ข้อมูลที่เก็บรวบรวม</string>

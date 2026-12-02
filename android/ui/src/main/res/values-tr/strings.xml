@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
   <string name="app_name">StreamTrack TV</string>
 
   <!-- Navigation -->
@@ -174,6 +174,12 @@
   <string name="setup_qr_hint">Komutu kopyalamak için kodu telefonunuzla tarayın, sonra bir terminale yapıştırın.</string>
   <string name="setup_qr_description">adb komutunu içeren QR kodu</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Uzaktan kumanda sayacı izni</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV bu erişilebilirlik hizmetini yalnızca uzaktan kumanda basışlarını sınıfa göre saymak için kullanır: D-Pad, seçim, geri, ana ekran, medya, ses veya diğer. Hangi tuşa basıldığını asla kaydetmez, ekranı veya herhangi bir metni okumaz ve hiçbir tuşu engellemez. Bir sınır veya uyku saati için kısa bir hatırlatma gösterebilir. Ayarları açıp hizmeti etkinleştirmek için kabul edin veya reddedin.</string>
+  <string name="disclosure_accessibility_agree">Kabul ediyorum, ayarları aç</string>
+  <string name="disclosure_accessibility_decline">Hayır, teşekkürler</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Gizlilik</string>
   <string name="privacy_collected_title">Toplananlar</string>
@@ -195,7 +201,7 @@
     <item quantity="one">Bu, sonraki senkronizasyonun sunucunuza göndereceği JSON\'un aynısıdır, %1$d satır. Zaman damgası gönderildiği anda ayarlanır.</item>
     <item quantity="other">Bu, sonraki senkronizasyonun sunucunuza göndereceği JSON\'un aynısıdır, %1$d satır. Zaman damgası gönderildiği anda ayarlanır.</item>
   </plurals>
-  <plurals name="privacy_rejected_rows">
+  <plurals name="privacy_rejected_rows" tools:ignore="Typos">
     <item quantity="one">Sunucu %1$d satırı tek başına reddetti. Ayrı tutuldu ve yalnızca değeri değişirse tekrar gönderilir.</item>
     <item quantity="other">Sunucu %1$d satırı tek tek reddetti. Ayrı tutuldu ve yalnızca değerleri değişirse tekrar gönderilir.</item>
   </plurals>

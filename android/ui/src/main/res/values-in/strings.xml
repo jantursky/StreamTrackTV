@@ -169,6 +169,12 @@
   <string name="setup_qr_hint">Pindai kode QR dengan ponsel untuk menyalin perintah, lalu tempel ke terminal.</string>
   <string name="setup_qr_description">Kode QR berisi perintah adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Izin penghitung remote</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV menggunakan layanan aksesibilitas ini hanya untuk menghitung tekanan remote menurut kelas: D-Pad, pilih, kembali, beranda, media, volume, atau lainnya. Tidak pernah mencatat tombol mana yang ditekan, tidak membaca layar atau teks apa pun, dan tidak memblokir tombol. Dapat menampilkan pengingat singkat tentang batas atau waktu tidur. Setujui untuk membuka pengaturan dan mengaktifkan layanan, atau tolak.</string>
+  <string name="disclosure_accessibility_agree">Saya setuju, buka pengaturan</string>
+  <string name="disclosure_accessibility_decline">Tidak, terima kasih</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Privasi</string>
   <string name="privacy_collected_title">Yang dikumpulkan</string>

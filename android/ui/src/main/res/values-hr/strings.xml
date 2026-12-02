@@ -179,6 +179,12 @@
   <string name="setup_qr_hint">Skenirajte kod telefonom da kopirate naredbu, a zatim je zalijepite u terminal.</string>
   <string name="setup_qr_description">QR kod s adb naredbom</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Dopuštenje brojača daljinskog upravljača</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV koristi ovu uslugu pristupačnosti samo za brojanje pritisaka daljinskog po klasi: D-Pad, odabir, natrag, početna, mediji, glasnoća ili drugo. Nikada ne bilježi koja je tipka pritisnuta, ne čita zaslon ni tekst i ne blokira nijednu tipku. Može prikazati kratki podsjetnik o ograničenju ili vremenu za spavanje. Pristanite da otvorite postavke i uključite uslugu ili odbijte.</string>
+  <string name="disclosure_accessibility_agree">Slažem se, otvori postavke</string>
+  <string name="disclosure_accessibility_decline">Ne, hvala</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Privatnost</string>
   <string name="privacy_collected_title">Što se prikuplja</string>

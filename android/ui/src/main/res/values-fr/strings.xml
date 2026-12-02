@@ -179,6 +179,12 @@
   <string name="setup_qr_hint">Scannez le code avec votre téléphone pour copier la commande, puis collez-la dans un terminal.</string>
   <string name="setup_qr_description">QR code contenant la commande adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Autorisation du compteur de télécommande</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV utilise ce service d\'accessibilité uniquement pour compter les appuis sur la télécommande par catégorie : D-Pad, sélection, retour, accueil, médias, volume ou autre. Il n\'enregistre jamais la touche appuyée, ne lit jamais l\'écran ni aucun texte et ne bloque aucune touche. Il peut afficher un bref rappel concernant une limite ou l\'heure du coucher. Acceptez pour ouvrir les paramètres et activer le service, ou refusez.</string>
+  <string name="disclosure_accessibility_agree">J\'accepte, ouvrir les paramètres</string>
+  <string name="disclosure_accessibility_decline">Non merci</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Confidentialité</string>
   <string name="privacy_collected_title">Ce qui est collecté</string>

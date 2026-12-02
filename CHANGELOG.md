@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-12-02
+
+### Fixed
+
+- TV: the Remote counter asks for consent before the accessibility settings open. The consent screen has two buttons, Agree and Decline. Back or any other way out is a decline, and nothing is turned on without Agree.
+
 ## [1.8.0] - 2026-11-30
 
 ### Added

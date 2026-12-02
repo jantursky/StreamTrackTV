@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">StreamTrack TV fjernkontrollteller</string>
-  <string name="key_press_service_description">Teller bare trykk på fjernkontrollen etter klasse: D-Pad, velg, tilbake, hjem, media, volum eller annet. Den kan vise en kort påminnelse om en grense eller leggetid. Den registrerer aldri hvilken tast som ble trykket, leser aldri tekst eller skjerminnhold og blokkerer aldri en tast.</string>
+  <string name="key_press_service_description">Teller bare trykk på fjernkontrollen etter klasse: D-Pad, velg, tilbake, hjem, medier, volum eller annet. Den kan vise en kort påminnelse om en grense eller leggetid. Den registrerer aldri hvilken tast som ble trykket, leser aldri tekst eller skjerminnhold og blokkerer aldri en tast.</string>
   <string name="reminder_screen_near">Skjermtid: %1$s igjen i dag.</string>
   <string name="reminder_screen_full">Dagens grense for skjermtid er brukt opp.</string>
   <string name="reminder_app_near">%1$s: %2$s igjen i dag.</string>
