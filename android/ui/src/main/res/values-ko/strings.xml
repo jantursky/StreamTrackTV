@@ -169,6 +169,12 @@
   <string name="setup_qr_hint">휴대전화로 코드를 스캔해 명령을 복사한 다음 터미널에 붙여 넣으세요.</string>
   <string name="setup_qr_description">adb 명령이 담긴 QR 코드</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">리모컨 카운터 권한</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV는 이 접근성 서비스를 리모컨 입력을 종류별(D-Pad, 선택, 뒤로, 홈, 미디어, 볼륨 또는 기타)로 세는 용도로만 사용합니다. 어떤 키가 눌렸는지 기록하지 않고, 화면이나 입력한 텍스트를 읽지 않으며, 어떤 키도 막지 않습니다. 사용 한도나 취침 시간에 대한 짧은 알림을 표시할 수 있습니다. 동의하여 설정을 열고 서비스를 켜거나, 거부하세요.</string>
+  <string name="disclosure_accessibility_agree">동의하고 설정 열기</string>
+  <string name="disclosure_accessibility_decline">아니요</string>
+
   <!-- Privacy -->
   <string name="privacy_title">개인정보</string>
   <string name="privacy_collected_title">수집하는 정보</string>

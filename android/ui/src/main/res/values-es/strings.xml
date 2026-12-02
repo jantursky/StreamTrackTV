@@ -179,6 +179,12 @@
   <string name="setup_qr_hint">Escanea el código con tu teléfono para copiar el comando y pégalo en una terminal.</string>
   <string name="setup_qr_description">Código QR con el comando adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Permiso del contador del mando</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV usa este servicio de accesibilidad solo para contar las pulsaciones del mando por clase: D-Pad, selección, atrás, inicio, multimedia, volumen u otra. Nunca registra qué tecla se pulsó, no lee la pantalla ni ningún texto y no bloquea ninguna tecla. Puede mostrar un recordatorio breve sobre un límite o la hora de dormir. Acepta para abrir los ajustes y activar el servicio, o rechaza.</string>
+  <string name="disclosure_accessibility_agree">Acepto, abrir ajustes</string>
+  <string name="disclosure_accessibility_decline">No, gracias</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Privacidad</string>
   <string name="privacy_collected_title">Qué se recopila</string>

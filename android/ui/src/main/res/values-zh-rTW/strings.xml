@@ -169,6 +169,12 @@
   <string name="setup_qr_hint">用手機掃描 QR 碼複製指令，再貼到終端機中。</string>
   <string name="setup_qr_description">包含 adb 指令的 QR 碼</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">遙控器計數權限</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV 僅使用此無障礙服務依類別統計遙控器按鍵次數：方向鍵、確認、返回、主頁、媒體、音量或其他。它從不記錄按下的是哪個鍵，不讀取螢幕或任何文字，也不攔截任何按鍵。它可能會顯示關於使用限額或睡眠時間的簡短提醒。同意以開啟設定並啟用此服務，或拒絕。</string>
+  <string name="disclosure_accessibility_agree">同意，開啟設定</string>
+  <string name="disclosure_accessibility_decline">不，謝謝</string>
+
   <!-- Privacy -->
   <string name="privacy_title">隱私權</string>
   <string name="privacy_collected_title">收集的內容</string>

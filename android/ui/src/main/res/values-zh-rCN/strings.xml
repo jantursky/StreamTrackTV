@@ -169,6 +169,12 @@
   <string name="setup_qr_hint">用手机扫描二维码复制命令，然后粘贴到终端中。</string>
   <string name="setup_qr_description">包含 adb 命令的二维码</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">遥控器计数权限</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV 仅使用此无障碍服务按类别统计遥控器按键次数：方向键、确认、返回、主页、媒体、音量或其他。它从不记录按下的是哪个键，不读取屏幕或任何文字，也不拦截任何按键。它可能会显示关于使用限额或睡眠时间的简短提醒。同意以打开设置并开启此服务，或拒绝。</string>
+  <string name="disclosure_accessibility_agree">同意，打开设置</string>
+  <string name="disclosure_accessibility_decline">不，谢谢</string>
+
   <!-- Privacy -->
   <string name="privacy_title">隐私</string>
   <string name="privacy_collected_title">收集的内容</string>

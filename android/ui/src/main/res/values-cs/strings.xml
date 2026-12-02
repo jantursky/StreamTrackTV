@@ -49,22 +49,26 @@
     <item quantity="one">%1$s %2$d hodinu v kuse, %3$s</item>
     <item quantity="few">%1$s %2$d hodiny v kuse, %3$s</item>
     <item quantity="other">%1$s %2$d hodin v kuse, %3$s</item>
+    <item quantity="many">%1$s %2$d hodin v kuse, %3$s</item>
   </plurals>
   <plurals name="today_idle">
     <item quantity="one">Obrazovka zapnutá bez použití ovladače %1$d hodinu, %2$s</item>
     <item quantity="few">Obrazovka zapnutá bez použití ovladače %1$d hodiny, %2$s</item>
     <item quantity="other">Obrazovka zapnutá bez použití ovladače %1$d hodin, %2$s</item>
+    <item quantity="many">Obrazovka zapnutá bez použití ovladače %1$d hodin, %2$s</item>
   </plurals>
   <plurals name="today_setup_missing">
     <item quantity="one">Nastavení není dokončeno: otevřený je ještě %1$d krok. Otevřete Nastavení.</item>
     <item quantity="few">Nastavení není dokončeno: otevřené jsou ještě %1$d kroky. Otevřete Nastavení.</item>
     <item quantity="other">Nastavení není dokončeno: otevřených je ještě %1$d kroků. Otevřete Nastavení.</item>
+    <item quantity="many">Nastavení není dokončeno: otevřených je ještě %1$d kroků. Otevřete Nastavení.</item>
   </plurals>
   <!-- Accessibility descriptions (read by TalkBack) -->
   <plurals name="a11y_percent">
     <item quantity="one">%1$d procento</item>
     <item quantity="few">%1$d procenta</item>
     <item quantity="other">%1$d procent</item>
+    <item quantity="many">%1$d procent</item>
   </plurals>
   <string name="a11y_stat_card">%1$s, %2$s</string>
   <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
@@ -160,6 +164,7 @@
     <item quantity="one">%1$d řádek čeká na odeslání</item>
     <item quantity="few">%1$d řádky čekají na odeslání</item>
     <item quantity="other">%1$d řádků čeká na odeslání</item>
+    <item quantity="many">%1$d řádků čeká na odeslání</item>
   </plurals>
   <string name="sync_now">Synchronizovat teď</string>
 
@@ -178,6 +183,12 @@
   <string name="setup_manual">Tato televize pro to nemá obrazovku nastavení. Spusťte níže uvedený příkaz z počítače s adb a pak se vraťte:</string>
   <string name="setup_qr_hint">Naskenujte kód telefonem, zkopírujte příkaz a vložte ho do terminálu.</string>
   <string name="setup_qr_description">QR kód s příkazem adb</string>
+
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Oprávnění počítadla ovladače</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV používá tuto službu přístupnosti pouze k počítání stisků ovladače podle třídy: D-Pad, výběr, zpět, domů, média, hlasitost nebo jiné. Nikdy nezaznamenává, která klávesa byla stisknuta, nečte obrazovku ani text a neblokuje žádnou klávesu. Může zobrazit krátké upozornění na limit nebo čas spánku. Souhlasem otevřete nastavení a službu zapnete, nebo odmítněte.</string>
+  <string name="disclosure_accessibility_agree">Souhlasím, otevřít nastavení</string>
+  <string name="disclosure_accessibility_decline">Ne, děkuji</string>
 
   <!-- Privacy -->
   <string name="privacy_title">Soukromí</string>
@@ -200,11 +211,13 @@
     <item quantity="one">Toto je přesný JSON, který další synchronizace pošle na váš server, %1$d řádek. Časové razítko se nastaví při odeslání.</item>
     <item quantity="few">Toto je přesný JSON, který další synchronizace pošle na váš server, %1$d řádky. Časové razítko se nastaví při odeslání.</item>
     <item quantity="other">Toto je přesný JSON, který další synchronizace pošle na váš server, %1$d řádků. Časové razítko se nastaví při odeslání.</item>
+    <item quantity="many">Toto je přesný JSON, který další synchronizace pošle na váš server, %1$d řádků. Časové razítko se nastaví při odeslání.</item>
   </plurals>
   <plurals name="privacy_rejected_rows">
     <item quantity="one">Server samostatně odmítl %1$d řádek. Byl odložen a pošle se znovu, jen když se změní jeho hodnota.</item>
     <item quantity="few">Server po jednom odmítl %1$d řádky. Byly odloženy a pošlou se znovu, jen když se změní jejich hodnoty.</item>
     <item quantity="other">Server po jednom odmítl %1$d řádků. Byly odloženy a pošlou se znovu, jen když se změní jejich hodnoty.</item>
+    <item quantity="many">Server po jednom odmítl %1$d řádků. Byly odloženy a pošlou se znovu, jen když se změní jejich hodnoty.</item>
   </plurals>
   <string name="privacy_payload_empty">Nic nečeká na odeslání.</string>
   <string name="privacy_events_title">Čekající bezpečnostní události</string>
@@ -213,6 +226,7 @@
     <item quantity="one">Čeká %1$d bezpečnostní událost. Přesně toto server dostane:</item>
     <item quantity="few">Čekají %1$d bezpečnostní události. Přesně toto server dostane:</item>
     <item quantity="other">Čeká %1$d bezpečnostních událostí. Přesně toto server dostane:</item>
+    <item quantity="many">Čeká %1$d bezpečnostních událostí. Přesně toto server dostane:</item>
   </plurals>
 
   <!-- Settings -->
@@ -234,6 +248,7 @@
     <item quantity="one">%1$d vyloučená</item>
     <item quantity="few">%1$d vyloučené</item>
     <item quantity="other">%1$d vyloučených</item>
+    <item quantity="many">%1$d vyloučených</item>
   </plurals>
   <string name="settings_unpair">Zrušit spárování televize</string>
   <string name="settings_unpair_helper">Zastaví synchronizaci. Místní data zůstanou v televizi.</string>

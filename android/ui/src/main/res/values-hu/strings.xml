@@ -174,6 +174,12 @@
   <string name="setup_qr_hint">Olvasd be a kódot a telefonoddal a parancs másolásához, majd illeszd be egy terminálba.</string>
   <string name="setup_qr_description">Az adb-parancsot tartalmazó QR-kód</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Távirányító-számláló engedélye</string>
+  <string name="disclosure_accessibility_body">A StreamTrack TV ezt a kisegítő szolgáltatást kizárólag a távirányító-nyomások osztályonkénti számlálására használja: D-Pad, kiválasztás, vissza, kezdőlap, média, hangerő vagy egyéb. Soha nem rögzíti, melyik gombot nyomták meg, nem olvassa a képernyőt vagy a szöveget, és nem blokkol gombot. Rövid emlékeztetőt jeleníthet meg egy korlátról vagy a lefekvési időről. Fogadja el a beállítások megnyitásához és a szolgáltatás bekapcsolásához, vagy utasítsa el.</string>
+  <string name="disclosure_accessibility_agree">Elfogadom, beállítások megnyitása</string>
+  <string name="disclosure_accessibility_decline">Nem, köszönöm</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Adatvédelem</string>
   <string name="privacy_collected_title">Mit gyűjtünk</string>

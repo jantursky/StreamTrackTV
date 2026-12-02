@@ -184,6 +184,12 @@
   <string name="setup_qr_hint">Nuskaitykite kodą telefonu, kad nukopijuotumėte komandą, tada įklijuokite ją į terminalą.</string>
   <string name="setup_qr_description">QR kodas su adb komanda</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Nuotolinio valdiklio skaitiklio leidimas</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV naudoja šią pritaikomumo paslaugą tik nuotolinio valdymo paspaudimams skaičiuoti pagal klasę: D-Pad, pasirinkimas, atgal, pradžia, medija, garsumas ar kita. Ji niekada neįrašo, koks klavišas buvo paspaustas, neskaito ekrano ar teksto ir neblokuoja jokio klavišo. Ji gali rodyti trumpą priminimą apie ribą ar miego laiką. Sutikite, kad atidarytumėte nustatymus ir įjungtumėte paslaugą, arba atsisakykite.</string>
+  <string name="disclosure_accessibility_agree">Sutinku, atidaryti nustatymus</string>
+  <string name="disclosure_accessibility_decline">Ne, ačiū</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Privatumas</string>
   <string name="privacy_collected_title">Kas renkama</string>

@@ -174,6 +174,12 @@
   <string name="setup_qr_hint">कमांड कॉपी करने के लिए फ़ोन से QR कोड स्कैन करें, फिर उसे टर्मिनल में पेस्ट करें.</string>
   <string name="setup_qr_description">adb कमांड वाला QR कोड</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">रिमोट काउंटर की अनुमति</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV यह एक्सेसिबिलिटी सेवा केवल रिमोट दबावों को श्रेणी के अनुसार गिनने के लिए उपयोग करता है: D-Pad, चुनें, वापस, होम, मीडिया, वॉल्यूम या अन्य। यह कभी नहीं बताता कि कौन सी कुंजी दबाई गई, स्क्रीन या कोई टेक्स्ट नहीं पढ़ता, और कोई कुंजी ब्लॉक नहीं करता। यह किसी सीमा या सोने के समय के बारे में छोटा अनुस्मारक दिखा सकता है। सेटिंग खोलने और सेवा चालू करने के लिए सहमत हों, या अस्वीकार करें।</string>
+  <string name="disclosure_accessibility_agree">सहमत हूँ, सेटिंग खोलें</string>
+  <string name="disclosure_accessibility_decline">नहीं, धन्यवाद</string>
+
   <!-- Privacy -->
   <string name="privacy_title">गोपनीयता</string>
   <string name="privacy_collected_title">क्या इकट्ठा होता है</string>

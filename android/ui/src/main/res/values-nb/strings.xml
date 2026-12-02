@@ -142,7 +142,7 @@
   <string name="key_class_select">Velg</string>
   <string name="key_class_back">Tilbake</string>
   <string name="key_class_home">Hjem</string>
-  <string name="key_class_media">Media</string>
+  <string name="key_class_media">Medier</string>
   <string name="key_class_volume">Volum</string>
   <string name="key_class_other">Annet</string>
 
@@ -173,6 +173,12 @@
   <string name="setup_manual">Denne TV-en har ingen innstillingsskjerm for dette. Kjør kommandoen under fra en datamaskin med adb, og kom deretter tilbake:</string>
   <string name="setup_qr_hint">Skann koden med telefonen for å kopiere kommandoen, og lim den deretter inn i en terminal.</string>
   <string name="setup_qr_description">QR-kode med adb-kommandoen</string>
+
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Tillatelse for fjernkontrolltelleren</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV bruker denne tilgjengelighetstjenesten bare til å telle fjernkontrolltrykk per klasse: D-Pad, valg, tilbake, hjem, medier, volum eller annet. Den registrerer aldri hvilken tast som ble trykket, leser aldri skjermen eller tekst og blokkerer ingen taster. Den kan vise en kort påminnelse om en grense eller leggetid. Godta for å åpne innstillingene og slå på tjenesten, eller avslå.</string>
+  <string name="disclosure_accessibility_agree">Jeg godtar, åpne innstillinger</string>
+  <string name="disclosure_accessibility_decline">Nei takk</string>
 
   <!-- Privacy -->
   <string name="privacy_title">Personvern</string>

@@ -169,6 +169,12 @@
   <string name="setup_qr_hint">Quét mã QR bằng điện thoại để sao chép lệnh, rồi dán vào terminal.</string>
   <string name="setup_qr_description">Mã QR chứa lệnh adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Quyền bộ đếm điều khiển từ xa</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV chỉ dùng dịch vụ trợ năng này để đếm số lần nhấn điều khiển theo loại: D-Pad, chọn, quay lại, màn hình chính, phương tiện, âm lượng hoặc khác. Ứng dụng không bao giờ ghi lại phím nào đã được nhấn, không đọc màn hình hay bất kỳ văn bản nào và không chặn phím nào. Ứng dụng có thể hiển thị nhắc nhở ngắn về giới hạn hoặc giờ đi ngủ. Đồng ý để mở cài đặt và bật dịch vụ, hoặc từ chối.</string>
+  <string name="disclosure_accessibility_agree">Tôi đồng ý, mở cài đặt</string>
+  <string name="disclosure_accessibility_decline">Không, cảm ơn</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Quyền riêng tư</string>
   <string name="privacy_collected_title">Dữ liệu được thu thập</string>

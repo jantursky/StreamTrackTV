@@ -48,19 +48,23 @@
   <plurals name="today_binge">
     <item quantity="one">%1$s per %2$d ora di fila, %3$s</item>
     <item quantity="other">%1$s per %2$d ore di fila, %3$s</item>
+    <item quantity="many">%1$s per %2$d ore di fila, %3$s</item>
   </plurals>
   <plurals name="today_idle">
     <item quantity="one">Schermo acceso senza uso del telecomando per %1$d ora, %2$s</item>
     <item quantity="other">Schermo acceso senza uso del telecomando per %1$d ore, %2$s</item>
+    <item quantity="many">Schermo acceso senza uso del telecomando per %1$d ore, %2$s</item>
   </plurals>
   <plurals name="today_setup_missing">
     <item quantity="one">La configurazione non è completa: manca ancora %1$d passaggio. Apri Configurazione.</item>
     <item quantity="other">La configurazione non è completa: mancano ancora %1$d passaggi. Apri Configurazione.</item>
+    <item quantity="many">La configurazione non è completa: mancano ancora %1$d passaggi. Apri Configurazione.</item>
   </plurals>
   <!-- Accessibility descriptions (read by TalkBack) -->
   <plurals name="a11y_percent">
     <item quantity="one">%1$d percento</item>
     <item quantity="other">%1$d percento</item>
+    <item quantity="many">%1$d percento</item>
   </plurals>
   <string name="a11y_stat_card">%1$s, %2$s</string>
   <string name="a11y_stat_card_detail">%1$s, %2$s. %3$s</string>
@@ -155,6 +159,7 @@
   <plurals name="sync_pending">
     <item quantity="one">%1$d riga in attesa di caricamento</item>
     <item quantity="other">%1$d righe in attesa di caricamento</item>
+    <item quantity="many">%1$d righe in attesa di caricamento</item>
   </plurals>
   <string name="sync_now">Sincronizza ora</string>
 
@@ -173,6 +178,12 @@
   <string name="setup_manual">Questa TV non ha una schermata di impostazioni per questa autorizzazione. Esegui il comando qui sotto da un computer con adb, poi torna qui:</string>
   <string name="setup_qr_hint">Inquadra il codice con il telefono per copiare il comando, poi incollalo in un terminale.</string>
   <string name="setup_qr_description">Codice QR con il comando adb</string>
+
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Autorizzazione contatore telecomando</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV usa questo servizio di accessibilità solo per contare le pressioni del telecomando per classe: D-Pad, selezione, indietro, home, media, volume o altro. Non registra mai quale tasto è stato premuto, non legge lo schermo né alcun testo e non blocca alcun tasto. Può mostrare un breve promemoria su un limite o sull\'orario di andare a letto. Accetta per aprire le impostazioni e attivare il servizio, oppure rifiuta.</string>
+  <string name="disclosure_accessibility_agree">Accetto, apri impostazioni</string>
+  <string name="disclosure_accessibility_decline">No, grazie</string>
 
   <!-- Privacy -->
   <string name="privacy_title">Privacy</string>
@@ -194,10 +205,12 @@
   <plurals name="privacy_payload_body">
     <item quantity="one">Questo è il JSON esatto che la prossima sincronizzazione invia al tuo server, %1$d riga. L\'indicazione dell\'ora viene impostata al momento dell\'invio.</item>
     <item quantity="other">Questo è il JSON esatto che la prossima sincronizzazione invia al tuo server, %1$d righe. L\'indicazione dell\'ora viene impostata al momento dell\'invio.</item>
+    <item quantity="many">Questo è il JSON esatto che la prossima sincronizzazione invia al tuo server, %1$d righe. L\'indicazione dell\'ora viene impostata al momento dell\'invio.</item>
   </plurals>
   <plurals name="privacy_rejected_rows">
     <item quantity="one">Il server ha rifiutato %1$d riga da solo. È stata messa da parte e viene reinviata solo se il suo valore cambia.</item>
     <item quantity="other">Il server ha rifiutato %1$d righe una per una. Sono state messe da parte e vengono reinviate solo se i loro valori cambiano.</item>
+    <item quantity="many">Il server ha rifiutato %1$d righe una per una. Sono state messe da parte e vengono reinviate solo se i loro valori cambiano.</item>
   </plurals>
   <string name="privacy_payload_empty">Nessun dato in attesa di caricamento.</string>
   <string name="privacy_events_title">Eventi di sicurezza in attesa</string>
@@ -205,6 +218,7 @@
   <plurals name="privacy_events_body">
     <item quantity="one">%1$d evento di sicurezza è in attesa. Questo è esattamente ciò che riceverà il server:</item>
     <item quantity="other">%1$d eventi di sicurezza sono in attesa. Questo è esattamente ciò che riceverà il server:</item>
+    <item quantity="many">%1$d eventi di sicurezza sono in attesa. Questo è esattamente ciò che riceverà il server:</item>
   </plurals>
 
   <!-- Settings -->
@@ -225,6 +239,7 @@
   <plurals name="settings_apps_value">
     <item quantity="one">%1$d esclusa</item>
     <item quantity="other">%1$d escluse</item>
+    <item quantity="many">%1$d escluse</item>
   </plurals>
   <string name="settings_unpair">Dissocia questa TV</string>
   <string name="settings_unpair_helper">Interrompe la sincronizzazione. I dati locali restano sulla TV.</string>

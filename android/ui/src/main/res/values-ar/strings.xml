@@ -194,6 +194,12 @@
   <string name="setup_qr_hint">امسح رمز QR بهاتفك لنسخ الأمر، ثم الصقه في الطرفية.</string>
   <string name="setup_qr_description">رمز QR يحتوي على أمر adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">إذن عداد الجهاز</string>
+  <string name="disclosure_accessibility_body">يستخدم StreamTrack TV خدمة إمكانية الوصول هذه فقط لعدّ ضغطات الجهاز حسب الفئة: D-Pad والاختيار والرجوع والرئيسية والوسائط والصوت وغيرها. لا تسجّل أبدًا أي مفتاح تم الضغط عليه، ولا تقرأ الشاشة أو أي نص، ولا تحظر أي مفتاح. قد تعرض تذكيرًا قصيرًا بشأن حد أو وقت النوم. وافق لفتح الإعدادات وتشغيل الخدمة، أو ارفض.</string>
+  <string name="disclosure_accessibility_agree">أوافق، افتح الإعدادات</string>
+  <string name="disclosure_accessibility_decline">لا، شكرًا</string>
+
   <!-- Privacy -->
   <string name="privacy_title">الخصوصية</string>
   <string name="privacy_collected_title">ما يتم جمعه</string>

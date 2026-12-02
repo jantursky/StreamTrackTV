@@ -174,6 +174,12 @@
   <string name="setup_qr_hint">Skanna koden med telefonen för att kopiera kommandot och klistra in det i en terminal.</string>
   <string name="setup_qr_description">QR-kod med adb-kommandot</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Behörighet för fjärrkontrollräknaren</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV använder den här tillgänglighetstjänsten endast för att räkna fjärrkontrolltryckningar per klass: D-Pad, val, tillbaka, hem, media, volym eller annat. Den registrerar aldrig vilken knapp som trycktes, läser aldrig skärmen eller någon text och blockerar aldrig en knapp. Den kan visa en kort påminnelse om en gräns eller läggdags. Godkänn för att öppna inställningarna och slå på tjänsten, eller avböj.</string>
+  <string name="disclosure_accessibility_agree">Jag godkänner, öppna inställningar</string>
+  <string name="disclosure_accessibility_decline">Nej tack</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Integritet</string>
   <string name="privacy_collected_title">Vad som samlas in</string>

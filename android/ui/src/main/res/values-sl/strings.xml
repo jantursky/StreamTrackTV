@@ -184,6 +184,12 @@
   <string name="setup_qr_hint">Skenirajte kodo s telefonom, da kopirate ukaz, nato ga prilepite v terminal.</string>
   <string name="setup_qr_description">Koda QR z ukazom adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Dovoljenje števca daljinskega upravljalnika</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV to storitev za dostopnost uporablja samo za štetje pritiskov na daljinski upravljalnik po razredih: D-Pad, izbira, nazaj, domov, predstavnost, glasnost ali drugo. Nikoli ne beleži, katera tipka je bila pritisnjena, ne bere zaslona ali besedila in ne blokira nobene tipke. Lahko prikaže kratek opomnik o omejitvi ali času spanja. Soglasite, da odprete nastavitve in vklopite storitev, ali zavrnite.</string>
+  <string name="disclosure_accessibility_agree">Soglašam, odpri nastavitve</string>
+  <string name="disclosure_accessibility_decline">Ne, hvala</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Zasebnost</string>
   <string name="privacy_collected_title">Kaj se zbira</string>

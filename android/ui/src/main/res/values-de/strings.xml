@@ -174,6 +174,12 @@
   <string name="setup_qr_hint">Scannen Sie den Code mit Ihrem Smartphone, um den Befehl zu kopieren, und fügen Sie ihn in ein Terminal ein.</string>
   <string name="setup_qr_description">QR-Code mit dem adb-Befehl</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Berechtigung für den Fernbedienungszähler</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV nutzt diesen Bedienungshilfendienst nur, um Tastendrücke der Fernbedienung nach Klasse zu zählen: D-Pad, Auswahl, Zurück, Home, Medien, Lautstärke oder Sonstige. Es wird nie aufgezeichnet, welche Taste gedrückt wurde, weder der Bildschirm noch Text gelesen und keine Taste blockiert. Es kann eine kurze Erinnerung an ein Limit oder die Schlafenszeit zeigen. Stimme zu, um die Einstellungen zu öffnen und den Dienst einzuschalten, oder lehne ab.</string>
+  <string name="disclosure_accessibility_agree">Ich stimme zu, Einstellungen öffnen</string>
+  <string name="disclosure_accessibility_decline">Nein danke</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Datenschutz</string>
   <string name="privacy_collected_title">Was erfasst wird</string>

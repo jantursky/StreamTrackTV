@@ -184,6 +184,12 @@
   <string name="setup_qr_hint">Отсканируйте код телефоном, чтобы скопировать команду, и вставьте её в терминал.</string>
   <string name="setup_qr_description">QR-код с командой adb</string>
 
+  <!-- Prominent disclosure before the accessibility settings open -->
+  <string name="disclosure_accessibility_title">Разрешение счётчика пульта</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV использует эту службу спец. возможностей только для подсчёта нажатий пульта по классам: D-Pad, выбор, назад, главный экран, медиа, громкость или другое. Она никогда не записывает, какая клавиша нажата, не читает экран и текст и не блокирует клавиши. Она может показать короткое напоминание о лимите или времени сна. Согласитесь, чтобы открыть настройки и включить службу, или откажитесь.</string>
+  <string name="disclosure_accessibility_agree">Согласен, открыть настройки</string>
+  <string name="disclosure_accessibility_decline">Нет, спасибо</string>
+
   <!-- Privacy -->
   <string name="privacy_title">Конфиденциальность</string>
   <string name="privacy_collected_title">Что собирается</string>
