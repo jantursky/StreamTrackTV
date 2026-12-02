@@ -74,6 +74,8 @@ android {
         warningsAsErrors = true
         // Dependency updates arrive through Dependabot, not as lint failures.
         disable += setOf("GradleDependency", "AndroidGradlePluginVersion", "NewerVersionAvailable")
+        // The TV banner ships in hdpi, mdpi and xhdpi only; a TV launcher never asks for xxhdpi.
+        disable += setOf("IconMissingDensityFolder")
         checkDependencies = true
     }
 }

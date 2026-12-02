@@ -45,6 +45,7 @@ import com.jantursky.streamtracktv.ui.theme.LocalPalette
 private enum class Pending { UNPAIR, CHANGE_SERVER, DELETE }
 
 /** What the settings list can ask for; the route maps these to the view model. */
+@Suppress("LongParameterList") // one callback per settings row, grouped here on purpose
 class SettingsActions(
     val cycleInterval: (Int) -> Unit,
     val editScreenLimit: () -> Unit,
@@ -189,6 +190,7 @@ private fun SettingsEditScreen(edit: SettingsEdit, settings: Settings, viewModel
 }
 
 @Composable
+@Suppress("CyclomaticComplexMethod") // the screen switches between its dialogs and sections in one place
 fun SettingsScreen(model: SettingsModel, actions: SettingsActions) {
     val settings = model.settings
     var pending by rememberSaveable { mutableStateOf<Pending?>(null) }
