@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Reminder while the TV is on inside this window. Press to set the start and the end.</string>
   <string name="settings_bedtime_value">%1$s to %2$s</string>
   <string name="settings_reminders">Reminders</string>
-  <string name="settings_reminders_helper">A banner at 80%% and 100%% of a limit, and at bedtime. Limits stay on when off.</string>
+  <string name="settings_reminders_helper" formatted="false">A banner at 80% and 100% of a limit, and at bedtime. Limits stay on when off.</string>
   <string name="entry_minutes_helper">Type minutes from 1 to 1440, then press the check mark.</string>
   <string name="entry_clock_helper">Type the time as HHMM, for example 2230, then press the check mark.</string>
   <string name="entry_error_minutes">Enter 1 to 1440 minutes. The old value stays.</string>

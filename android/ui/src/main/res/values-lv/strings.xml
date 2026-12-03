@@ -269,7 +269,7 @@
   <string name="settings_bedtime_helper">Atgādinājums, kamēr televizors ir ieslēgts šajā laika logā. Nospiediet, lai iestatītu sākumu un beigas.</string>
   <string name="settings_bedtime_value">%1$s līdz %2$s</string>
   <string name="settings_reminders">Atgādinājumi</string>
-  <string name="settings_reminders_helper">Josla pie 80%% un 100%% no ierobežojuma un gulētiešanas laikā. Ierobežojumi paliek ieslēgti, kad atgādinājumi ir izslēgti.</string>
+  <string name="settings_reminders_helper" formatted="false">Josla pie 80% un 100% no ierobežojuma un gulētiešanas laikā. Ierobežojumi paliek ieslēgti, kad atgādinājumi ir izslēgti.</string>
   <string name="entry_minutes_helper">Ievadiet minūtes no 1 līdz 1440, pēc tam nospiediet atzīmi.</string>
   <string name="entry_clock_helper">Ievadiet laiku kā HHMM, piemēram, 2230, pēc tam nospiediet atzīmi.</string>
   <string name="entry_error_minutes">Ievadiet no 1 līdz 1440 minūtēm. Vecā vērtība paliek.</string>

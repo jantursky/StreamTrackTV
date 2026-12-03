@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Напомняне, докато телевизорът е включен в този интервал. Натиснете, за да зададете началото и края.</string>
   <string name="settings_bedtime_value">%1$s до %2$s</string>
   <string name="settings_reminders">Напомняния</string>
-  <string name="settings_reminders_helper">Банер при 80%% и 100%% от лимита и в часа за лягане. Лимитите остават активни, когато напомнянията са изключени.</string>
+  <string name="settings_reminders_helper" formatted="false">Банер при 80% и 100% от лимита и в часа за лягане. Лимитите остават активни, когато напомнянията са изключени.</string>
   <string name="entry_minutes_helper">Въведете минути от 1 до 1440, след което натиснете отметката.</string>
   <string name="entry_clock_helper">Въведете часа като ЧЧММ, например 2230, след което натиснете отметката.</string>
   <string name="entry_error_minutes">Въведете от 1 до 1440 минути. Старата стойност остава.</string>

@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Erinnerung, solange der Fernseher in diesem Zeitfenster an ist. Drücken, um Beginn und Ende festzulegen.</string>
   <string name="settings_bedtime_value">%1$s bis %2$s</string>
   <string name="settings_reminders">Erinnerungen</string>
-  <string name="settings_reminders_helper">Ein Hinweis bei 80 %% und 100 %% eines Limits und zur Schlafenszeit. Limits bleiben auch bei ausgeschalteten Erinnerungen aktiv.</string>
+  <string name="settings_reminders_helper" formatted="false">Ein Hinweis bei 80 % und 100 % eines Limits und zur Schlafenszeit. Limits bleiben auch bei ausgeschalteten Erinnerungen aktiv.</string>
   <string name="entry_minutes_helper">Geben Sie Minuten von 1 bis 1440 ein und drücken Sie dann das Häkchen.</string>
   <string name="entry_clock_helper">Geben Sie die Uhrzeit als HHMM ein, zum Beispiel 2230, und drücken Sie dann das Häkchen.</string>
   <string name="entry_error_minutes">Geben Sie 1 bis 1440 Minuten ein. Der alte Wert bleibt.</string>

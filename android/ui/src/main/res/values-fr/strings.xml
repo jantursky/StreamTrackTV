@@ -269,7 +269,7 @@
   <string name="settings_bedtime_helper">Rappel lorsque le téléviseur est allumé dans cette plage. Appuyez pour définir le début et la fin.</string>
   <string name="settings_bedtime_value">%1$s à %2$s</string>
   <string name="settings_reminders">Rappels</string>
-  <string name="settings_reminders_helper">Une bannière à 80 %% et 100 %% d\'une limite, et à l\'heure du coucher. Les limites restent actives quand les rappels sont désactivés.</string>
+  <string name="settings_reminders_helper" formatted="false">Une bannière à 80 % et 100 % d\'une limite, et à l\'heure du coucher. Les limites restent actives quand les rappels sont désactivés.</string>
   <string name="entry_minutes_helper">Saisissez des minutes de 1 à 1440, puis appuyez sur la coche.</string>
   <string name="entry_clock_helper">Saisissez l\'heure au format HHMM, par exemple 2230, puis appuyez sur la coche.</string>
   <string name="entry_error_minutes">Saisissez de 1 à 1440 minutes. L\'ancienne valeur est conservée.</string>

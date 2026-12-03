@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">इस अवधि में टीवी चालू रहने पर याद दिलाता है. शुरू और अंत का समय तय करने के लिए दबाएं.</string>
   <string name="settings_bedtime_value">%1$s से %2$s</string>
   <string name="settings_reminders">रिमाइंडर</string>
-  <string name="settings_reminders_helper">सीमा के 80%% और 100%% पर और सोने के समय एक बैनर दिखता है. बंद करने पर भी सीमाएं चालू रहती हैं.</string>
+  <string name="settings_reminders_helper" formatted="false">सीमा के 80% और 100% पर और सोने के समय एक बैनर दिखता है. बंद करने पर भी सीमाएं चालू रहती हैं.</string>
   <string name="entry_minutes_helper">1 से 1440 तक मिनट टाइप करें, फिर सही का निशान दबाएं.</string>
   <string name="entry_clock_helper">समय HHMM रूप में टाइप करें, जैसे 2230, फिर सही का निशान दबाएं.</string>
   <string name="entry_error_minutes">1 से 1440 मिनट डालें. पुराना मान बना रहेगा.</string>

@@ -278,7 +278,7 @@
   <string name="settings_bedtime_helper">Opomnik, medtem ko je televizor prižgan znotraj tega okna. Pritisnite, da nastavite začetek in konec.</string>
   <string name="settings_bedtime_value">%1$s do %2$s</string>
   <string name="settings_reminders">Opomniki</string>
-  <string name="settings_reminders_helper">Pasica pri 80%% in 100%% omejitve ter ob času spanja. Omejitve ostanejo vklopljene, ko so opomniki izklopljeni.</string>
+  <string name="settings_reminders_helper" formatted="false">Pasica pri 80% in 100% omejitve ter ob času spanja. Omejitve ostanejo vklopljene, ko so opomniki izklopljeni.</string>
   <string name="entry_minutes_helper">Vnesite minute od 1 do 1440, nato pritisnite kljukico.</string>
   <string name="entry_clock_helper">Vnesite čas kot HHMM, na primer 2230, nato pritisnite kljukico.</string>
   <string name="entry_error_minutes">Vnesite od 1 do 1440 minut. Stara vrednost ostane.</string>

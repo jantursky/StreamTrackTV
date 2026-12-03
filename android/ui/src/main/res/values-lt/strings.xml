@@ -278,7 +278,7 @@
   <string name="settings_bedtime_helper">Priminimas, kol televizorius įjungtas šiuo laikotarpiu. Paspauskite, kad nustatytumėte pradžią ir pabaigą.</string>
   <string name="settings_bedtime_value">%1$s iki %2$s</string>
   <string name="settings_reminders">Priminimai</string>
-  <string name="settings_reminders_helper">Juosta pasiekus 80%% ir 100%% limito bei miego laiku. Limitai lieka įjungti, kai priminimai išjungti.</string>
+  <string name="settings_reminders_helper" formatted="false">Juosta pasiekus 80% ir 100% limito bei miego laiku. Limitai lieka įjungti, kai priminimai išjungti.</string>
   <string name="entry_minutes_helper">Įveskite minutes nuo 1 iki 1440, tada paspauskite varnelę.</string>
   <string name="entry_clock_helper">Įveskite laiką kaip HHMM, pavyzdžiui, 2230, tada paspauskite varnelę.</string>
   <string name="entry_error_minutes">Įveskite nuo 1 iki 1440 minučių. Sena reikšmė lieka.</string>

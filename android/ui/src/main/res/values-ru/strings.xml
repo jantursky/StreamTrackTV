@@ -278,7 +278,7 @@
   <string name="settings_bedtime_helper">Напоминание, пока телевизор включён в этом промежутке. Нажмите, чтобы задать начало и конец.</string>
   <string name="settings_bedtime_value">С %1$s до %2$s</string>
   <string name="settings_reminders">Напоминания</string>
-  <string name="settings_reminders_helper">Уведомление при 80%% и 100%% лимита и во время сна. Лимиты продолжают действовать, когда напоминания выключены.</string>
+  <string name="settings_reminders_helper" formatted="false">Уведомление при 80% и 100% лимита и во время сна. Лимиты продолжают действовать, когда напоминания выключены.</string>
   <string name="entry_minutes_helper">Введите минуты от 1 до 1440 и нажмите галочку.</string>
   <string name="entry_clock_helper">Введите время как ЧЧММ, например 2230, и нажмите галочку.</string>
   <string name="entry_error_minutes">Введите от 1 до 1440 минут. Прежнее значение сохраняется.</string>

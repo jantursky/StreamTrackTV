@@ -251,7 +251,7 @@
   <string name="settings_bedtime_helper">Nhắc nhở khi TV bật trong khung giờ này. Nhấn để đặt giờ bắt đầu và kết thúc.</string>
   <string name="settings_bedtime_value">%1$s đến %2$s</string>
   <string name="settings_reminders">Nhắc nhở</string>
-  <string name="settings_reminders_helper">Một biểu ngữ ở mức 80%% và 100%% của giới hạn, và vào giờ đi ngủ. Giới hạn vẫn bật khi tắt mục này.</string>
+  <string name="settings_reminders_helper" formatted="false">Một biểu ngữ ở mức 80% và 100% của giới hạn, và vào giờ đi ngủ. Giới hạn vẫn bật khi tắt mục này.</string>
   <string name="entry_minutes_helper">Nhập số phút từ 1 đến 1440, rồi nhấn dấu tích.</string>
   <string name="entry_clock_helper">Nhập giờ theo dạng HHMM, ví dụ 2230, rồi nhấn dấu tích.</string>
   <string name="entry_error_minutes">Hãy nhập từ 1 đến 1440 phút. Giá trị cũ được giữ nguyên.</string>

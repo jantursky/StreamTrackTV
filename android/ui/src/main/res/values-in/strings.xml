@@ -251,7 +251,7 @@
   <string name="settings_bedtime_helper">Pengingat saat TV menyala dalam rentang ini. Tekan untuk mengatur waktu mulai dan akhir.</string>
   <string name="settings_bedtime_value">%1$s sampai %2$s</string>
   <string name="settings_reminders">Pengingat</string>
-  <string name="settings_reminders_helper">Spanduk pada 80%% dan 100%% dari batas, dan saat waktu tidur. Batas tetap aktif saat dimatikan.</string>
+  <string name="settings_reminders_helper" formatted="false">Spanduk pada 80% dan 100% dari batas, dan saat waktu tidur. Batas tetap aktif saat dimatikan.</string>
   <string name="entry_minutes_helper">Ketik menit dari 1 sampai 1440, lalu tekan tanda centang.</string>
   <string name="entry_clock_helper">Ketik waktu sebagai HHMM, misalnya 2230, lalu tekan tanda centang.</string>
   <string name="entry_error_minutes">Masukkan 1 sampai 1440 menit. Nilai lama tetap dipakai.</string>

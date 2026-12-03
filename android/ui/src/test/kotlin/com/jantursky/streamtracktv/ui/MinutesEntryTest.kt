@@ -1,16 +1,24 @@
 package com.jantursky.streamtracktv.ui
 
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performKeyInput
+import androidx.compose.ui.test.pressKey
+import androidx.compose.ui.test.requestFocus
 import com.jantursky.streamtracktv.ui.lock.PIN_DELETE_TAG
 import com.jantursky.streamtracktv.ui.lock.PIN_SUBMIT_TAG
 import com.jantursky.streamtracktv.ui.lock.pinKeyTag
+import com.jantursky.streamtracktv.ui.settings.ENTRY_BACK_TAG
 import com.jantursky.streamtracktv.ui.settings.ENTRY_ERROR_TAG
 import com.jantursky.streamtracktv.ui.settings.ENTRY_REMOVE_TAG
+import com.jantursky.streamtracktv.ui.settings.ENTRY_WEEKEND_TAG
 import com.jantursky.streamtracktv.ui.settings.EntryKind
 import com.jantursky.streamtracktv.ui.settings.MinutesEntryScreen
 import com.jantursky.streamtracktv.ui.settings.formatClock
@@ -91,6 +99,38 @@ class MinutesEntryTest {
         compose.onNodeWithTag(PIN_SUBMIT_TAG).performClick()
         assertEquals(listOf<Int?>(22 * 60 + 30), saved)
         assertEquals("22:30", formatClock(22 * 60 + 30))
+    }
+
+    @Test
+    fun `remove, weekend and back stay on a TV screen inside the app shell and the D-pad reaches them`() {
+        compose.setContent {
+            StreamTrackTheme {
+                NavigationLayout(Destination.SETTINGS, onNavigate = {}) {
+                    MinutesEntryScreen(
+                        title = "Screen time limit",
+                        kind = EntryKind.MINUTES,
+                        current = 60,
+                        onSave = {},
+                        onBack = {},
+                        weekendRow = {},
+                    )
+                }
+            }
+        }
+        listOf(ENTRY_REMOVE_TAG, ENTRY_WEEKEND_TAG, ENTRY_BACK_TAG, PIN_SUBMIT_TAG).forEach {
+            compose.onNodeWithTag(it).assertIsDisplayed()
+        }
+        compose.onNodeWithTag(pinKeyTag("3")).requestFocus()
+        compose.onNodeWithTag(pinKeyTag("3")).performKeyInput { pressKey(Key.DirectionRight) }
+        val focused =
+            listOf(ENTRY_REMOVE_TAG, ENTRY_WEEKEND_TAG, ENTRY_BACK_TAG).count {
+                compose
+                    .onNodeWithTag(it)
+                    .fetchSemanticsNode()
+                    .config
+                    .getOrNull(SemanticsProperties.Focused) == true
+            }
+        assertEquals(1, focused, "right of the keypad is one of the buttons")
     }
 
     @Test

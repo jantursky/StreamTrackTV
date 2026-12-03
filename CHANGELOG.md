@@ -2,7 +2,20 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.8.3] - 2026-12-03
+
+### Fixed
+
+- TV app: the language chosen in the app now survives a restart below Android 13.
+- TV app: limit and bedtime reminders use the language chosen in the app.
+- TV app: Remove, weekend value and Back are visible and reachable on the limit and bedtime entry screens.
+- TV app: the reminders setting shows "80%" instead of "80%%".
+
+## [1.8.2] - 2026-12-03
+
+### Fixed
+
+- TV: the consent screen for the Remote counter also shows on TVs without a direct link to the accessibility settings, such as Shield. Agree opens the TV's main settings; the adb command appears only after Agree.
 
 ## [1.8.1] - 2026-12-02
 

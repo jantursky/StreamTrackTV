@@ -10,6 +10,7 @@ import android.view.View
 import android.view.WindowManager
 import android.widget.TextView
 import android.widget.Toast
+import androidx.core.content.ContextCompat
 import com.jantursky.streamtracktv.core.insights.GoalTarget
 import com.jantursky.streamtracktv.core.insights.Reminder
 import kotlin.math.ceil
@@ -81,40 +82,43 @@ class ReminderBanner(private val context: Context) {
 }
 
 /** The on-screen text of one reminder, in the app's language. [appLabel] names an app limit. */
-fun reminderText(context: Context, reminder: Reminder, appLabel: (String) -> String): String =
-    when (reminder) {
+fun reminderText(context: Context, reminder: Reminder, appLabel: (String) -> String): String {
+    // A service context speaks the TV's language below Android 13, so ask for the one chosen in the app.
+    val localized = ContextCompat.getContextForLanguage(context)
+    return when (reminder) {
         Reminder.Bedtime -> {
-            context.getString(R.string.reminder_bedtime)
+            localized.getString(R.string.reminder_bedtime)
         }
 
         is Reminder.Limit -> {
-            val left = remainingText(context, reminder.limitMs - reminder.usedMs)
+            val left = remainingText(localized, reminder.limitMs - reminder.usedMs)
             val reached = reminder.threshold >= FULL_PERCENT
             when (val target = reminder.target) {
                 GoalTarget.ScreenTime -> {
                     if (reached) {
-                        context.getString(
+                        localized.getString(
                             R.string.reminder_screen_full,
                         )
                     } else {
-                        context.getString(R.string.reminder_screen_near, left)
+                        localized.getString(R.string.reminder_screen_near, left)
                     }
                 }
 
                 is GoalTarget.App -> {
                     val name = appLabel(target.packageName)
                     if (reached) {
-                        context.getString(
+                        localized.getString(
                             R.string.reminder_app_full,
                             name,
                         )
                     } else {
-                        context.getString(R.string.reminder_app_near, name, left)
+                        localized.getString(R.string.reminder_app_near, name, left)
                     }
                 }
             }
         }
     }
+}
 
 private const val FULL_PERCENT = 100
 private const val TAG = "ReminderBanner"

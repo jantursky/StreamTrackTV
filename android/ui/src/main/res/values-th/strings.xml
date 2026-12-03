@@ -251,7 +251,7 @@
   <string name="settings_bedtime_helper">การเตือนขณะที่ทีวีเปิดอยู่ภายในช่วงเวลานี้ กดเพื่อตั้งเวลาเริ่มและเวลาสิ้นสุด</string>
   <string name="settings_bedtime_value">%1$s ถึง %2$s</string>
   <string name="settings_reminders">การเตือน</string>
-  <string name="settings_reminders_helper">แบนเนอร์เมื่อถึง 80%% และ 100%% ของขีดจำกัด และเมื่อถึงเวลาเข้านอน ขีดจำกัดยังทำงานอยู่แม้ปิดการเตือน</string>
+  <string name="settings_reminders_helper" formatted="false">แบนเนอร์เมื่อถึง 80% และ 100% ของขีดจำกัด และเมื่อถึงเวลาเข้านอน ขีดจำกัดยังทำงานอยู่แม้ปิดการเตือน</string>
   <string name="entry_minutes_helper">พิมพ์จำนวนนาทีตั้งแต่ 1 ถึง 1440 แล้วกดเครื่องหมายถูก</string>
   <string name="entry_clock_helper">พิมพ์เวลาในรูปแบบ HHMM เช่น 2230 แล้วกดเครื่องหมายถูก</string>
   <string name="entry_error_minutes">ป้อน 1 ถึง 1440 นาที ค่าเดิมจะคงอยู่</string>

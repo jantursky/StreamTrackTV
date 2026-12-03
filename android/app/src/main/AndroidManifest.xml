@@ -37,6 +37,16 @@
       </intent-filter>
     </activity>
 
+    <!-- Below Android 13, AppCompat only keeps the chosen app language across restarts with this. -->
+    <service
+      android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+      android:enabled="false"
+      android:exported="false">
+      <meta-data
+        android:name="autoStoreLocales"
+        android:value="true" />
+    </service>
+
     <!-- WorkManager is configured by the application so workers get their dependencies. -->
     <provider
       android:name="androidx.startup.InitializationProvider"

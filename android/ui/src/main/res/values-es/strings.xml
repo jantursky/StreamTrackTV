@@ -269,7 +269,7 @@
   <string name="settings_bedtime_helper">Recordatorio mientras el televisor está encendido dentro de este intervalo. Pulsa para fijar el inicio y el fin.</string>
   <string name="settings_bedtime_value">%1$s a %2$s</string>
   <string name="settings_reminders">Recordatorios</string>
-  <string name="settings_reminders_helper">Un aviso al 80 %% y al 100 %% de un límite, y a la hora de dormir. Los límites siguen activos si los recordatorios están desactivados.</string>
+  <string name="settings_reminders_helper" formatted="false">Un aviso al 80 % y al 100 % de un límite, y a la hora de dormir. Los límites siguen activos si los recordatorios están desactivados.</string>
   <string name="entry_minutes_helper">Escribe minutos de 1 a 1440 y pulsa la marca de verificación.</string>
   <string name="entry_clock_helper">Escribe la hora como HHMM, por ejemplo 2230, y pulsa la marca de verificación.</string>
   <string name="entry_error_minutes">Introduce de 1 a 1440 minutos. Se conserva el valor anterior.</string>

@@ -278,7 +278,7 @@
   <string name="settings_bedtime_helper">Připomínka, dokud je televize zapnutá v tomto čase. Stisknutím nastavíte začátek a konec.</string>
   <string name="settings_bedtime_value">%1$s až %2$s</string>
   <string name="settings_reminders">Připomínky</string>
-  <string name="settings_reminders_helper">Oznámení při 80 %% a 100 %% limitu a v čase spánku. Limity zůstanou zapnuté i po vypnutí.</string>
+  <string name="settings_reminders_helper" formatted="false">Oznámení při 80 % a 100 % limitu a v čase spánku. Limity zůstanou zapnuté i po vypnutí.</string>
   <string name="entry_minutes_helper">Zadejte minuty od 1 do 1440 a stiskněte zaškrtnutí.</string>
   <string name="entry_clock_helper">Zadejte čas jako HHMM, například 2230, a stiskněte zaškrtnutí.</string>
   <string name="entry_error_minutes">Zadejte 1 až 1440 minut. Původní hodnota zůstane.</string>

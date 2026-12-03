@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Emlékeztető, amíg a tévé be van kapcsolva ebben az idősávban. A kezdet és a vég beállításához nyomd meg.</string>
   <string name="settings_bedtime_value">%1$s és %2$s között</string>
   <string name="settings_reminders">Emlékeztetők</string>
-  <string name="settings_reminders_helper">Szalagcím a korlát 80%%-ánál és 100%%-ánál, valamint lefekvéskor. Kikapcsolt emlékeztetőknél a korlátok érvényben maradnak.</string>
+  <string name="settings_reminders_helper" formatted="false">Szalagcím a korlát 80%-ánál és 100%-ánál, valamint lefekvéskor. Kikapcsolt emlékeztetőknél a korlátok érvényben maradnak.</string>
   <string name="entry_minutes_helper">Írj be 1 és 1440 közötti percet, majd nyomd meg a pipát.</string>
   <string name="entry_clock_helper">Írd be az időt ÓÓPP formában, például 2230, majd nyomd meg a pipát.</string>
   <string name="entry_error_minutes">Adj meg 1 és 1440 közötti percet. A régi érték marad.</string>

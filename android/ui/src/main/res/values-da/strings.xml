@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Påmindelse, mens TV\'et er tændt inden for dette tidsrum. Tryk for at sætte start og slut.</string>
   <string name="settings_bedtime_value">%1$s til %2$s</string>
   <string name="settings_reminders">Påmindelser</string>
-  <string name="settings_reminders_helper">Et banner ved 80%% og 100%% af en grænse og ved sengetid. Grænserne gælder også, når påmindelserne er slået fra.</string>
+  <string name="settings_reminders_helper" formatted="false">Et banner ved 80% og 100% af en grænse og ved sengetid. Grænserne gælder også, når påmindelserne er slået fra.</string>
   <string name="entry_minutes_helper">Skriv minutter fra 1 til 1440, og tryk derefter på fluebenet.</string>
   <string name="entry_clock_helper">Skriv tiden som HHMM, for eksempel 2230, og tryk derefter på fluebenet.</string>
   <string name="entry_error_minutes">Indtast 1 til 1440 minutter. Den gamle værdi bliver.</string>

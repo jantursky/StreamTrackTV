@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Påminnelse medan TV:n är på inom det här tidsfönstret. Tryck för att ange start och slut.</string>
   <string name="settings_bedtime_value">%1$s till %2$s</string>
   <string name="settings_reminders">Påminnelser</string>
-  <string name="settings_reminders_helper">En banderoll vid 80%% och 100%% av en gräns, och vid läggdags. Gränserna gäller även när påminnelserna är av.</string>
+  <string name="settings_reminders_helper" formatted="false">En banderoll vid 80% och 100% av en gräns, och vid läggdags. Gränserna gäller även när påminnelserna är av.</string>
   <string name="entry_minutes_helper">Skriv minuter från 1 till 1440 och tryck sedan på bocken.</string>
   <string name="entry_clock_helper">Skriv tiden som HHMM, till exempel 2230, och tryck sedan på bocken.</string>
   <string name="entry_error_minutes">Ange 1 till 1440 minuter. Det gamla värdet behålls.</string>

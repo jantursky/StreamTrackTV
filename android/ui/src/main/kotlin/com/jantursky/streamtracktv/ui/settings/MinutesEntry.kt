@@ -3,9 +3,6 @@ package com.jantursky.streamtracktv.ui.settings
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.width
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -32,6 +29,7 @@ const val ENTRY_VALUE_TAG = "entry-value"
 const val ENTRY_ERROR_TAG = "entry-error"
 const val ENTRY_REMOVE_TAG = "entry-remove"
 const val ENTRY_WEEKEND_TAG = "entry-weekend"
+const val ENTRY_BACK_TAG = "entry-back"
 
 /** Largest daily limit in minutes, one full day. */
 const val MAX_LIMIT_MINUTES = 1440
@@ -86,47 +84,53 @@ fun MinutesEntryScreen(
 
     Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Text(title, style = MaterialTheme.typography.displayMedium, color = palette.ink, modifier = Modifier.testTag(ENTRY_TITLE_TAG))
-        Text(shown, style = MaterialTheme.typography.headlineMedium, color = palette.ink, modifier = Modifier.testTag(ENTRY_VALUE_TAG))
-        Caption(
-            stringResource(if (kind == EntryKind.CLOCK) R.string.entry_clock_helper else R.string.entry_minutes_helper),
-        )
-        error?.let {
-            Text(
-                stringResource(it),
-                style = MaterialTheme.typography.bodyLarge,
-                color = palette.ink,
-                modifier = Modifier.testTag(ENTRY_ERROR_TAG),
+        // The buttons sit beside the keypad: below it they fall off a 540 dp high TV screen.
+        Row(horizontalArrangement = Arrangement.spacedBy(32.dp)) {
+            DigitPad(
+                enabled = true,
+                onDigit = { digit ->
+                    error = null
+                    if (digits.length < MAX_DIGITS) digits += digit
+                },
+                onDelete = {
+                    error = null
+                    digits = digits.dropLast(1)
+                },
+                onSubmit = {
+                    val value = if (kind == EntryKind.CLOCK) parseClock(digits) else parseMinutes(digits)
+                    if (value != null) {
+                        onSave(value)
+                    } else {
+                        error = if (kind == EntryKind.CLOCK) R.string.entry_error_clock else R.string.entry_error_minutes
+                    }
+                },
+                focusRequester = focus,
             )
-        }
-        DigitPad(
-            enabled = true,
-            onDigit = { digit ->
-                error = null
-                if (digits.length < MAX_DIGITS) digits += digit
-            },
-            onDelete = {
-                error = null
-                digits = digits.dropLast(1)
-            },
-            onSubmit = {
-                val value = if (kind == EntryKind.CLOCK) parseClock(digits) else parseMinutes(digits)
-                if (value != null) {
-                    onSave(value)
-                } else {
-                    error = if (kind == EntryKind.CLOCK) R.string.entry_error_clock else R.string.entry_error_minutes
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(
+                    shown,
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = palette.ink,
+                    modifier = Modifier.testTag(ENTRY_VALUE_TAG),
+                )
+                Caption(
+                    stringResource(if (kind == EntryKind.CLOCK) R.string.entry_clock_helper else R.string.entry_minutes_helper),
+                )
+                error?.let {
+                    Text(
+                        stringResource(it),
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = palette.ink,
+                        modifier = Modifier.testTag(ENTRY_ERROR_TAG),
+                    )
                 }
-            },
-            focusRequester = focus,
-        )
-        Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-            PillButton(stringResource(R.string.entry_remove), { onSave(null) }, Modifier.testTag(ENTRY_REMOVE_TAG))
-            weekendRow?.let {
-                PillButton(stringResource(R.string.settings_weekend_value), it, Modifier.testTag(ENTRY_WEEKEND_TAG))
+                PillButton(stringResource(R.string.entry_remove), { onSave(null) }, Modifier.testTag(ENTRY_REMOVE_TAG))
+                weekendRow?.let {
+                    PillButton(stringResource(R.string.settings_weekend_value), it, Modifier.testTag(ENTRY_WEEKEND_TAG))
+                }
+                PillButton(stringResource(R.string.back), onBack, Modifier.testTag(ENTRY_BACK_TAG))
             }
-            Spacer(Modifier.width(8.dp))
-            PillButton(stringResource(R.string.back), onBack)
         }
-        Spacer(Modifier.height(8.dp))
     }
 }
 

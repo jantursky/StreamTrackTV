@@ -251,7 +251,7 @@
   <string name="settings_bedtime_helper">이 시간대에 TV가 켜져 있으면 알림을 표시합니다. 눌러서 시작과 종료를 설정하세요.</string>
   <string name="settings_bedtime_value">%1$s~%2$s</string>
   <string name="settings_reminders">알림</string>
-  <string name="settings_reminders_helper">한도의 80%%와 100%%, 그리고 취침 시간에 배너를 표시합니다. 알림을 꺼도 한도는 유지됩니다.</string>
+  <string name="settings_reminders_helper" formatted="false">한도의 80%와 100%, 그리고 취침 시간에 배너를 표시합니다. 알림을 꺼도 한도는 유지됩니다.</string>
   <string name="entry_minutes_helper">1에서 1440 사이의 분을 입력한 뒤 확인 표시를 누르세요.</string>
   <string name="entry_clock_helper">시간을 HHMM 형식으로 입력하세요. 예: 2230. 그런 다음 확인 표시를 누르세요.</string>
   <string name="entry_error_minutes">1에서 1440분 사이로 입력하세요. 기존 값은 유지됩니다.</string>

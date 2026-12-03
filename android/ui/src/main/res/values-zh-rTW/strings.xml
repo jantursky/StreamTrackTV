@@ -251,7 +251,7 @@
   <string name="settings_bedtime_helper">電視在此時段內開啟時提醒。按下即可設定開始和結束時間。</string>
   <string name="settings_bedtime_value">%1$s 至 %2$s</string>
   <string name="settings_reminders">提醒</string>
-  <string name="settings_reminders_helper">在達到上限的 80%% 和 100%% 時，以及就寢時間顯示橫幅。關閉後上限仍然有效。</string>
+  <string name="settings_reminders_helper" formatted="false">在達到上限的 80% 和 100% 時，以及就寢時間顯示橫幅。關閉後上限仍然有效。</string>
   <string name="entry_minutes_helper">輸入 1 到 1440 的分鐘數，然後按下勾選鍵。</string>
   <string name="entry_clock_helper">以 HHMM 格式輸入時間，例如 2230，然後按下勾選鍵。</string>
   <string name="entry_error_minutes">請輸入 1 到 1440 分鐘。原本的數值會保留。</string>

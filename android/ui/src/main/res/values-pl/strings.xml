@@ -278,7 +278,7 @@
   <string name="settings_bedtime_helper">Przypomnienie, gdy telewizor jest włączony w tym przedziale. Naciśnij, aby ustawić początek i koniec.</string>
   <string name="settings_bedtime_value">Od %1$s do %2$s</string>
   <string name="settings_reminders">Przypomnienia</string>
-  <string name="settings_reminders_helper">Komunikat przy 80%% i 100%% limitu oraz w porze snu. Limity działają nadal, gdy przypomnienia są wyłączone.</string>
+  <string name="settings_reminders_helper" formatted="false">Komunikat przy 80% i 100% limitu oraz w porze snu. Limity działają nadal, gdy przypomnienia są wyłączone.</string>
   <string name="entry_minutes_helper">Wpisz minuty od 1 do 1440, a potem naciśnij znacznik wyboru.</string>
   <string name="entry_clock_helper">Wpisz godzinę jako GGMM, na przykład 2230, a potem naciśnij znacznik wyboru.</string>
   <string name="entry_error_minutes">Wpisz od 1 do 1440 minut. Poprzednia wartość zostaje.</string>

@@ -296,7 +296,7 @@
   <string name="settings_bedtime_helper">تذكير أثناء تشغيل التلفاز داخل هذه الفترة. اضغط لتحديد البداية والنهاية.</string>
   <string name="settings_bedtime_value">%1$s إلى %2$s</string>
   <string name="settings_reminders">التذكيرات</string>
-  <string name="settings_reminders_helper">شريط تنبيه عند 80%% و100%% من الحد، وعند وقت النوم. تبقى الحدود مفعّلة عند الإيقاف.</string>
+  <string name="settings_reminders_helper" formatted="false">شريط تنبيه عند 80% و100% من الحد، وعند وقت النوم. تبقى الحدود مفعّلة عند الإيقاف.</string>
   <string name="entry_minutes_helper">اكتب الدقائق من 1 إلى 1440، ثم اضغط علامة الصح.</string>
   <string name="entry_clock_helper">اكتب الوقت بصيغة HHMM، مثل 2230، ثم اضغط علامة الصح.</string>
   <string name="entry_error_minutes">أدخل من 1 إلى 1440 دقيقة. تبقى القيمة القديمة.</string>

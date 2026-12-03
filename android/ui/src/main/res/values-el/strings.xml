@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Υπενθύμιση όσο η τηλεόραση είναι αναμμένη μέσα σε αυτό το διάστημα. Πατήστε για να ορίσετε την αρχή και το τέλος.</string>
   <string name="settings_bedtime_value">%1$s έως %2$s</string>
   <string name="settings_reminders">Υπενθυμίσεις</string>
-  <string name="settings_reminders_helper">Ένα banner στο 80%% και στο 100%% ενός ορίου και στην ώρα ύπνου. Τα όρια μένουν ενεργά όταν οι υπενθυμίσεις είναι απενεργοποιημένες.</string>
+  <string name="settings_reminders_helper" formatted="false">Ένα banner στο 80% και στο 100% ενός ορίου και στην ώρα ύπνου. Τα όρια μένουν ενεργά όταν οι υπενθυμίσεις είναι απενεργοποιημένες.</string>
   <string name="entry_minutes_helper">Πληκτρολογήστε λεπτά από 1 έως 1440 και πατήστε το σημάδι επιλογής.</string>
   <string name="entry_clock_helper">Πληκτρολογήστε την ώρα ως HHMM, για παράδειγμα 2230, και πατήστε το σημάδι επιλογής.</string>
   <string name="entry_error_minutes">Εισαγάγετε από 1 έως 1440 λεπτά. Η παλιά τιμή μένει.</string>

@@ -251,7 +251,7 @@
   <string name="settings_bedtime_helper">电视在此时间段内开着时显示提醒。按确认键设置开始和结束时间。</string>
   <string name="settings_bedtime_value">%1$s 至 %2$s</string>
   <string name="settings_reminders">提醒</string>
-  <string name="settings_reminders_helper">在达到限额的 80%% 和 100%% 时以及就寝时间显示横幅。关闭提醒后限额仍然有效。</string>
+  <string name="settings_reminders_helper" formatted="false">在达到限额的 80% 和 100% 时以及就寝时间显示横幅。关闭提醒后限额仍然有效。</string>
   <string name="entry_minutes_helper">输入 1 到 1440 之间的分钟数，然后按对勾。</string>
   <string name="entry_clock_helper">按 HHMM 输入时间，例如 2230，然后按对勾。</string>
   <string name="entry_error_minutes">请输入 1 到 1440 分钟。原值保持不变。</string>

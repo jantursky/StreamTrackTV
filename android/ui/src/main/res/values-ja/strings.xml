@@ -251,7 +251,7 @@
   <string name="settings_bedtime_helper">この時間帯にテレビがついているとリマインダーを表示します。押して開始と終了を設定します。</string>
   <string name="settings_bedtime_value">%1$s〜%2$s</string>
   <string name="settings_reminders">リマインダー</string>
-  <string name="settings_reminders_helper">上限の80%%と100%%、および就寝時刻にバナーを表示します。オフにしても上限は有効です。</string>
+  <string name="settings_reminders_helper" formatted="false">上限の80%と100%、および就寝時刻にバナーを表示します。オフにしても上限は有効です。</string>
   <string name="entry_minutes_helper">1〜1440の分数を入力し、チェックマークを押してください。</string>
   <string name="entry_clock_helper">時刻を HHMM 形式で入力し(例: 2230)、チェックマークを押してください。</string>
   <string name="entry_error_minutes">1〜1440分で入力してください。元の値は変わりません。</string>

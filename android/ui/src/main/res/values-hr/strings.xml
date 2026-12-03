@@ -269,7 +269,7 @@
   <string name="settings_bedtime_helper">Podsjetnik dok je televizor uključen unutar ovog razdoblja. Pritisnite da postavite početak i kraj.</string>
   <string name="settings_bedtime_value">%1$s do %2$s</string>
   <string name="settings_reminders">Podsjetnici</string>
-  <string name="settings_reminders_helper">Natpis pri 80%% i 100%% ograničenja te u vrijeme spavanja. Ograničenja ostaju uključena kad su podsjetnici isključeni.</string>
+  <string name="settings_reminders_helper" formatted="false">Natpis pri 80% i 100% ograničenja te u vrijeme spavanja. Ograničenja ostaju uključena kad su podsjetnici isključeni.</string>
   <string name="entry_minutes_helper">Upišite minute od 1 do 1440, a zatim pritisnite kvačicu.</string>
   <string name="entry_clock_helper">Upišite vrijeme kao HHMM, na primjer 2230, a zatim pritisnite kvačicu.</string>
   <string name="entry_error_minutes">Unesite od 1 do 1440 minuta. Stara vrijednost ostaje.</string>

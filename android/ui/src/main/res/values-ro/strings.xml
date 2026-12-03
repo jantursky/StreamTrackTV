@@ -269,7 +269,7 @@
   <string name="settings_bedtime_helper">Memento cât timp televizorul este pornit în acest interval. Apasă pentru a seta începutul și sfârșitul.</string>
   <string name="settings_bedtime_value">%1$s până la %2$s</string>
   <string name="settings_reminders">Mementouri</string>
-  <string name="settings_reminders_helper">Un banner la 80%% și la 100%% dintr-o limită și la ora de culcare. Limitele rămân active când mementourile sunt oprite.</string>
+  <string name="settings_reminders_helper" formatted="false">Un banner la 80% și la 100% dintr-o limită și la ora de culcare. Limitele rămân active când mementourile sunt oprite.</string>
   <string name="entry_minutes_helper">Tastează minute de la 1 la 1440, apoi apasă bifa.</string>
   <string name="entry_clock_helper">Tastează ora ca HHMM, de exemplu 2230, apoi apasă bifa.</string>
   <string name="entry_error_minutes">Introdu de la 1 la 1440 de minute. Valoarea veche rămâne.</string>

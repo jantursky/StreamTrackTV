@@ -278,7 +278,7 @@
   <string name="settings_bedtime_helper">Нагадування, поки телевізор увімкнений у цьому проміжку. Натисніть, щоб задати початок і кінець.</string>
   <string name="settings_bedtime_value">%1$s - %2$s</string>
   <string name="settings_reminders">Нагадування</string>
-  <string name="settings_reminders_helper">Банер на 80%% і 100%% ліміту та в час сну. Коли нагадування вимкнено, ліміти діють.</string>
+  <string name="settings_reminders_helper" formatted="false">Банер на 80% і 100% ліміту та в час сну. Коли нагадування вимкнено, ліміти діють.</string>
   <string name="entry_minutes_helper">Введіть хвилини від 1 до 1440, потім натисніть позначку підтвердження.</string>
   <string name="entry_clock_helper">Введіть час як ГГХХ, наприклад 2230, потім натисніть позначку підтвердження.</string>
   <string name="entry_error_minutes">Введіть від 1 до 1440 хвилин. Старе значення залишається.</string>

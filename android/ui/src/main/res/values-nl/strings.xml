@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Herinnering terwijl de tv aan staat binnen dit tijdvak. Druk om het begin en het einde in te stellen.</string>
   <string name="settings_bedtime_value">%1$s tot %2$s</string>
   <string name="settings_reminders">Herinneringen</string>
-  <string name="settings_reminders_helper">Een melding bij 80%% en 100%% van een limiet, en op bedtijd. Limieten blijven actief als dit uit staat.</string>
+  <string name="settings_reminders_helper" formatted="false">Een melding bij 80% en 100% van een limiet, en op bedtijd. Limieten blijven actief als dit uit staat.</string>
   <string name="entry_minutes_helper">Typ minuten van 1 tot 1440 en druk op het vinkje.</string>
   <string name="entry_clock_helper">Typ de tijd als UUMM, bijvoorbeeld 2230, en druk op het vinkje.</string>
   <string name="entry_error_minutes">Voer 1 tot 1440 minuten in. De oude waarde blijft.</string>

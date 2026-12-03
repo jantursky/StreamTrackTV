@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">TV bu aralıkta açıkken hatırlatma verir. Başlangıcı ve bitişi ayarlamak için basın.</string>
   <string name="settings_bedtime_value">%1$s - %2$s</string>
   <string name="settings_reminders">Hatırlatmalar</string>
-  <string name="settings_reminders_helper">Sınırın %%80 ve %%100\'ünde ve uyku saatinde bir bildirim. Kapalıyken sınırlar yine de geçerli kalır.</string>
+  <string name="settings_reminders_helper" formatted="false">Sınırın %80 ve %100\'ünde ve uyku saatinde bir bildirim. Kapalıyken sınırlar yine de geçerli kalır.</string>
   <string name="entry_minutes_helper">1 ile 1440 arasında dakika yazın, sonra onay işaretine basın.</string>
   <string name="entry_clock_helper">Saati SSDD biçiminde yazın, örneğin 2230, sonra onay işaretine basın.</string>
   <string name="entry_error_minutes">1 ile 1440 arasında dakika girin. Eski değer korunur.</string>

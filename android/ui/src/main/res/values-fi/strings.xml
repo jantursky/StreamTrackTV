@@ -260,7 +260,7 @@
   <string name="settings_bedtime_helper">Muistutus, kun televisio on päällä tällä aikavälillä. Aseta alku ja loppu painamalla.</string>
   <string name="settings_bedtime_value">%1$s - %2$s</string>
   <string name="settings_reminders">Muistutukset</string>
-  <string name="settings_reminders_helper">Banneri rajan 80 %% ja 100 %% kohdalla sekä nukkumaanmenoaikana. Rajat pysyvät voimassa, kun muistutukset ovat pois päältä.</string>
+  <string name="settings_reminders_helper" formatted="false">Banneri rajan 80 % ja 100 % kohdalla sekä nukkumaanmenoaikana. Rajat pysyvät voimassa, kun muistutukset ovat pois päältä.</string>
   <string name="entry_minutes_helper">Kirjoita minuutit väliltä 1–1440 ja paina sitten valintamerkkiä.</string>
   <string name="entry_clock_helper">Kirjoita aika muodossa HHMM, esimerkiksi 2230, ja paina sitten valintamerkkiä.</string>
   <string name="entry_error_minutes">Anna 1–1440 minuuttia. Vanha arvo säilyy.</string>

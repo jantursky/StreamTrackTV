@@ -269,7 +269,7 @@
   <string name="settings_bedtime_helper">Promemoria mentre la TV è accesa in questa fascia. Premi per impostare inizio e fine.</string>
   <string name="settings_bedtime_value">Da %1$s a %2$s</string>
   <string name="settings_reminders">Promemoria</string>
-  <string name="settings_reminders_helper">Un avviso all\'80%% e al 100%% di un limite, e all\'ora di andare a letto. I limiti restano attivi anche se disattivati.</string>
+  <string name="settings_reminders_helper" formatted="false">Un avviso all\'80% e al 100% di un limite, e all\'ora di andare a letto. I limiti restano attivi anche se disattivati.</string>
   <string name="entry_minutes_helper">Digita i minuti da 1 a 1440, poi premi il segno di spunta.</string>
   <string name="entry_clock_helper">Digita l\'ora come HHMM, per esempio 2230, poi premi il segno di spunta.</string>
   <string name="entry_error_minutes">Inserisci da 1 a 1440 minuti. Il valore precedente resta.</string>
