@@ -1,5 +1,5 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { KEY_CLASSES, SECURITY_EVENT_TYPES } from 'streamtrack-tv'
+import { KEY_CLASSES, LOGGED_EVENT_TYPES } from 'streamtrack-tv'
 import { z } from 'zod'
 import { fetchAllRows, parseRow, parseRows } from '../supabase/query'
 import { pickTimeZone, todayIn } from '../time/days'
@@ -23,6 +23,7 @@ const deviceRow = z.object({
   last_seen_at: z.string().nullable(),
   revoked_at: z.string().nullable(),
   created_at: z.string(),
+  capture_enabled: z.boolean(),
 })
 
 const goalRow = z.object({
@@ -126,7 +127,7 @@ export function createSupabaseSource(client: SupabaseClient, userId: string, now
         deviceRow,
         await client
           .from('devices')
-          .select('id, name, model, member_id, last_seen_at, revoked_at, created_at')
+          .select('id, name, model, member_id, last_seen_at, revoked_at, created_at, capture_enabled')
           .eq('user_id', userId)
           .order('created_at'),
       )
@@ -138,6 +139,7 @@ export function createSupabaseSource(client: SupabaseClient, userId: string, now
         lastSeenAt: r.last_seen_at,
         revokedAt: r.revoked_at,
         createdAt: r.created_at,
+        captureEnabled: r.capture_enabled,
       }))
     },
     async members() {
@@ -196,7 +198,7 @@ export function createSupabaseSource(client: SupabaseClient, userId: string, now
       if (filter.deviceIds?.length === 0 || filter.types?.length === 0) return []
       let query = client
         .from('security_events')
-        .select('id, device_id, type, occurred_at, received_at, value')
+        .select('id, device_id, type, occurred_at, received_at, value, detail')
         .eq('user_id', userId)
       if (filter.deviceIds) query = query.in('device_id', filter.deviceIds)
       if (filter.types) query = query.in('type', filter.types)
@@ -204,10 +206,11 @@ export function createSupabaseSource(client: SupabaseClient, userId: string, now
         z.object({
           id: z.string(),
           device_id: z.string(),
-          type: z.enum(SECURITY_EVENT_TYPES),
+          type: z.enum(LOGGED_EVENT_TYPES),
           occurred_at: z.string(),
           received_at: z.string(),
           value: z.number().nullable(),
+          detail: z.string().nullable(),
         }),
         await query.order('occurred_at', { ascending: false }).order('id').limit(filter.limit),
       )
@@ -218,6 +221,7 @@ export function createSupabaseSource(client: SupabaseClient, userId: string, now
         at: r.occurred_at,
         receivedAt: r.received_at,
         value: r.value,
+        detail: r.detail,
       }))
     },
     async dayBuckets(span, deviceIds) {

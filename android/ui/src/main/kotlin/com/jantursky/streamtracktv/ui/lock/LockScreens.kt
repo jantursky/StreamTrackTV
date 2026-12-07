@@ -86,12 +86,17 @@ fun LockScreen(
 
 /** Turn the PIN on, change it or turn it off, from Settings. Calls [onClose] when it ends or is cancelled. */
 @Composable
-fun PinFlowRoute(mode: PinFlowMode, graph: UiGraph, onClose: () -> Unit) {
+fun PinFlowRoute(mode: PinFlowMode, graph: UiGraph, onVerified: () -> Unit = {}, onClose: () -> Unit) {
     val viewModel =
         viewModel(key = mode.name) { PinFlowViewModel(mode, graph.pinLock.store, graph.pinLock.session, graph.pinLock.recorder) }
     val state by viewModel.state.collectAsStateWithLifecycle()
     BackHandler(onBack = onClose)
-    LaunchedEffect(state.done) { if (state.done) onClose() }
+    LaunchedEffect(state.done) {
+        if (state.done) {
+            if (mode == PinFlowMode.VERIFY) onVerified()
+            onClose()
+        }
+    }
     PinFlowScreen(state, viewModel::onDigit, viewModel::onDelete, viewModel::onSubmit, onClose)
 }
 

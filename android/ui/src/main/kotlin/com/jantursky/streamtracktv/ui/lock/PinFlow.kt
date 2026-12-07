@@ -13,8 +13,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
-/** What the owner is doing with the PIN from Settings. */
-enum class PinFlowMode { SET, CHANGE, DISABLE }
+/** What the owner is doing with the PIN from Settings. [VERIFY] only asks for the current PIN, to guard another setting. */
+enum class PinFlowMode { SET, CHANGE, DISABLE, VERIFY }
 
 /** Which PIN is being asked for. */
 enum class PinStep { CURRENT, NEW, REPEAT }
@@ -74,6 +74,8 @@ class PinFlowViewModel(
             PinCheck.Correct, PinCheck.NotSet -> {
                 if (mode == PinFlowMode.DISABLE) {
                     recorder.record(SecurityEventType.PIN_DISABLED)
+                    _state.value = _state.value.copy(entered = "", done = true)
+                } else if (mode == PinFlowMode.VERIFY) {
                     _state.value = _state.value.copy(entered = "", done = true)
                 } else {
                     _state.value = PinFlowState(mode, PinStep.NEW)

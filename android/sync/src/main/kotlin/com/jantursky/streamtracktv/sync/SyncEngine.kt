@@ -61,10 +61,36 @@ class SyncEngine(
     suspend fun sync(): SyncOutcome =
         mutex.withLock {
             val outcome = upload()
-            if (outcome !is SyncOutcome.NotPaired && outcome !is SyncOutcome.Unauthorized) uploadEvents()
+            if (outcome !is SyncOutcome.NotPaired && outcome !is SyncOutcome.Unauthorized) {
+                uploadEvents()
+                pushCaptureSetting()
+            }
             record(outcome)
             outcome
         }
+
+    /**
+     * Tells the server the TV's Remote capture setting when the server does not have it yet. Returns true when the
+     * server has the current value afterwards (or the TV is not paired and so has nothing to tell). A failure is
+     * left for the next sync, which tries again; the server refuses capture requests until it hears "on".
+     */
+    suspend fun pushCaptureSetting(): Boolean {
+        val current = settings.current()
+        if (current.captureEnabled == current.captureAcknowledged) return true
+        val server = current.serverUrl?.let { ServerUrl.parse(it, allowHttp = true) }
+        val token = credentials.token()
+        if (server == null || token == null) return false
+        return when (val result = api.setCaptureEnabled(server, token, current.captureEnabled)) {
+            is ApiResult.Ok -> {
+                settings.recordCaptureAcknowledged(result.value.enabled)
+                result.value.enabled == current.captureEnabled
+            }
+
+            is ApiResult.Failed -> {
+                false
+            }
+        }
+    }
 
     /** The events the next sync would send first, for the privacy screen. */
     suspend fun nextEvents(): EventsRequestDto = EventsRequestDto(events = securityLog.pending().map { it.toDto() })

@@ -60,8 +60,8 @@ function fakeAdmin(rows: Map<string, Row>): SupabaseClient {
     rpc: async (_name: string, args: { p_user: string; p_min_interval: string }) => {
       const row = rows.get(args.p_user)
       const due =
-        row !== undefined && row.enabled && (row.sentAt === null || Date.parse(row.sentAt) < Date.now() - 6 * DAY)
-      if (due) row.sentAt = new Date().toISOString()
+        row !== undefined && row.enabled && (row.sentAt === null || Date.parse(row.sentAt) < NOW.getTime() - 6 * DAY)
+      if (due) row.sentAt = NOW.toISOString()
       return { data: due, error: null }
     },
     auth: {

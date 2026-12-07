@@ -186,7 +186,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Oprávnenie počítadla ovládača</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV využíva túto službu dostupnosti iba na počítanie stlačení ovládača podľa triedy: D-Pad, výber, späť, domov, médiá, hlasitosť alebo iné. Nikdy nezaznamenáva, ktorá klávesa bola stlačená, nečíta obrazovku ani text a neblokuje žiadnu klávesu. Môže zobraziť krátke pripomenutie o limite alebo čase spánku. Súhlasom otvoríte nastavenia a službu zapnete, alebo odmietnite.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV používa túto službu dostupnosti iba na počítanie stlačení diaľkového ovládača podľa tried: D-Pad, výber, späť, domov, médiá, hlasitosť alebo iné. Nikdy nezaznamenáva, ktoré tlačidlo bolo stlačené, nečíta obrazovku ani text a neblokuje žiadne tlačidlo. Môže zobraziť krátke pripomenutie limitu alebo času spánku. Ak v Nastaveniach zapneš Vzdialenú snímku, môže tiež urobiť jednu snímku obrazovky, keď o ňu majiteľ požiada na webe, a zobrazí upozornenie. Súhlasom otvoríš nastavenia a zapneš službu, alebo odmietni.</string>
   <string name="disclosure_accessibility_agree">Súhlasím, otvoriť nastavenia</string>
   <string name="disclosure_accessibility_decline">Nie, ďakujem</string>
 
@@ -201,7 +201,7 @@
   <string name="privacy_never_title">Nikdy sa nezbiera</string>
   <string name="privacy_never_1">Ktoré tlačidlo bolo stlačené, nad rámec jeho triedy</string>
   <string name="privacy_never_2">Text, ktorý píšete, heslá alebo vyhľadávané výrazy</string>
-  <string name="privacy_never_3">Obsah obrazovky, snímky obrazovky alebo názvy okien</string>
+  <string name="privacy_never_3">Obsah obrazovky alebo názvy okien, okrem jedinej snímky obrazovky, ktorú Vzdialená snímka urobí na žiadosť majiteľa</string>
   <string name="privacy_never_4">Čo pozeráte v aplikácii: tituly, kanály alebo adresy URL</string>
   <string name="privacy_never_5">Poloha, mikrofón, kamera, kontakty alebo účty</string>
   <string name="privacy_never_6">Reklamné ID ani údaje pre tretie strany</string>
@@ -305,4 +305,9 @@
   <string name="storage_server_body">Televízor odosiela hodinové súčty na server, ktorý ste si nastavili. Televízor s ním spárujete v ďalšom kroku.</string>
   <string name="settings_connect">Pripojiť k serveru</string>
   <string name="settings_connect_helper">Odosielať údaje tohto televízora na server, ktorý ste si nastavili, a potom s ním televízor spárovať.</string>
+  <string name="settings_capture">Vzdialená snímka</string>
+  <string name="settings_capture_helper">Umožňuje majiteľovi vyžiadať z webu jednu snímku obrazovky tohto TV. Na obrazovke sa pokaždé zobrazí upozornenie. Zmena si vyžiada tvoj PIN.</string>
+  <string name="setup_capture_title">Snímky obrazovky zatiaľ nie sú povolené</string>
+  <string name="setup_capture_body">Počítadlo diaľkového ovládača je zapnuté, ale Android mu nedal povolenie na snímky obrazovky. Vypni a znova zapni počítadlo diaľkového ovládača v nastaveniach dostupnosti. Dovtedy Vzdialená snímka posiela iba stav TV bez obrázka.</string>
+  <string name="privacy_collected_6">Iba keď je Vzdialená snímka zapnutá a majiteľ o ňu požiada na webe: jedna snímka obrazovky a krátky stav TV, uložené 24 hodín</string>
 </resources>

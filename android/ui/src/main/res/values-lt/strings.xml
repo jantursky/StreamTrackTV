@@ -186,7 +186,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Nuotolinio valdiklio skaitiklio leidimas</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV naudoja šią pritaikomumo paslaugą tik nuotolinio valdymo paspaudimams skaičiuoti pagal klasę: D-Pad, pasirinkimas, atgal, pradžia, medija, garsumas ar kita. Ji niekada neįrašo, koks klavišas buvo paspaustas, neskaito ekrano ar teksto ir neblokuoja jokio klavišo. Ji gali rodyti trumpą priminimą apie ribą ar miego laiką. Sutikite, kad atidarytumėte nustatymus ir įjungtumėte paslaugą, arba atsisakykite.</string>
+  <string name="disclosure_accessibility_body">„StreamTrack TV“ naudoja šią specialiųjų įgalinimų paslaugą tik nuotolinio valdymo paspaudimams skaičiuoti pagal klasę: kryptys, pasirinkimas, atgal, pradžia, medija, garsumas ar kita. Ji niekada neįrašo, kuris mygtukas buvo paspaustas, niekada neskaito ekrano ar teksto ir niekada neblokuoja mygtukų. Ji gali parodyti trumpą priminimą apie limitą ar miego laiką. Jei Nustatymuose įjungsite Nuotolinį ekrano fiksavimą, ji taip pat gali padaryti vieną ekrano nuotrauką, kai savininkas paprašo internetu, ir tuo metu parodo pranešimą. Sutikite, kad atidarytumėte nustatymus ir įjungtumėte paslaugą, arba atsisakykite.</string>
   <string name="disclosure_accessibility_agree">Sutinku, atidaryti nustatymus</string>
   <string name="disclosure_accessibility_decline">Ne, ačiū</string>
 
@@ -201,7 +201,7 @@
   <string name="privacy_never_title">Niekada nerenkama</string>
   <string name="privacy_never_1">Kuris klavišas paspaustas, be jo klasės</string>
   <string name="privacy_never_2">Jūsų įvestas tekstas, slaptažodžiai ar paieškos užklausos</string>
-  <string name="privacy_never_3">Ekrano turinys, ekrano nuotraukos ar langų pavadinimai</string>
+  <string name="privacy_never_3">Ekrano turinys ar langų pavadinimai, išskyrus vieną ekrano nuotrauką, kurią Nuotolinis ekrano fiksavimas padaro savininkui paprašius</string>
   <string name="privacy_never_4">Ką žiūrite programoje: pavadinimai, kanalai ar URL</string>
   <string name="privacy_never_5">Vieta, mikrofonas, kamera, kontaktai ar paskyros</string>
   <string name="privacy_never_6">Reklamos ID ar bet kokie duomenys trečiosioms šalims</string>
@@ -305,4 +305,9 @@
   <string name="storage_server_body">Televizorius įkelia valandines sumas į jūsų paruoštą serverį. Tada su juo susiejate televizorių.</string>
   <string name="settings_connect">Prisijungti prie serverio</string>
   <string name="settings_connect_helper">Įkelkite šio televizoriaus duomenis į jūsų paruoštą serverį, tada susiekite su juo televizorių.</string>
+  <string name="settings_capture">Nuotolinis ekrano fiksavimas</string>
+  <string name="settings_capture_helper">Leidžia savininkui internetu paprašyti vienos šio televizoriaus ekrano nuotraukos. Kaskart ekrane rodomas pranešimas. Norint tai pakeisti, reikia jūsų PIN.</string>
+  <string name="setup_capture_title">Ekrano nuotraukos dar neleidžiamos</string>
+  <string name="setup_capture_body">Nuotolinio valdymo skaitiklis įjungtas, bet „Android“ nesuteikė jam ekrano nuotraukų leidimo. Specialiųjų įgalinimų nustatymuose išjunkite ir vėl įjunkite nuotolinio valdymo skaitiklį. Iki tol Nuotolinis ekrano fiksavimas siunčia televizoriaus būseną be paveikslėlio.</string>
+  <string name="privacy_collected_6">Tik kai įjungtas Nuotolinis ekrano fiksavimas ir savininkas paprašo internetu: viena ekrano nuotrauka ir trumpa televizoriaus būsena, saugoma 24 valandas</string>
 </resources>

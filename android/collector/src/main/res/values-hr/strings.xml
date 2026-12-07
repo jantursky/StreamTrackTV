@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">Brojač daljinskog StreamTrack TV</string>
-  <string name="key_press_service_description">Broji pritiske na daljinski samo po klasi: D-Pad, odabir, natrag, početna, mediji, glasnoća ili ostalo. Može prikazati kratak podsjetnik o ograničenju ili vremenu spavanja. Nikada ne bilježi koja je tipka pritisnuta, nikada ne čita tekst ni sadržaj ekrana i nikada ne blokira tipku.</string>
+  <string name="key_press_service_description">Broji pritiske na daljinski upravljač samo po vrsti: D-Pad, odabir, natrag, početna, mediji, glasnoća ili ostalo. Može prikazati kratki podsjetnik o ograničenju ili vremenu za spavanje. Nikada ne bilježi koja je tipka pritisnuta, nikada ne čita tekst ni sadržaj zaslona i nikada ne blokira tipku. Samo ako vlasnik u aplikaciji uključi Daljinsko snimanje, može napraviti jednu snimku zaslona kada vlasnik to zatraži na webu te pritom prikazuje obavijest na zaslonu.</string>
   <string name="reminder_screen_near">Vrijeme ispred ekrana: danas je ostalo %1$s.</string>
   <string name="reminder_screen_full">Današnje ograničenje vremena ispred ekrana je iskorišteno.</string>
   <string name="reminder_app_near">%1$s: danas je ostalo %2$s.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">Vrijeme je za spavanje. Razmislite o isključivanju televizora.</string>
   <string name="reminder_duration_minutes">%1$d min</string>
   <string name="reminder_duration_hours">%1$d h %2$d min</string>
+  <string name="capture_notice">Snimka zaslona ovog televizora napravljena je na zahtjev vlasnika.</string>
 </resources>

@@ -181,7 +181,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Dopuštenje brojača daljinskog upravljača</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV koristi ovu uslugu pristupačnosti samo za brojanje pritisaka daljinskog po klasi: D-Pad, odabir, natrag, početna, mediji, glasnoća ili drugo. Nikada ne bilježi koja je tipka pritisnuta, ne čita zaslon ni tekst i ne blokira nijednu tipku. Može prikazati kratki podsjetnik o ograničenju ili vremenu za spavanje. Pristanite da otvorite postavke i uključite uslugu ili odbijte.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV koristi ovu uslugu pristupačnosti samo za brojanje pritisaka na daljinski upravljač po vrsti: D-Pad, odabir, natrag, početna, mediji, glasnoća ili ostalo. Nikada ne bilježi koja je tipka pritisnuta, nikada ne čita zaslon ni tekst i nikada ne blokira tipku. Može prikazati kratki podsjetnik o ograničenju ili vremenu za spavanje. Ako u Postavkama uključite Daljinsko snimanje, može napraviti i jednu snimku zaslona kada vlasnik to zatraži na webu te pritom prikazuje obavijest. Pristanite da otvorite postavke i uključite uslugu ili odbijte.</string>
   <string name="disclosure_accessibility_agree">Slažem se, otvori postavke</string>
   <string name="disclosure_accessibility_decline">Ne, hvala</string>
 
@@ -196,7 +196,7 @@
   <string name="privacy_never_title">Nikada se ne prikuplja</string>
   <string name="privacy_never_1">Koja je tipka pritisnuta, osim njezine klase</string>
   <string name="privacy_never_2">Tekst koji upisujete, lozinke ili pretraživanja</string>
-  <string name="privacy_never_3">Sadržaj ekrana, snimke ekrana ili naslovi prozora</string>
+  <string name="privacy_never_3">Sadržaj zaslona ili naslovi prozora, osim jedne snimke zaslona koju Daljinsko snimanje napravi kada vlasnik zatraži</string>
   <string name="privacy_never_4">Što gledate unutar aplikacije: naslovi, kanali ili URL-ovi</string>
   <string name="privacy_never_5">Lokacija, mikrofon, kamera, kontakti ili računi</string>
   <string name="privacy_never_6">Oglasni ID-jevi ili bilo kakvi podaci za treće strane</string>
@@ -296,4 +296,9 @@
   <string name="storage_server_body">Televizor šalje satne zbrojeve na poslužitelj koji ste postavili. Zatim s njim uparujete televizor.</string>
   <string name="settings_connect">Poveži s poslužiteljem</string>
   <string name="settings_connect_helper">Pošaljite podatke ovog televizora na poslužitelj koji ste postavili, a zatim s njim uparite televizor.</string>
+  <string name="settings_capture">Daljinsko snimanje</string>
+  <string name="settings_capture_helper">Omogućuje vlasniku da s weba zatraži jednu snimku zaslona ovog televizora. Svaki put na zaslonu se prikaže obavijest. Za promjenu je potreban vaš PIN.</string>
+  <string name="setup_capture_title">Snimke zaslona još nisu dopuštene</string>
+  <string name="setup_capture_body">Brojač daljinskog upravljača je uključen, ali mu Android nije dao dopuštenje za snimke zaslona. Isključite i ponovno uključite brojač daljinskog upravljača u postavkama pristupačnosti. Do tada Daljinsko snimanje šalje stanje televizora bez slike.</string>
+  <string name="privacy_collected_6">Samo kada je Daljinsko snimanje uključeno i vlasnik to zatraži na webu: jedna snimka zaslona i kratko stanje televizora, čuvaju se 24 sata</string>
 </resources>

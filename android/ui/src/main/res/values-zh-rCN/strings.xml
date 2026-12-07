@@ -171,7 +171,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">遥控器计数权限</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV 仅使用此无障碍服务按类别统计遥控器按键次数：方向键、确认、返回、主页、媒体、音量或其他。它从不记录按下的是哪个键，不读取屏幕或任何文字，也不拦截任何按键。它可能会显示关于使用限额或睡眠时间的简短提醒。同意以打开设置并开启此服务，或拒绝。</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV 仅使用此无障碍服务按类别统计遥控器按键次数：方向键、确认、返回、主页、媒体、音量或其他。它绝不会记录具体按下了哪个键，不会读取屏幕或任何文字，也不会拦截任何按键。它可以显示关于限额或就寝时间的简短提醒。如果您在设置中开启远程截图，它还可以在所有者通过网页请求时截取一张屏幕截图，并在截图时显示通知。同意即可打开设置并开启该服务，也可以拒绝。</string>
   <string name="disclosure_accessibility_agree">同意，打开设置</string>
   <string name="disclosure_accessibility_decline">不，谢谢</string>
 
@@ -186,7 +186,7 @@
   <string name="privacy_never_title">从不收集的内容</string>
   <string name="privacy_never_1">除类别之外，具体按了哪个键</string>
   <string name="privacy_never_2">你输入的文字、密码或搜索内容</string>
-  <string name="privacy_never_3">屏幕内容、截图或窗口标题</string>
+  <string name="privacy_never_3">屏幕内容或窗口标题，但所有者请求时远程截图拍摄的那一张截图除外</string>
   <string name="privacy_never_4">你在应用内观看的内容：标题、频道或 URL</string>
   <string name="privacy_never_5">位置、麦克风、摄像头、联系人或账号</string>
   <string name="privacy_never_6">广告 ID 或任何提供给第三方的数据</string>
@@ -278,4 +278,9 @@
   <string name="storage_server_body">电视会把每小时的汇总上传到你设置的服务器。接下来你要把电视与它配对。</string>
   <string name="settings_connect">连接到服务器</string>
   <string name="settings_connect_helper">把此电视的数据上传到你设置的服务器，然后把电视与它配对。</string>
+  <string name="settings_capture">远程截图</string>
+  <string name="settings_capture_helper">允许所有者通过网页请求获取这台电视的一张截图。每次都会在屏幕上显示通知。更改此项需要输入 PIN。</string>
+  <string name="setup_capture_title">尚未允许截图</string>
+  <string name="setup_capture_body">遥控器计数功能已开启，但 Android 尚未授予其截图权限。请在无障碍设置中先关闭再重新开启遥控器计数。在此之前，远程截图只会发送电视状态，不含图片。</string>
+  <string name="privacy_collected_6">仅当开启远程截图且所有者在网页上请求时：一张截图和电视的简短状态，保存 24 小时</string>
 </resources>

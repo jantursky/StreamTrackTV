@@ -153,7 +153,7 @@ Collected, per local hour:
 Never collected:
 
 - which key was pressed beyond its class; key codes are discarded in the accessibility service
-- typed text, screen content, window titles or screenshots; the service cannot read window content and receives no accessibility events
+- typed text, screen content or window titles; the service cannot read window content and receives no accessibility events. The only picture is the one screenshot of Remote capture, taken when the owner turned the switch on in Settings (behind the PIN) and asks on the web
 - what is watched inside an app
 - the PIN, any digit typed on the lock screen or the PIN hash
 - location, microphone, camera, contacts, accounts or advertising IDs

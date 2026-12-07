@@ -53,3 +53,12 @@ export function mailConfig(env: Env = process.env): MailConfig | null {
   const apiKey = present(env.RESEND_API_KEY)
   return apiKey ? { apiKey, from: present(env.DIGEST_FROM) ?? 'StreamTrack TV <onboarding@resend.dev>' } : null
 }
+
+/**
+ * Remote capture is available unless the deployment turns it off with `CAPTURE_ENABLED=false` (or `0`). Every capture
+ * route and page answers not found while it is off. A TV still has to turn the feature on for itself.
+ */
+export function captureEnabled(env: Env = process.env): boolean {
+  const flag = present(env.CAPTURE_ENABLED)?.trim().toLowerCase()
+  return flag !== 'false' && flag !== '0'
+}

@@ -196,7 +196,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">إذن عداد الجهاز</string>
-  <string name="disclosure_accessibility_body">يستخدم StreamTrack TV خدمة إمكانية الوصول هذه فقط لعدّ ضغطات الجهاز حسب الفئة: D-Pad والاختيار والرجوع والرئيسية والوسائط والصوت وغيرها. لا تسجّل أبدًا أي مفتاح تم الضغط عليه، ولا تقرأ الشاشة أو أي نص، ولا تحظر أي مفتاح. قد تعرض تذكيرًا قصيرًا بشأن حد أو وقت النوم. وافق لفتح الإعدادات وتشغيل الخدمة، أو ارفض.</string>
+  <string name="disclosure_accessibility_body">يستخدم StreamTrack TV خدمة سهولة الاستخدام هذه فقط لعدّ ضغطات جهاز التحكم حسب الفئة: الأسهم، تحديد، رجوع، الرئيسية، الوسائط، مستوى الصوت أو غيرها. لا يسجّل أبدًا أي زر تم الضغط عليه، ولا يقرأ الشاشة أو أي نص، ولا يحجب أي زر. يمكنه عرض تذكير قصير بشأن حد أو وقت النوم. إذا شغّلت الالتقاط عن بُعد في الإعدادات، يمكنه أيضًا التقاط لقطة شاشة واحدة عندما يطلبها المالك عبر الويب، ويعرض إشعارًا عند حدوث ذلك. وافق لفتح الإعدادات وتشغيل الخدمة، أو ارفض.</string>
   <string name="disclosure_accessibility_agree">أوافق، افتح الإعدادات</string>
   <string name="disclosure_accessibility_decline">لا، شكرًا</string>
 
@@ -211,7 +211,7 @@
   <string name="privacy_never_title">لا يُجمع أبدًا</string>
   <string name="privacy_never_1">أي مفتاح ضُغط، بما يتجاوز فئته</string>
   <string name="privacy_never_2">النصوص التي تكتبها أو كلمات المرور أو عمليات البحث</string>
-  <string name="privacy_never_3">محتوى الشاشة أو لقطات الشاشة أو عناوين النوافذ</string>
+  <string name="privacy_never_3">محتوى الشاشة أو عناوين النوافذ، باستثناء لقطة الشاشة الواحدة التي يلتقطها الالتقاط عن بُعد عندما يطلب المالك ذلك</string>
   <string name="privacy_never_4">ما تشاهده داخل التطبيق: العناوين أو القنوات أو عناوين URL</string>
   <string name="privacy_never_5">الموقع أو الميكروفون أو الكاميرا أو جهات الاتصال أو الحسابات</string>
   <string name="privacy_never_6">معرّفات الإعلانات أو أي بيانات لأطراف ثالثة</string>
@@ -323,4 +323,9 @@
   <string name="storage_server_body">يرفع التلفاز إجماليات كل ساعة إلى الخادم الذي أعددته. تقرن التلفاز به في الخطوة التالية.</string>
   <string name="settings_connect">الاتصال بخادم</string>
   <string name="settings_connect_helper">ارفع بيانات هذا التلفاز إلى الخادم الذي أعددته، ثم أقرن التلفاز به.</string>
+  <string name="settings_capture">الالتقاط عن بُعد</string>
+  <string name="settings_capture_helper">يتيح للمالك طلب لقطة شاشة واحدة من هذا التلفزيون عبر الويب. يظهر إشعار على الشاشة في كل مرة. يتطلب تغيير هذا إدخال رمز PIN.</string>
+  <string name="setup_capture_title">لقطات الشاشة غير مسموحة بعد</string>
+  <string name="setup_capture_body">عداد ضغطات جهاز التحكم قيد التشغيل، لكن Android لم يمنحه إذن لقطة الشاشة. أوقف عداد ضغطات جهاز التحكم ثم شغّله من جديد في إعدادات سهولة الاستخدام. إلى ذلك الحين، يرسل الالتقاط عن بُعد حالة التلفزيون دون صورة.</string>
+  <string name="privacy_collected_6">فقط عندما يكون الالتقاط عن بُعد قيد التشغيل ويطلب المالك ذلك عبر الويب: لقطة شاشة واحدة وحالة موجزة للتلفزيون، تُحفظ لمدة 24 ساعة</string>
 </resources>

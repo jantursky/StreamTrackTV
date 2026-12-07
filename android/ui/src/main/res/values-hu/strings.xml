@@ -176,7 +176,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Távirányító-számláló engedélye</string>
-  <string name="disclosure_accessibility_body">A StreamTrack TV ezt a kisegítő szolgáltatást kizárólag a távirányító-nyomások osztályonkénti számlálására használja: D-Pad, kiválasztás, vissza, kezdőlap, média, hangerő vagy egyéb. Soha nem rögzíti, melyik gombot nyomták meg, nem olvassa a képernyőt vagy a szöveget, és nem blokkol gombot. Rövid emlékeztetőt jeleníthet meg egy korlátról vagy a lefekvési időről. Fogadja el a beállítások megnyitásához és a szolgáltatás bekapcsolásához, vagy utasítsa el.</string>
+  <string name="disclosure_accessibility_body">A StreamTrack TV ezt a kisegítő szolgáltatást kizárólag a távirányító-gombnyomások kategóriák szerinti számolására használja: iránygomb, kiválasztás, vissza, kezdőlap, média, hangerő vagy egyéb. Soha nem rögzíti, melyik gombot nyomták meg, nem olvassa a képernyőt vagy a szövegeket, és nem blokkol egyetlen gombot sem. Rövid emlékeztetőt jeleníthet meg egy korlátról vagy a lefekvés idejéről. Ha a Beállításokban bekapcsolod a Távoli képrögzítést, egyetlen képernyőképet is készíthet, amikor a tulajdonos kéri az interneten, és ilyenkor értesítést mutat. Fogadd el a beállítások megnyitásához és a szolgáltatás bekapcsolásához, vagy utasítsd el.</string>
   <string name="disclosure_accessibility_agree">Elfogadom, beállítások megnyitása</string>
   <string name="disclosure_accessibility_decline">Nem, köszönöm</string>
 
@@ -191,7 +191,7 @@
   <string name="privacy_never_title">Soha nem gyűjtött adatok</string>
   <string name="privacy_never_1">Melyik gombot nyomták meg, az osztályán túl</string>
   <string name="privacy_never_2">Beírt szöveg, jelszavak vagy keresések</string>
-  <string name="privacy_never_3">Képernyőtartalom, képernyőképek vagy ablakcímek</string>
+  <string name="privacy_never_3">Képernyőtartalom vagy ablakcímek, kivéve azt az egyetlen képernyőképet, amelyet a Távoli képrögzítés készít, ha a tulajdonos kéri</string>
   <string name="privacy_never_4">Mit nézel egy alkalmazáson belül: címek, csatornák vagy URL-ek</string>
   <string name="privacy_never_5">Hely, mikrofon, kamera, névjegyek vagy fiókok</string>
   <string name="privacy_never_6">Hirdetési azonosítók vagy bármilyen adat harmadik felek számára</string>
@@ -287,4 +287,9 @@
   <string name="storage_server_body">A tévé óránkénti összesítéseket tölt fel az általad beállított szerverre. Ezután párosítod vele a tévét.</string>
   <string name="settings_connect">Csatlakozás szerverhez</string>
   <string name="settings_connect_helper">Töltsd fel a tévé adatait az általad beállított szerverre, majd párosítsd vele a tévét.</string>
+  <string name="settings_capture">Távoli képrögzítés</string>
+  <string name="settings_capture_helper">Lehetővé teszi, hogy a tulajdonos az internetről egyetlen képernyőképet kérjen ettől a TV-től. Minden alkalommal értesítés jelenik meg a képernyőn. A módosításhoz PIN-kód szükséges.</string>
+  <string name="setup_capture_title">A képernyőképek még nincsenek engedélyezve</string>
+  <string name="setup_capture_body">A távirányító-számláló be van kapcsolva, de az Android nem adta meg neki a képernyőkép-engedélyt. Kapcsold ki, majd be újra a távirányító-számlálót a kisegítő lehetőségek beállításaiban. Addig a Távoli képrögzítés kép nélkül, csak a TV állapotát küldi el.</string>
+  <string name="privacy_collected_6">Csak ha a Távoli képrögzítés be van kapcsolva, és a tulajdonos kéri az interneten: egy képernyőkép és a TV rövid állapota, 24 órán át tárolva</string>
 </resources>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">StreamTrack TV fjernbetjeningstæller</string>
-  <string name="key_press_service_description">Tæller kun tryk på fjernbetjeningen efter klasse: D-Pad, vælg, tilbage, hjem, medie, lydstyrke eller andet. Den kan vise en kort påmindelse om en grænse eller sengetid. Den registrerer aldrig, hvilken tast der blev trykket på, læser aldrig tekst eller skærmindhold og blokerer aldrig en tast.</string>
+  <string name="key_press_service_description">Tæller kun tryk på fjernbetjeningen efter type: D-Pad, vælg, tilbage, hjem, medier, lydstyrke eller andet. Den kan vise en kort påmindelse om en grænse eller sengetid. Den registrerer aldrig, hvilken tast der blev trykket, læser aldrig tekst eller skærmindhold og blokerer aldrig en tast. Kun hvis ejeren slår Fjernoptagelse til i appen, kan den tage ét skærmbillede, når ejeren beder om det på nettet, og viser en meddelelse på skærmen, når den gør det.</string>
   <string name="reminder_screen_near">Skærmtid: %1$s tilbage i dag.</string>
   <string name="reminder_screen_full">Dagens grænse for skærmtid er brugt op.</string>
   <string name="reminder_app_near">%1$s: %2$s tilbage i dag.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">Det er sengetid. Overvej at slukke for TV\'et.</string>
   <string name="reminder_duration_minutes">%1$d min</string>
   <string name="reminder_duration_hours">%1$d t %2$d min</string>
+  <string name="capture_notice">Der blev taget et skærmbillede af dette tv efter ejerens anmodning.</string>
 </resources>

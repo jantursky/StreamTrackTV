@@ -48,12 +48,14 @@ import com.jantursky.streamtracktv.ui.theme.RoundedIcon
 @Composable
 fun SetupRoute(permissions: AndroidPermissions) {
     var statuses by remember { mutableStateOf(permissions.statuses()) }
+    var reenable by remember { mutableStateOf(permissions.screenshotNeedsReenable()) }
     LifecycleResumeEffect(permissions) {
         statuses = permissions.statuses()
+        reenable = permissions.screenshotNeedsReenable()
         onPauseOrDispose { }
     }
     val context = LocalContext.current
-    SetupScreen(statuses) { status -> openSettings(context, status) }
+    SetupScreen(statuses, screenshotNeedsReenable = reenable) { status -> openSettings(context, status) }
 }
 
 private fun openSettings(context: Context, status: RequirementStatus): Boolean {
@@ -68,7 +70,7 @@ private fun openSettings(context: Context, status: RequirementStatus): Boolean {
 
 /** [onOpen] returns false when the settings screen could not be opened; the adb fallback is shown then. */
 @Composable
-fun SetupScreen(statuses: List<RequirementStatus>, onOpen: (RequirementStatus) -> Boolean) {
+fun SetupScreen(statuses: List<RequirementStatus>, screenshotNeedsReenable: Boolean = false, onOpen: (RequirementStatus) -> Boolean) {
     val palette = LocalPalette.current
     LazyColumn(verticalArrangement = Arrangement.spacedBy(24.dp), contentPadding = PaddingValues(bottom = 48.dp)) {
         item {
@@ -81,6 +83,25 @@ fun SetupScreen(statuses: List<RequirementStatus>, onOpen: (RequirementStatus) -
             Text(stringResource(R.string.setup_body), style = MaterialTheme.typography.bodyLarge, color = palette.text)
         }
         items(statuses, key = { it.requirement }) { status -> RequirementCard(status, onOpen) }
+        if (screenshotNeedsReenable) {
+            item {
+                FocusSurface(onClick = null, modifier = Modifier.fillMaxWidth()) {
+                    Column {
+                        Text(
+                            stringResource(R.string.setup_capture_title),
+                            style = MaterialTheme.typography.headlineSmall,
+                            color = palette.ink,
+                        )
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            stringResource(R.string.setup_capture_body),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = palette.text,
+                        )
+                    }
+                }
+            }
+        }
     }
 }
 

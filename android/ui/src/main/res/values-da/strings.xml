@@ -176,7 +176,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Tilladelse til fjernbetjeningstæller</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV bruger kun denne hjælpefunktion til at tælle fjernbetjeningstryk pr. klasse: D-Pad, valg, tilbage, hjem, medie, lydstyrke eller andet. Den registrerer aldrig hvilken tast der blev trykket, læser aldrig skærmen eller tekst og blokerer aldrig en tast. Den kan vise en kort påmindelse om en grænse eller sengetid. Accepter for at åbne indstillingerne og slå tjenesten til, eller afvis.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV bruger denne hjælpefunktion kun til at tælle tryk på fjernbetjeningen efter type: D-Pad, vælg, tilbage, hjem, medier, lydstyrke eller andet. Den registrerer aldrig, hvilken tast der blev trykket, læser aldrig skærmen eller tekst og blokerer aldrig en tast. Den kan vise en kort påmindelse om en grænse eller sengetid. Hvis du slår Fjernoptagelse til i Indstillinger, kan den også tage ét skærmbillede, når ejeren beder om det på nettet, og viser en meddelelse, når den gør det. Accepter for at åbne indstillingerne og slå tjenesten til, eller afvis.</string>
   <string name="disclosure_accessibility_agree">Jeg accepterer, åbn indstillinger</string>
   <string name="disclosure_accessibility_decline">Nej tak</string>
 
@@ -191,7 +191,7 @@
   <string name="privacy_never_title">Indsamles aldrig</string>
   <string name="privacy_never_1">Hvilken tast der blev trykket på, ud over dens klasse</string>
   <string name="privacy_never_2">Tekst, du skriver, adgangskoder eller søgninger</string>
-  <string name="privacy_never_3">Skærmindhold, skærmbilleder eller vinduestitler</string>
+  <string name="privacy_never_3">Skærmindhold eller vinduestitler, bortset fra det ene skærmbillede, som Fjernoptagelse tager, når ejeren beder om det</string>
   <string name="privacy_never_4">Hvad du ser i en app: titler, kanaler eller URL\'er</string>
   <string name="privacy_never_5">Placering, mikrofon, kamera, kontakter eller konti</string>
   <string name="privacy_never_6">Reklame-id\'er eller data til tredjepart</string>
@@ -287,4 +287,9 @@
   <string name="storage_server_body">TV\'et uploader timetotaler til den server, du har sat op. Du parrer TV\'et med den som det næste.</string>
   <string name="settings_connect">Opret forbindelse til en server</string>
   <string name="settings_connect_helper">Upload dette TV\'s data til den server, du har sat op, og par derefter TV\'et med den.</string>
+  <string name="settings_capture">Fjernoptagelse</string>
+  <string name="settings_capture_helper">Lader ejeren bede dette tv om ét skærmbillede fra nettet. En meddelelse vises på skærmen hver gang. Ændring kræver din PIN-kode.</string>
+  <string name="setup_capture_title">Skærmbilleder er endnu ikke tilladt</string>
+  <string name="setup_capture_body">Tælleren for fjernbetjeningen er slået til, men Android har ikke givet den tilladelse til skærmbilleder. Slå tælleren for fjernbetjeningen fra og til igen i indstillingerne for hjælpefunktioner. Indtil da sender Fjernoptagelse tv\'ets status uden billede.</string>
+  <string name="privacy_collected_6">Kun når Fjernoptagelse er slået til, og ejeren beder om det på nettet: ét skærmbillede og en kort status for tv\'et, gemt i 24 timer</string>
 </resources>

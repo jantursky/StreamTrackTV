@@ -52,6 +52,7 @@ class PairingSessionTest {
     fun `shows the code, polls until claimed and stores the token`() =
         runTest {
             val stores = Stores(backgroundScope, folder.root)
+            stores.settings.recordCaptureAcknowledged(true)
             val fake = FakeServer(listOf(started("K7M2QX"), pending, pending, claimed))
             val states = session(stores, fake).pair(server, "Living room TV", "Chromecast HD").toList()
             assertEquals(
@@ -68,6 +69,7 @@ class PairingSessionTest {
             )
             assertEquals(deviceToken, stores.credentials.token())
             assertEquals("https://tv.example.com", stores.settings.current().serverUrl)
+            assertEquals(false, stores.settings.current().captureAcknowledged)
             assertEquals("""{"deviceName":"Living room TV","model":"Chromecast HD"}""", fake.bodyOf(0))
             assertEquals("https://tv.example.com/api/v1/pair/poll", fake.requests[1].url.toString())
             assertEquals(15_000, testScheduler.currentTime)

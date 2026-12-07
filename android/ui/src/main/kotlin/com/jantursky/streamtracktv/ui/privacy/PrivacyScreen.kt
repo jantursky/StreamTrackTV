@@ -66,6 +66,7 @@ private val collected =
         R.string.privacy_collected_3,
         R.string.privacy_collected_4,
         R.string.privacy_collected_5,
+        R.string.privacy_collected_6,
     )
 private val neverCollected =
     listOf(

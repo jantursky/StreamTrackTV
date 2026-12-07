@@ -176,7 +176,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">रिमोट काउंटर की अनुमति</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV यह एक्सेसिबिलिटी सेवा केवल रिमोट दबावों को श्रेणी के अनुसार गिनने के लिए उपयोग करता है: D-Pad, चुनें, वापस, होम, मीडिया, वॉल्यूम या अन्य। यह कभी नहीं बताता कि कौन सी कुंजी दबाई गई, स्क्रीन या कोई टेक्स्ट नहीं पढ़ता, और कोई कुंजी ब्लॉक नहीं करता। यह किसी सीमा या सोने के समय के बारे में छोटा अनुस्मारक दिखा सकता है। सेटिंग खोलने और सेवा चालू करने के लिए सहमत हों, या अस्वीकार करें।</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV इस एक्सेसिबिलिटी सेवा का उपयोग केवल रिमोट के प्रेस को श्रेणी के अनुसार गिनने के लिए करता है: D-Pad, चुनें, वापस, होम, मीडिया, वॉल्यूम या अन्य। यह कभी दर्ज नहीं करता कि कौन-सी कुंजी दबाई गई, कभी स्क्रीन या कोई टेक्स्ट नहीं पढ़ता, और किसी कुंजी को नहीं रोकता। यह सीमा या सोने के समय की एक छोटी याद दिला सकता है। यदि आप सेटिंग में रिमोट कैप्चर चालू करते हैं, तो मालिक के वेब पर माँगने पर यह एक स्क्रीनशॉट भी ले सकता है, और ऐसा करते समय सूचना दिखाता है। सेटिंग खोलने और सेवा चालू करने के लिए सहमत हों, या अस्वीकार करें।</string>
   <string name="disclosure_accessibility_agree">सहमत हूँ, सेटिंग खोलें</string>
   <string name="disclosure_accessibility_decline">नहीं, धन्यवाद</string>
 
@@ -191,7 +191,7 @@
   <string name="privacy_never_title">कभी इकट्ठा नहीं होता</string>
   <string name="privacy_never_1">वर्ग के अलावा कौन सी कुंजी दबाई गई</string>
   <string name="privacy_never_2">आपका टाइप किया टेक्स्ट, पासवर्ड या खोज</string>
-  <string name="privacy_never_3">स्क्रीन की सामग्री, स्क्रीनशॉट या विंडो के शीर्षक</string>
+  <string name="privacy_never_3">स्क्रीन की सामग्री या विंडो के शीर्षक, सिवाय उस एक स्क्रीनशॉट के जो मालिक के माँगने पर रिमोट कैप्चर लेता है</string>
   <string name="privacy_never_4">ऐप के अंदर आप क्या देखते हैं: शीर्षक, चैनल या URL</string>
   <string name="privacy_never_5">लोकेशन, माइक्रोफ़ोन, कैमरा, संपर्क या खाते</string>
   <string name="privacy_never_6">विज्ञापन ID या तीसरे पक्ष के लिए कोई भी डेटा</string>
@@ -287,4 +287,9 @@
   <string name="storage_server_body">टीवी हर घंटे के कुल आंकड़े आपके बनाए सर्वर पर अपलोड करता है. अगले चरण में आप टीवी को उससे पेयर करते हैं.</string>
   <string name="settings_connect">सर्वर से कनेक्ट करें</string>
   <string name="settings_connect_helper">इस टीवी का डेटा आपके बनाए सर्वर पर अपलोड करें, फिर टीवी को उससे पेयर करें.</string>
+  <string name="settings_capture">रिमोट कैप्चर</string>
+  <string name="settings_capture_helper">मालिक को वेब से इस टीवी का एक स्क्रीनशॉट माँगने देता है। हर बार स्क्रीन पर एक सूचना दिखती है। इसे बदलने के लिए आपका PIN चाहिए।</string>
+  <string name="setup_capture_title">स्क्रीनशॉट की अनुमति अभी नहीं है</string>
+  <string name="setup_capture_body">रिमोट काउंटर चालू है, लेकिन Android ने उसे स्क्रीनशॉट की अनुमति नहीं दी है। एक्सेसिबिलिटी सेटिंग में रिमोट काउंटर को बंद करके फिर चालू करें। तब तक रिमोट कैप्चर टीवी की स्थिति बिना तस्वीर के भेजता है।</string>
+  <string name="privacy_collected_6">केवल तब जब रिमोट कैप्चर चालू हो और मालिक वेब पर माँगे: एक स्क्रीनशॉट और टीवी की संक्षिप्त स्थिति, 24 घंटे तक रखी जाती है</string>
 </resources>

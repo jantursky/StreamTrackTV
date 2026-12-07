@@ -171,7 +171,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Quyền bộ đếm điều khiển từ xa</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV chỉ dùng dịch vụ trợ năng này để đếm số lần nhấn điều khiển theo loại: D-Pad, chọn, quay lại, màn hình chính, phương tiện, âm lượng hoặc khác. Ứng dụng không bao giờ ghi lại phím nào đã được nhấn, không đọc màn hình hay bất kỳ văn bản nào và không chặn phím nào. Ứng dụng có thể hiển thị nhắc nhở ngắn về giới hạn hoặc giờ đi ngủ. Đồng ý để mở cài đặt và bật dịch vụ, hoặc từ chối.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV chỉ dùng dịch vụ trợ năng này để đếm số lần bấm điều khiển theo nhóm: D-Pad, chọn, quay lại, màn hình chính, đa phương tiện, âm lượng hoặc khác. Dịch vụ không bao giờ ghi lại phím nào được bấm, không đọc màn hình hay văn bản và không chặn phím nào. Dịch vụ có thể hiện lời nhắc ngắn về giới hạn hoặc giờ đi ngủ. Nếu bạn bật Chụp từ xa trong Cài đặt, dịch vụ cũng có thể chụp một ảnh màn hình khi chủ sở hữu yêu cầu trên web và hiện thông báo khi chụp. Hãy đồng ý để mở cài đặt và bật dịch vụ, hoặc từ chối.</string>
   <string name="disclosure_accessibility_agree">Tôi đồng ý, mở cài đặt</string>
   <string name="disclosure_accessibility_decline">Không, cảm ơn</string>
 
@@ -186,7 +186,7 @@
   <string name="privacy_never_title">Không bao giờ thu thập</string>
   <string name="privacy_never_1">Phím cụ thể nào được bấm, ngoài nhóm của nó</string>
   <string name="privacy_never_2">Văn bản bạn nhập, mật khẩu hoặc từ khóa tìm kiếm</string>
-  <string name="privacy_never_3">Nội dung màn hình, ảnh chụp màn hình hoặc tiêu đề cửa sổ</string>
+  <string name="privacy_never_3">Nội dung màn hình hoặc tiêu đề cửa sổ, trừ một ảnh chụp màn hình duy nhất mà Chụp từ xa thực hiện khi chủ sở hữu yêu cầu</string>
   <string name="privacy_never_4">Nội dung bạn xem trong ứng dụng: tiêu đề, kênh hoặc URL</string>
   <string name="privacy_never_5">Vị trí, micrô, camera, danh bạ hoặc tài khoản</string>
   <string name="privacy_never_6">ID quảng cáo hoặc bất kỳ dữ liệu nào cho bên thứ ba</string>
@@ -278,4 +278,9 @@
   <string name="storage_server_body">TV tải tổng số theo giờ lên máy chủ bạn đã thiết lập. Tiếp theo bạn ghép nối TV với máy chủ đó.</string>
   <string name="settings_connect">Kết nối với máy chủ</string>
   <string name="settings_connect_helper">Tải dữ liệu của TV này lên máy chủ bạn đã thiết lập, rồi ghép nối TV với máy chủ đó.</string>
+  <string name="settings_capture">Chụp từ xa</string>
+  <string name="settings_capture_helper">Cho phép chủ sở hữu yêu cầu một ảnh chụp màn hình từ TV này qua web. Mỗi lần sẽ có thông báo hiện trên màn hình. Thay đổi mục này cần nhập mã PIN của bạn.</string>
+  <string name="setup_capture_title">Chưa được phép chụp màn hình</string>
+  <string name="setup_capture_body">Bộ đếm điều khiển đang bật nhưng Android chưa cấp quyền chụp màn hình cho nó. Hãy tắt rồi bật lại bộ đếm điều khiển trong cài đặt trợ năng. Cho đến lúc đó, Chụp từ xa chỉ gửi trạng thái của TV mà không có ảnh.</string>
+  <string name="privacy_collected_6">Chỉ khi bật Chụp từ xa và chủ sở hữu yêu cầu trên web: một ảnh chụp màn hình và trạng thái ngắn của TV, lưu trong 24 giờ</string>
 </resources>

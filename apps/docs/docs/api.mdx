@@ -147,6 +147,16 @@ The answer is `200 OK` with one of:
 
 A poll token that does not belong to the calling device answers `404 not_found`. Limit: 240 polls per poll token per 10 minutes, which is twice the polling rate.
 
+## Remote capture
+
+Off unless the owner turns it on in the TV's Settings (behind the PIN). See `apps/web/API.md` for the full contract.
+
+- `POST /api/v1/capture/settings`: the TV reports the switch, `{ "enabled": boolean }`.
+- `POST /api/v1/capture/poll`: every 10 seconds while on; answers `{ "status": "none" }` or `{ "status": "request", "requestId", "expiresAt" }`. A request lives 60 seconds.
+- `POST /api/v1/capture/upload`: `multipart/form-data` with a `metadata` JSON part and an optional `image` (`image/jpeg`) part. Images are private, shown through 60 second signed links, and deleted after 24 hours.
+
+Setting `CAPTURE_ENABLED=false` on the server turns the routes into `404`.
+
 ## POST /api/v1/pair/start
 
 Sent by the TV without a token. It opens a pairing request. The body is at most 4 KiB, and the response is `201 Created`. Limit: 10 requests per client address per hour.

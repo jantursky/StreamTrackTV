@@ -9,10 +9,13 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import com.jantursky.streamtracktv.data.settings.Settings
+import com.jantursky.streamtracktv.data.settings.StorageChoice
 import com.jantursky.streamtracktv.ui.lock.PinFlowMode
+import com.jantursky.streamtracktv.ui.settings.CaptureSwitchStep
 import com.jantursky.streamtracktv.ui.settings.SettingsActions
 import com.jantursky.streamtracktv.ui.settings.SettingsModel
 import com.jantursky.streamtracktv.ui.settings.SettingsScreen
+import com.jantursky.streamtracktv.ui.settings.captureSwitchStep
 import com.jantursky.streamtracktv.ui.theme.StreamTrackTheme
 import org.junit.Rule
 import org.junit.Test
@@ -27,8 +30,9 @@ class SettingsPinTest {
     val compose = createComposeRule()
 
     private val opened = mutableListOf<PinFlowMode>()
+    private val capture = mutableListOf<Boolean>()
 
-    private fun show(pinEnabled: Boolean) {
+    private fun show(pinEnabled: Boolean, settings: Settings = Settings(storageChoice = StorageChoice.SERVER)) {
         val actions =
             SettingsActions(
                 cycleInterval = {},
@@ -41,10 +45,11 @@ class SettingsPinTest {
                 deleteLocalData = {},
                 loadDemoWeek = null,
                 openPin = { opened += it },
+                setCapture = { capture += it },
             )
         compose.setContent {
             StreamTrackTheme {
-                SettingsScreen(SettingsModel(Settings(), emptyList(), pinEnabled), actions)
+                SettingsScreen(SettingsModel(settings, emptyList(), pinEnabled), actions)
             }
         }
     }
@@ -70,5 +75,27 @@ class SettingsPinTest {
         scrollTo("Turn off PIN")
         compose.onNodeWithText("Turn off PIN").performClick()
         assertEquals(listOf(PinFlowMode.CHANGE, PinFlowMode.DISABLE), opened)
+    }
+
+    @Test
+    fun `the Remote capture row asks to turn it on, and then off`() {
+        show(pinEnabled = true)
+        scrollTo("Remote capture")
+        compose.onNodeWithText("Remote capture").performClick()
+        assertEquals(listOf(true), capture)
+    }
+
+    @Test
+    fun `an enabled Remote capture row asks to turn it off`() {
+        show(pinEnabled = true, settings = Settings(storageChoice = StorageChoice.SERVER, captureEnabled = true))
+        scrollTo("Remote capture")
+        compose.onNodeWithText("Remote capture").performClick()
+        assertEquals(listOf(false), capture)
+    }
+
+    @Test
+    fun `the switch needs the PIN exactly when one is set`() {
+        assertEquals(CaptureSwitchStep.ASK_PIN, captureSwitchStep(pinEnabled = true))
+        assertEquals(CaptureSwitchStep.APPLY, captureSwitchStep(pinEnabled = false))
     }
 }

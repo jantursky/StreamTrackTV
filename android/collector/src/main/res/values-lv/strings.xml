@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">StreamTrack TV tālvadības pults skaitītājs</string>
-  <string name="key_press_service_description">Skaita tālvadības pults nospiedumus tikai pa klasēm: D-Pad, izvēle, atpakaļ, sākums, multivide, skaļums vai citi. Tas var parādīt īsu atgādinājumu par ierobežojumu vai gulētiešanas laiku. Tas nekad nereģistrē, kurš taustiņš tika nospiests, nekad nelasa tekstu vai ekrāna saturu un nekad neliedz taustiņu.</string>
+  <string name="key_press_service_description">Skaita tālvadības pults nospiedienus tikai pēc klases: virziena taustiņi, izvēle, atpakaļ, sākums, multivide, skaļums vai cits. Var parādīt īsu atgādinājumu par ierobežojumu vai gulētiešanas laiku. Nekad neieraksta, kurš taustiņš tika nospiests, nelasa tekstu vai ekrāna saturu un nebloķē taustiņus. Tikai tad, ja īpašnieks lietotnē ieslēdz Attālā ekrānuzņēmuma izveidi, tas var uzņemt vienu ekrānuzņēmumu, kad īpašnieks to pieprasa tīmeklī, un tad ekrānā parāda paziņojumu.</string>
   <string name="reminder_screen_near">Ekrāna laiks: šodien atlicis %1$s.</string>
   <string name="reminder_screen_full">Šodienas ekrāna laika ierobežojums ir izmantots.</string>
   <string name="reminder_app_near">%1$s: šodien atlicis %2$s.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">Ir gulētiešanas laiks. Apsveriet iespēju izslēgt televizoru.</string>
   <string name="reminder_duration_minutes">%1$d min</string>
   <string name="reminder_duration_hours">%1$d h %2$d min</string>
+  <string name="capture_notice">Šī televizora ekrānuzņēmums tika uzņemts pēc īpašnieka pieprasījuma.</string>
 </resources>

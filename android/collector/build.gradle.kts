@@ -9,6 +9,7 @@ android {
 
 dependencies {
     api(project(":data"))
+    api(project(":sync"))
     api(libs.androidx.work.runtime)
     implementation(libs.androidx.core.ktx)
     implementation(libs.kotlinx.coroutines.android)

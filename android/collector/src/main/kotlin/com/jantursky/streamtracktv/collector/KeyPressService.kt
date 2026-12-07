@@ -1,11 +1,15 @@
 package com.jantursky.streamtracktv.collector
 
 import android.accessibilityservice.AccessibilityService
+import android.os.Build
 import android.os.PowerManager
 import android.util.Log
 import android.view.KeyEvent
 import android.view.accessibility.AccessibilityEvent
+import androidx.core.content.ContextCompat
 import com.jantursky.streamtracktv.core.aggregation.KeyCounter
+import com.jantursky.streamtracktv.core.capture.CAPTURE_NOTICE_MIN_MS
+import com.jantursky.streamtracktv.core.capture.SCREENSHOT_MIN_API
 import com.jantursky.streamtracktv.core.insights.BedtimeWindow
 import com.jantursky.streamtracktv.core.insights.planReminders
 import com.jantursky.streamtracktv.core.insights.summarizeDay
@@ -26,7 +30,8 @@ import java.time.ZoneId
 
 /**
  * Counts remote key presses by class and, once a minute while the screen is on and a limit or bedtime is set,
- * shows a short reminder. It never consumes a key, receives no accessibility events and cannot read window
+ * shows a short reminder. When the owner turned Remote capture on, it also answers capture requests from the web
+ * (see [CaptureAgent]). It never consumes a key, receives no accessibility events and cannot read window
  * content (see `res/xml/key_press_service.xml`).
  */
 class KeyPressService : AccessibilityService() {
@@ -35,7 +40,33 @@ class KeyPressService : AccessibilityService() {
     private val repository by lazy { (application as CollectorHost).usageRepository }
     private val banner by lazy { ReminderBanner(this) }
 
+    private val agent by lazy {
+        val host = application as CollectorHost
+        val power = getSystemService(PowerManager::class.java)
+        val probe = ForegroundProbe(host.usageEventSource, repository, host.settingsRepository, host.appCatalog)
+        CaptureAgent(
+            link = host.captureLink,
+            screenshots = screenshotSource(),
+            captureEnabled = { host.settingsRepository.current().captureEnabled },
+            paired = { host.captureLink.isPaired() },
+            screenOn = { power.isInteractive },
+            canTakeScreenshot = { canTakeScreenshot() },
+            sdkInt = Build.VERSION.SDK_INT,
+            ownPackage = packageName,
+            inputs = probe::inputs,
+            notice = { banner.show(ContextCompat.getContextForLanguage(this).getString(R.string.capture_notice), CAPTURE_NOTICE_MIN_MS) },
+        )
+    }
+
+    private fun screenshotSource(): ScreenshotSource =
+        if (Build.VERSION.SDK_INT >= SCREENSHOT_MIN_API) AccessibilityScreenshotSource(this) else ScreenshotSource { ShotResult.Failed }
+
+    private fun canTakeScreenshot(): Boolean =
+        Build.VERSION.SDK_INT >= SCREENSHOT_MIN_API &&
+            serviceInfo?.let { it.capabilities and CAPABILITY_CAN_TAKE_SCREENSHOT != 0 } == true
+
     override fun onServiceConnected() {
+        scope.launch { agent.run() }
         scope.launch {
             while (isActive) {
                 delay(FLUSH_INTERVAL_MS)

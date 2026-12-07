@@ -40,6 +40,13 @@ public enum class SecurityEventType(public val wireName: String) {
 
     @SerialName("pin_disabled")
     PIN_DISABLED("pin_disabled"),
+
+    /** The owner turned Remote capture on or off in Settings. The server adds the request and result events itself. */
+    @SerialName("capture_enabled")
+    CAPTURE_ENABLED("capture_enabled"),
+
+    @SerialName("capture_disabled")
+    CAPTURE_DISABLED("capture_disabled"),
     ;
 
     public companion object {

@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.9.0] - 2026-12-07
+
+### Added
+
+- Remote capture: after the owner turns it on in the TV's Settings (behind the PIN), the dashboard can ask the TV for one screenshot and a short status. A notice shows on the TV, images are private, shown through short signed links and deleted after 24 hours. Needs Android 11 or newer for the picture; older TVs send the status only. The server can switch it off with `CAPTURE_ENABLED=false`.
+- Security log entries for capture turned on or off on the TV, and for capture requested, done or refused on the server.
+- `streamtrack-tv` package: capture schemas, limits and event types.
+
+### Changed
+
+- TV app: **after updating, turn the remote counter off and on again in the accessibility settings** so Android grants the screenshot capability. Setup shows a notice until you do. Without it, Remote capture sends the status without a picture.
+
 ## [1.8.3] - 2026-12-03
 
 ### Fixed

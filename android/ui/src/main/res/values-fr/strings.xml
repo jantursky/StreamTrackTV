@@ -181,7 +181,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Autorisation du compteur de télécommande</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV utilise ce service d\'accessibilité uniquement pour compter les appuis sur la télécommande par catégorie : D-Pad, sélection, retour, accueil, médias, volume ou autre. Il n\'enregistre jamais la touche appuyée, ne lit jamais l\'écran ni aucun texte et ne bloque aucune touche. Il peut afficher un bref rappel concernant une limite ou l\'heure du coucher. Acceptez pour ouvrir les paramètres et activer le service, ou refusez.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV utilise ce service d\'accessibilité uniquement pour compter les appuis sur la télécommande par catégorie : D-Pad, sélection, retour, accueil, média, volume ou autre. Il n\'enregistre jamais quelle touche a été pressée, ne lit jamais l\'écran ni aucun texte et ne bloque aucune touche. Il peut afficher un bref rappel concernant une limite ou l\'heure du coucher. Si vous activez la Capture à distance dans les Paramètres, il peut aussi réaliser une capture d\'écran lorsque le propriétaire la demande sur le web, et affiche une notification à ce moment-là. Acceptez pour ouvrir les paramètres et activer le service, ou refusez.</string>
   <string name="disclosure_accessibility_agree">J\'accepte, ouvrir les paramètres</string>
   <string name="disclosure_accessibility_decline">Non merci</string>
 
@@ -196,7 +196,7 @@
   <string name="privacy_never_title">Jamais collecté</string>
   <string name="privacy_never_1">La touche pressée, au-delà de sa classe</string>
   <string name="privacy_never_2">Le texte saisi, les mots de passe ou les recherches</string>
-  <string name="privacy_never_3">Le contenu de l\'écran, les captures d\'écran ou les titres de fenêtres</string>
+  <string name="privacy_never_3">Le contenu de l\'écran ou les titres des fenêtres, sauf l\'unique capture d\'écran que la Capture à distance réalise à la demande du propriétaire</string>
   <string name="privacy_never_4">Ce que vous regardez dans une application : titres, chaînes ou URL</string>
   <string name="privacy_never_5">Position, micro, caméra, contacts ou comptes</string>
   <string name="privacy_never_6">Identifiants publicitaires ou données destinées à des tiers</string>
@@ -296,4 +296,9 @@
   <string name="storage_server_body">Le téléviseur envoie des totaux horaires au serveur que vous avez configuré. Vous y associez ensuite le téléviseur.</string>
   <string name="settings_connect">Se connecter à un serveur</string>
   <string name="settings_connect_helper">Envoyer les données de ce téléviseur au serveur que vous avez configuré, puis y associer le téléviseur.</string>
+  <string name="settings_capture">Capture à distance</string>
+  <string name="settings_capture_helper">Permet au propriétaire de demander depuis le web une capture d\'écran de ce téléviseur. Une notification s\'affiche à l\'écran à chaque fois. Modifier ce réglage demande votre code PIN.</string>
+  <string name="setup_capture_title">Les captures d\'écran ne sont pas encore autorisées</string>
+  <string name="setup_capture_body">Le compteur de télécommande est activé, mais Android ne lui a pas accordé l\'autorisation de capture d\'écran. Désactivez puis réactivez le compteur de télécommande dans les paramètres d\'accessibilité. D\'ici là, la Capture à distance envoie l\'état du téléviseur sans image.</string>
+  <string name="privacy_collected_6">Uniquement lorsque la Capture à distance est activée et que le propriétaire la demande sur le web : une capture d\'écran et un bref état du téléviseur, conservés 24 heures</string>
 </resources>

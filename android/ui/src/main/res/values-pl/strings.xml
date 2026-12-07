@@ -186,7 +186,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Uprawnienie licznika pilota</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV używa tej usługi dostępności wyłącznie do zliczania naciśnięć pilota według klasy: D-Pad, wybór, wstecz, ekran główny, multimedia, głośność lub inne. Nigdy nie zapisuje, który przycisk został naciśnięty, nie odczytuje ekranu ani tekstu i nie blokuje żadnego przycisku. Może wyświetlić krótkie przypomnienie o limicie lub porze snu. Wyraź zgodę, aby otworzyć ustawienia i włączyć usługę, lub odmów.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV używa tej usługi ułatwień dostępu wyłącznie do zliczania naciśnięć przycisków pilota według klasy: strzałki, wybór, wstecz, ekran główny, multimedia, głośność lub inne. Nigdy nie zapisuje, który przycisk naciśnięto, nigdy nie czyta ekranu ani tekstu i nigdy nie blokuje przycisków. Może wyświetlić krótkie przypomnienie o limicie lub porze snu. Jeśli włączysz Zdalne przechwytywanie ekranu w Ustawieniach, może też wykonać jeden zrzut ekranu, gdy właściciel poprosi o to przez internet, i wtedy pokazuje powiadomienie. Zaakceptuj, aby otworzyć ustawienia i włączyć usługę, albo odrzuć.</string>
   <string name="disclosure_accessibility_agree">Zgadzam się, otwórz ustawienia</string>
   <string name="disclosure_accessibility_decline">Nie, dziękuję</string>
 
@@ -201,7 +201,7 @@
   <string name="privacy_never_title">Nigdy nie zbierane</string>
   <string name="privacy_never_1">Który klawisz został naciśnięty, poza jego klasą</string>
   <string name="privacy_never_2">Wpisywany tekst, hasła lub wyszukiwane frazy</string>
-  <string name="privacy_never_3">Zawartość ekranu, zrzuty ekranu lub tytuły okien</string>
+  <string name="privacy_never_3">Zawartość ekranu lub tytuły okien, z wyjątkiem jednego zrzutu ekranu wykonywanego przez Zdalne przechwytywanie ekranu na prośbę właściciela</string>
   <string name="privacy_never_4">Co oglądasz w aplikacji: tytuły, kanały lub adresy URL</string>
   <string name="privacy_never_5">Lokalizacja, mikrofon, kamera, kontakty lub konta</string>
   <string name="privacy_never_6">Identyfikatory reklamowe lub jakiekolwiek dane dla stron trzecich</string>
@@ -305,4 +305,9 @@
   <string name="storage_server_body">Telewizor wysyła godzinowe sumy na skonfigurowany przez Ciebie serwer. Następnie parujesz z nim telewizor.</string>
   <string name="settings_connect">Połącz z serwerem</string>
   <string name="settings_connect_helper">Wysyłaj dane tego telewizora na skonfigurowany przez Ciebie serwer, a potem sparuj z nim telewizor.</string>
+  <string name="settings_capture">Zdalne przechwytywanie ekranu</string>
+  <string name="settings_capture_helper">Pozwala właścicielowi poprosić przez internet o jeden zrzut ekranu tego telewizora. Za każdym razem na ekranie pojawia się powiadomienie. Zmiana wymaga kodu PIN.</string>
+  <string name="setup_capture_title">Zrzuty ekranu nie są jeszcze dozwolone</string>
+  <string name="setup_capture_body">Licznik pilota jest włączony, ale Android nie przyznał mu uprawnienia do zrzutów ekranu. Wyłącz i ponownie włącz licznik pilota w ustawieniach ułatwień dostępu. Do tego czasu Zdalne przechwytywanie ekranu wysyła tylko status telewizora, bez obrazu.</string>
+  <string name="privacy_collected_6">Tylko gdy Zdalne przechwytywanie ekranu jest włączone, a właściciel o to poprosi przez internet: jeden zrzut ekranu i krótki status telewizora, przechowywane przez 24 godziny</string>
 </resources>

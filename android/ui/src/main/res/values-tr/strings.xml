@@ -176,7 +176,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Uzaktan kumanda sayacı izni</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV bu erişilebilirlik hizmetini yalnızca uzaktan kumanda basışlarını sınıfa göre saymak için kullanır: D-Pad, seçim, geri, ana ekran, medya, ses veya diğer. Hangi tuşa basıldığını asla kaydetmez, ekranı veya herhangi bir metni okumaz ve hiçbir tuşu engellemez. Bir sınır veya uyku saati için kısa bir hatırlatma gösterebilir. Ayarları açıp hizmeti etkinleştirmek için kabul edin veya reddedin.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV bu erişilebilirlik hizmetini yalnızca kumanda basışlarını sınıfa göre saymak için kullanır: D-Pad, seç, geri, ana ekran, medya, ses veya diğer. Hangi tuşa basıldığını asla kaydetmez, ekranı veya herhangi bir metni okumaz ve hiçbir tuşu engellemez. Bir sınır veya uyku vakti hakkında kısa bir hatırlatma gösterebilir. Ayarlar\'da Uzaktan yakalamayı açarsanız, sahibi webden istediğinde bir ekran görüntüsü de alabilir ve bunu yaptığında bildirim gösterir. Ayarları açıp hizmeti etkinleştirmek için kabul edin veya reddedin.</string>
   <string name="disclosure_accessibility_agree">Kabul ediyorum, ayarları aç</string>
   <string name="disclosure_accessibility_decline">Hayır, teşekkürler</string>
 
@@ -191,7 +191,7 @@
   <string name="privacy_never_title">Hiç toplanmayanlar</string>
   <string name="privacy_never_1">Sınıfının ötesinde hangi tuşa basıldığı</string>
   <string name="privacy_never_2">Yazdığınız metinler, parolalar veya arama sorguları</string>
-  <string name="privacy_never_3">Ekran içeriği, ekran görüntüleri veya pencere başlıkları</string>
+  <string name="privacy_never_3">Ekran içeriği veya pencere başlıkları; Uzaktan yakalamanın sahibi istediğinde aldığı tek ekran görüntüsü hariç</string>
   <string name="privacy_never_4">Bir uygulamada ne izlediğiniz: başlıklar, kanallar veya URL\'ler</string>
   <string name="privacy_never_5">Konum, mikrofon, kamera, kişiler veya hesaplar</string>
   <string name="privacy_never_6">Reklam kimlikleri veya üçüncü taraflara yönelik herhangi bir veri</string>
@@ -287,4 +287,9 @@
   <string name="storage_server_body">TV, saatlik toplamları kurduğunuz sunucuya yükler. TV\'yi sıradaki adımda onunla eşleştirirsiniz.</string>
   <string name="settings_connect">Bir sunucuya bağlan</string>
   <string name="settings_connect_helper">Bu TV\'nin verilerini kurduğunuz sunucuya yükleyin, sonra TV\'yi onunla eşleştirin.</string>
+  <string name="settings_capture">Uzaktan yakalama</string>
+  <string name="settings_capture_helper">Sahibin web üzerinden bu TV\'den bir ekran görüntüsü istemesine izin verir. Her seferinde ekranda bir bildirim görünür. Bunu değiştirmek PIN\'inizi ister.</string>
+  <string name="setup_capture_title">Ekran görüntülerine henüz izin verilmiyor</string>
+  <string name="setup_capture_body">Kumanda sayacı açık, ancak Android ona ekran görüntüsü izni vermedi. Erişilebilirlik ayarlarında kumanda sayacını kapatıp tekrar açın. O zamana kadar Uzaktan yakalama, TV\'nin durumunu görüntü olmadan gönderir.</string>
+  <string name="privacy_collected_6">Yalnızca Uzaktan yakalama açıkken ve sahibi webden istediğinde: bir ekran görüntüsü ve TV\'nin kısa bir durumu, 24 saat saklanır</string>
 </resources>

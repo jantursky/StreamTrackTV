@@ -25,6 +25,14 @@ export const LIMITS = {
   maxStoredEvents: 500,
   /** How far ahead of the server clock an event time may be, in milliseconds. */
   maxEventFutureMs: 86_400_000,
+  /** Largest screenshot the server stores, in bytes. */
+  maxCaptureImageBytes: 400 * 1024,
+  /** How long a capture request waits for the TV. */
+  captureRequestTtlSeconds: 60,
+  /** Captures are deleted this long after they were taken. */
+  captureRetentionHours: 24,
+  /** Newest captures kept per device. */
+  maxCapturesPerDevice: 20,
 } as const
 
 /** Characters of a pairing code: uppercase letters and digits without the look-alikes I, O, 0 and 1. */
@@ -157,8 +165,17 @@ export const SECURITY_EVENT_TYPES = [
   'pin_enabled',
   'pin_changed',
   'pin_disabled',
+  'capture_enabled',
+  'capture_disabled',
 ] as const
 export type SecurityEventType = (typeof SECURITY_EVENT_TYPES)[number]
+
+/** Events only the server writes, about capture requests. A TV cannot send these. */
+export const SERVER_EVENT_TYPES = ['capture_requested', 'capture_done', 'capture_refused'] as const
+
+/** Everything the security log can hold: what the TV sends and what the server adds. */
+export const LOGGED_EVENT_TYPES = [...SECURITY_EVENT_TYPES, ...SERVER_EVENT_TYPES] as const
+export type LoggedEventType = (typeof LOGGED_EVENT_TYPES)[number]
 
 /**
  * One event. `value` is the wrong tries so far for `pin_wrong` and the wait in seconds for `pin_wait_started`.
@@ -181,6 +198,110 @@ export type EventsRequest = z.infer<typeof eventsRequestSchema>
 
 export const eventsResponseSchema = z.object({ accepted: z.number().int().min(0) })
 export type EventsResponse = z.infer<typeof eventsResponseSchema>
+
+/** Why a capture has no image. The snapshot is still sent. */
+export const CAPTURE_WITHHELD_REASONS = [
+  'protected_content',
+  'not_captured_here',
+  'screen_off',
+  'android_version',
+  'excluded_app',
+  'no_capability',
+] as const
+export type CaptureWithheldReason = (typeof CAPTURE_WITHHELD_REASONS)[number]
+
+/** Why the TV refused a request outright, with no snapshot. */
+export const CAPTURE_REFUSED_REASONS = ['screen_off', 'capture_disabled', 'not_ready'] as const
+export type CaptureRefusedReason = (typeof CAPTURE_REFUSED_REASONS)[number]
+
+/** Body of `POST /api/v1/capture/settings`: the TV owner turned Remote capture on or off. */
+export const captureSettingsRequestSchema = z.strictObject({
+  schemaVersion: z.literal(SCHEMA_VERSION),
+  enabled: z.boolean(),
+})
+export type CaptureSettingsRequest = z.infer<typeof captureSettingsRequestSchema>
+
+export const captureSettingsResponseSchema = z.object({ enabled: z.boolean() })
+export type CaptureSettingsResponse = z.infer<typeof captureSettingsResponseSchema>
+
+/** Body of `POST /api/v1/capture/poll`. The device is known from its token. */
+export const capturePollRequestSchema = z.strictObject({ schemaVersion: z.literal(SCHEMA_VERSION) })
+export type CapturePollRequest = z.infer<typeof capturePollRequestSchema>
+
+export const capturePollResponseSchema = z.discriminatedUnion('status', [
+  z.object({ status: z.literal('none') }),
+  z.object({ status: z.literal('request'), requestId: z.uuid(), expiresAt: z.iso.datetime({ offset: true }) }),
+])
+export type CapturePollResponse = z.infer<typeof capturePollResponseSchema>
+
+const dayMs = z.number().int().min(0).max(86_400_000)
+
+/** The foreground app of a capture. An excluded app carries neither name nor package. */
+const captureForegroundSchema = z.discriminatedUnion('excluded', [
+  z.strictObject({
+    excluded: z.literal(false),
+    name: z.string().min(1).max(LIMITS.maxLabelLength),
+    packageName,
+  }),
+  z.strictObject({ excluded: z.literal(true) }),
+])
+
+/** The day's screen-time goal: how far the day is from it. `none` when no screen goal is set. */
+const captureGoalSchema = z.strictObject({
+  state: z.enum(['none', 'under', 'near', 'reached']),
+  usedMs: dayMs.optional(),
+  limitMs: dayMs.optional(),
+})
+
+/**
+ * What the TV was doing at capture time. No text from the screen, no app list, no PIN, no tokens.
+ * `foreground` is null when no app could be determined.
+ */
+export const captureSnapshotSchema = z.strictObject({
+  capturedAt: z.iso.datetime({ offset: true }),
+  foreground: captureForegroundSchema.nullable(),
+  /** Time the foreground app has been in front since it came to the front. */
+  sessionMs: z
+    .number()
+    .int()
+    .min(0)
+    .max(7 * 86_400_000),
+  appTodayMs: dayMs,
+  screenOnTodayMs: dayMs,
+  keyPressesToday: z.number().int().min(0).max(LIMITS.maxKeyCount),
+  goal: captureGoalSchema,
+})
+export type CaptureSnapshot = z.infer<typeof captureSnapshotSchema>
+
+/**
+ * JSON part of `POST /api/v1/capture/upload` (multipart, with an `image` part of type image/jpeg when
+ * `hasImage` is true). A captured upload carries the snapshot; a refused one carries only a reason.
+ */
+export const captureUploadMetadataSchema = z.discriminatedUnion('outcome', [
+  z
+    .strictObject({
+      schemaVersion: z.literal(SCHEMA_VERSION),
+      requestId: z.uuid(),
+      outcome: z.literal('captured'),
+      snapshot: captureSnapshotSchema,
+      hasImage: z.boolean(),
+      withheld: z.enum(CAPTURE_WITHHELD_REASONS).optional(),
+    })
+    .refine((m) => m.hasImage !== (m.withheld !== undefined), {
+      message: 'An upload has either an image or a withheld reason, not both and not neither',
+      path: ['withheld'],
+    }),
+  z.strictObject({
+    schemaVersion: z.literal(SCHEMA_VERSION),
+    requestId: z.uuid(),
+    outcome: z.literal('refused'),
+    reason: z.enum(CAPTURE_REFUSED_REASONS),
+  }),
+])
+export type CaptureUploadMetadata = z.infer<typeof captureUploadMetadataSchema>
+
+export const captureUploadResponseSchema = z.object({ stored: z.boolean() })
+export type CaptureUploadResponse = z.infer<typeof captureUploadResponseSchema>
 
 /** Shape of every non-2xx response of the API. */
 export const apiErrorSchema = z.object({

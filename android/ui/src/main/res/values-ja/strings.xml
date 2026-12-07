@@ -171,7 +171,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">リモコンカウンターの許可</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV は、このユーザー補助サービスをリモコンの押下をクラス別（D-Pad、決定、戻る、ホーム、メディア、音量など）に数えるためだけに使用します。どのキーが押されたかは記録せず、画面や入力テキストを読み取らず、キーをブロックすることもありません。制限や就寝時刻に関する短いリマインダーを表示することがあります。同意して設定を開きサービスをオンにするか、拒否してください。</string>
+  <string name="disclosure_accessibility_body">StreamTrack TVは、このユーザー補助サービスをリモコンの操作回数を種類別（十字キー、決定、戻る、ホーム、メディア、音量、その他）に数えるためだけに使用します。どのキーが押されたかは記録せず、画面やテキストを読み取ることも、キーをブロックすることもありません。制限や就寝時間についての短いリマインダーを表示することがあります。設定でリモートキャプチャをオンにすると、オーナーがウェブからリクエストしたときにスクリーンショットを1枚撮影することもでき、その際は通知が表示されます。同意して設定を開きサービスをオンにするか、拒否してください。</string>
   <string name="disclosure_accessibility_agree">同意して設定を開く</string>
   <string name="disclosure_accessibility_decline">いいえ</string>
 
@@ -186,7 +186,7 @@
   <string name="privacy_never_title">収集しない情報</string>
   <string name="privacy_never_1">種類以外の、どのキーが押されたか</string>
   <string name="privacy_never_2">入力したテキスト、パスワード、検索キーワード</string>
-  <string name="privacy_never_3">画面の内容、スクリーンショット、ウィンドウのタイトル</string>
+  <string name="privacy_never_3">画面の内容やウィンドウのタイトル（オーナーのリクエスト時にリモートキャプチャが撮る1枚のスクリーンショットを除く）</string>
   <string name="privacy_never_4">アプリ内で見ているもの: タイトル、チャンネル、URL</string>
   <string name="privacy_never_5">位置情報、マイク、カメラ、連絡先、アカウント</string>
   <string name="privacy_never_6">広告 ID、および第三者向けのあらゆるデータ</string>
@@ -278,4 +278,9 @@
   <string name="storage_server_body">テレビは、設定したサーバーに1時間ごとの合計をアップロードします。次の手順でテレビをサーバーとペアリングします。</string>
   <string name="settings_connect">サーバーに接続</string>
   <string name="settings_connect_helper">このテレビのデータを、設定したサーバーにアップロードします。続いて、テレビをサーバーとペアリングします。</string>
+  <string name="settings_capture">リモートキャプチャ</string>
+  <string name="settings_capture_helper">オーナーがウェブからこのテレビのスクリーンショットを1枚リクエストできるようにします。そのたびに画面に通知が表示されます。変更にはPINが必要です。</string>
+  <string name="setup_capture_title">スクリーンショットはまだ許可されていません</string>
+  <string name="setup_capture_body">リモコンカウンターはオンですが、Androidからスクリーンショットの権限が付与されていません。ユーザー補助設定でリモコンカウンターをいったんオフにして、もう一度オンにしてください。それまでの間、リモートキャプチャは画像なしでテレビの状態のみを送信します。</string>
+  <string name="privacy_collected_6">リモートキャプチャがオンで、オーナーがウェブからリクエストした場合のみ：スクリーンショット1枚とテレビの簡単な状態を24時間保存</string>
 </resources>

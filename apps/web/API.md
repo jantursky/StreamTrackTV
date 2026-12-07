@@ -179,6 +179,22 @@ once, the TV clears its PIN) or `{ "status": "expired" }`.
 A poll token that belongs to another device or does not exist answers `404 not_found`. Limit: 240 polls
 per poll token per 10 minutes. Confirmation on the web is limited to 10 attempts per user per 10 minutes.
 
+### `POST /api/v1/capture/settings`
+
+The TV tells the server whether its owner turned Remote capture on. Requires `Authorization: Bearer <deviceToken>`.
+
+Request (`CaptureSettingsRequest`): `{ "schemaVersion", "enabled": boolean }`. Answer: `{ "enabled": boolean }`. The server opens capture requests for this device only while this is true.
+
+### `POST /api/v1/capture/poll`
+
+The TV asks every 10 seconds, only while capture is on, the TV is paired and its screen is on. Answer (`CapturePollResponse`): `{ "status": "none" }` or `{ "status": "request", "requestId", "expiresAt" }`. A request lives 60 seconds and a device has at most one open request.
+
+### `POST /api/v1/capture/upload`
+
+`multipart/form-data` with a `metadata` part (JSON, `CaptureUploadMetadata`) and, for a captured request with a picture, an `image` part (`image/jpeg`, at most 1 MiB). The metadata is either a captured snapshot (foreground app, session time, today\'s figures, goal state, `hasImage` or the `withheld` reason) or a refusal with a `reason`. Answer: `{ "stored": true }`. An expired or unknown request answers `404 not_found`. Images go to a private bucket, are shown through 60 second signed links and are deleted after 24 hours (at most 20 per device).
+
+Owner routes (`POST /api/v1/capture/request`, `GET /api/v1/capture/[id]`, `DELETE /api/v1/capture/[id]`) need a signed-in owner session; share-link visitors, members and strangers get `404`. Setting `CAPTURE_ENABLED=false` makes every capture route answer `404`.
+
 ## Dashboard endpoints
 
 ### `GET /api/v1/totals`

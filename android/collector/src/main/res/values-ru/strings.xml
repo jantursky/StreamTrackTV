@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">Счётчик пульта StreamTrack TV</string>
-  <string name="key_press_service_description">Считает нажатия на пульте только по классам: D-Pad, выбор, назад, домой, медиа, громкость или прочие. Может показывать короткое напоминание о лимите или времени сна. Никогда не записывает, какая клавиша нажата, не читает текст и содержимое экрана и не блокирует клавиши.</string>
+  <string name="key_press_service_description">Считает нажатия на пульте только по классам: D-Pad, выбор, назад, домой, медиа, громкость или другое. Может показывать короткое напоминание о лимите или времени сна. Никогда не записывает, какая кнопка нажата, не читает текст или содержимое экрана и не блокирует кнопки. Только если владелец включит Удалённый снимок в приложении, она сможет сделать один снимок экрана по запросу владельца через веб и покажет уведомление на экране.</string>
   <string name="reminder_screen_near">Время экрана: сегодня осталось %1$s.</string>
   <string name="reminder_screen_full">Сегодняшний лимит времени экрана исчерпан.</string>
   <string name="reminder_app_near">%1$s: сегодня осталось %2$s.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">Пора спать. Подумайте о том, чтобы выключить телевизор.</string>
   <string name="reminder_duration_minutes">%1$d мин</string>
   <string name="reminder_duration_hours">%1$d ч %2$d мин</string>
+  <string name="capture_notice">Снимок экрана этого ТВ сделан по запросу владельца.</string>
 </resources>

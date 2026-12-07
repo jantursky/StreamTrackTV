@@ -8,6 +8,7 @@ import androidx.datastore.preferences.preferencesDataStoreFile
 import androidx.work.WorkManager
 import com.jantursky.streamtracktv.collector.AndroidPermissions
 import com.jantursky.streamtracktv.collector.AndroidUsageEventSource
+import com.jantursky.streamtracktv.collector.ApiCaptureLink
 import com.jantursky.streamtracktv.collector.CollectorScheduler
 import com.jantursky.streamtracktv.collector.PackageManagerAppCatalog
 import com.jantursky.streamtracktv.collector.UsageCollector
@@ -55,12 +56,14 @@ class AppGraph(context: Context, scope: CoroutineScope) {
             recorder = securityLog,
         )
     private val lock = LockSession(pin, scope, securityLog)
-    val collector = UsageCollector(AndroidUsageEventSource(context), usage, settings, catalog)
+    val usageEvents = AndroidUsageEventSource(context)
+    val collector = UsageCollector(usageEvents, usage, settings, catalog)
     val collectorScheduler by lazy { CollectorScheduler(workManager) }
     val syncScheduler by lazy { SyncScheduler(workManager) }
 
     private val api = StreamTrackApi.create(BuildConfig.VERSION_NAME)
     val syncEngine = SyncEngine(api, usage, settings, credentials, securityLog)
+    val captureLink = ApiCaptureLink(api, settings, credentials)
 
     val ui: UiGraph by lazy {
         UiGraph(

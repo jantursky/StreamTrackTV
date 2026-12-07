@@ -176,7 +176,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Kaukosäätimen laskurin lupa</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV käyttää tätä saavutettavuuspalvelua vain kaukosäätimen painallusten laskemiseen luokittain: D-Pad, valinta, takaisin, koti, media, äänenvoimakkuus tai muu. Se ei koskaan tallenna, mitä näppäintä painettiin, ei lue ruutua eikä tekstiä, eikä estä yhtään näppäintä. Se voi näyttää lyhyen muistutuksen rajasta tai nukkumaanmenoajasta. Hyväksy avataksesi asetukset ja ottaaksesi palvelun käyttöön, tai hylkää.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV käyttää tätä esteettömyyspalvelua vain kaukosäätimen painallusten laskemiseen luokittain: D-Pad, valinta, takaisin, koti, media, äänenvoimakkuus tai muu. Se ei koskaan tallenna, mitä näppäintä painettiin, ei lue näyttöä eikä tekstiä eikä estä yhtään näppäintä. Se voi näyttää lyhyen muistutuksen rajasta tai nukkumaanmenoajasta. Jos otat Etäkaappauksen käyttöön Asetuksissa, se voi myös ottaa yhden kuvakaappauksen, kun omistaja pyytää sitä verkossa, ja näyttää siitä ilmoituksen. Hyväksy avataksesi asetukset ja ottaaksesi palvelun käyttöön, tai kieltäydy.</string>
   <string name="disclosure_accessibility_agree">Hyväksyn, avaa asetukset</string>
   <string name="disclosure_accessibility_decline">Ei kiitos</string>
 
@@ -191,7 +191,7 @@
   <string name="privacy_never_title">Ei koskaan kerätä</string>
   <string name="privacy_never_1">Mitä näppäintä painettiin, luokkaa tarkemmin</string>
   <string name="privacy_never_2">Kirjoittamasi teksti, salasanat tai hakukyselyt</string>
-  <string name="privacy_never_3">Ruudun sisältö, kuvakaappaukset tai ikkunoiden otsikot</string>
+  <string name="privacy_never_3">Näytön sisältö tai ikkunoiden otsikot, lukuun ottamatta yhtä kuvakaappausta, jonka Etäkaappaus ottaa omistajan pyynnöstä</string>
   <string name="privacy_never_4">Mitä katsot sovelluksen sisällä: nimikkeet, kanavat tai URL-osoitteet</string>
   <string name="privacy_never_5">Sijainti, mikrofoni, kamera, yhteystiedot tai tilit</string>
   <string name="privacy_never_6">Mainostunnisteet tai mitkään tiedot kolmansille osapuolille</string>
@@ -287,4 +287,9 @@
   <string name="storage_server_body">Televisio lähettää tuntikohtaiset yhteenvedot pystyttämällesi palvelimelle. Liität television siihen seuraavaksi.</string>
   <string name="settings_connect">Yhdistä palvelimeen</string>
   <string name="settings_connect_helper">Lähetä tämän television tiedot pystyttämällesi palvelimelle ja liitä televisio sitten siihen.</string>
+  <string name="settings_capture">Etäkaappaus</string>
+  <string name="settings_capture_helper">Antaa omistajan pyytää verkosta yhden kuvakaappauksen tästä televisiosta. Näytölle ilmestyy ilmoitus joka kerta. Muutos vaatii PIN-koodisi.</string>
+  <string name="setup_capture_title">Kuvakaappaukset eivät ole vielä sallittuja</string>
+  <string name="setup_capture_body">Kaukosäätimen laskuri on päällä, mutta Android ei ole antanut sille kuvakaappausoikeutta. Sammuta kaukosäätimen laskuri ja kytke se uudelleen päälle esteettömyysasetuksissa. Siihen asti Etäkaappaus lähettää television tilan ilman kuvaa.</string>
+  <string name="privacy_collected_6">Vain kun Etäkaappaus on päällä ja omistaja pyytää sitä verkossa: yksi kuvakaappaus ja lyhyt tilatieto televisiosta, säilytetään 24 tuntia</string>
 </resources>

@@ -17,6 +17,9 @@ export default defineConfig({
         'src/lib/supabase/server.ts',
         'src/lib/supabase/stores.ts',
         'src/lib/data/supabase-source.ts',
+        'src/lib/capture/supabase.ts',
+        'src/lib/capture/storage.ts',
+        'src/lib/capture/route.ts',
         'src/lib/account/actions.ts',
         'src/lib/auth/actions.ts',
         'src/lib/auth/session.ts',
@@ -25,6 +28,7 @@ export default defineConfig({
         'src/components/auth/AuthCard.tsx',
         // Interfaces only.
         'src/lib/ingest/ports.ts',
+        'src/lib/capture/ports.ts',
       ],
       reporter: ['text-summary', 'text', 'html', 'lcov'],
       thresholds: { statements: 85, branches: 75, functions: 85, lines: 85 },

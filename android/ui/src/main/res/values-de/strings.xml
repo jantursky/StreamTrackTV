@@ -176,7 +176,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Berechtigung für den Fernbedienungszähler</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV nutzt diesen Bedienungshilfendienst nur, um Tastendrücke der Fernbedienung nach Klasse zu zählen: D-Pad, Auswahl, Zurück, Home, Medien, Lautstärke oder Sonstige. Es wird nie aufgezeichnet, welche Taste gedrückt wurde, weder der Bildschirm noch Text gelesen und keine Taste blockiert. Es kann eine kurze Erinnerung an ein Limit oder die Schlafenszeit zeigen. Stimme zu, um die Einstellungen zu öffnen und den Dienst einzuschalten, oder lehne ab.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV nutzt diesen Bedienungshilfendienst nur, um Fernbedienungstasten nach Klasse zu zählen: D-Pad, Auswahl, Zurück, Home, Medien, Lautstärke oder andere. Er speichert nie, welche Taste gedrückt wurde, liest weder den Bildschirm noch Text und blockiert keine Taste. Er kann eine kurze Erinnerung an ein Limit oder die Schlafenszeit anzeigen. Wenn Sie in den Einstellungen die Fernaufnahme einschalten, kann er außerdem einen Screenshot aufnehmen, wenn der Besitzer ihn im Web anfordert, und zeigt dabei einen Hinweis an. Stimmen Sie zu, um die Einstellungen zu öffnen und den Dienst einzuschalten, oder lehnen Sie ab.</string>
   <string name="disclosure_accessibility_agree">Ich stimme zu, Einstellungen öffnen</string>
   <string name="disclosure_accessibility_decline">Nein danke</string>
 
@@ -191,7 +191,7 @@
   <string name="privacy_never_title">Nie erfasst</string>
   <string name="privacy_never_1">Welche Taste gedrückt wurde, über ihre Klasse hinaus</string>
   <string name="privacy_never_2">Eingegebener Text, Passwörter oder Suchanfragen</string>
-  <string name="privacy_never_3">Bildschirminhalt, Screenshots oder Fenstertitel</string>
+  <string name="privacy_never_3">Bildschirminhalte oder Fenstertitel, außer dem einen Screenshot, den die Fernaufnahme auf Wunsch des Besitzers erstellt</string>
   <string name="privacy_never_4">Was Sie in einer App ansehen: Titel, Kanäle oder URLs</string>
   <string name="privacy_never_5">Standort, Mikrofon, Kamera, Kontakte oder Konten</string>
   <string name="privacy_never_6">Werbe-IDs oder Daten für Dritte</string>
@@ -287,4 +287,9 @@
   <string name="storage_server_body">Der Fernseher lädt Stundensummen auf den Server hoch, den Sie eingerichtet haben. Den Fernseher koppeln Sie als Nächstes damit.</string>
   <string name="settings_connect">Mit einem Server verbinden</string>
   <string name="settings_connect_helper">Daten dieses Fernsehers auf den Server hochladen, den Sie eingerichtet haben, und den Fernseher dann damit koppeln.</string>
+  <string name="settings_capture">Fernaufnahme</string>
+  <string name="settings_capture_helper">Erlaubt dem Besitzer, über das Web einen Screenshot von diesem Fernseher anzufordern. Jedes Mal erscheint ein Hinweis auf dem Bildschirm. Eine Änderung erfordert Ihre PIN.</string>
+  <string name="setup_capture_title">Screenshots sind noch nicht erlaubt</string>
+  <string name="setup_capture_body">Der Fernbedienungszähler ist eingeschaltet, aber Android hat ihm die Screenshot-Berechtigung nicht erteilt. Schalten Sie den Fernbedienungszähler in den Bedienungshilfen aus und wieder ein. Bis dahin sendet die Fernaufnahme nur den Status des Fernsehers ohne Bild.</string>
+  <string name="privacy_collected_6">Nur wenn die Fernaufnahme eingeschaltet ist und der Besitzer im Web danach fragt: ein Screenshot und ein kurzer Status des Fernsehers, 24 Stunden gespeichert</string>
 </resources>

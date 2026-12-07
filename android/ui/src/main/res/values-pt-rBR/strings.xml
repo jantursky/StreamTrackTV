@@ -181,7 +181,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Permissão do contador do controle remoto</string>
-  <string name="disclosure_accessibility_body">O StreamTrack TV usa este serviço de acessibilidade somente para contar os toques no controle remoto por classe: D-Pad, seleção, voltar, início, mídia, volume ou outro. Nunca registra qual tecla foi pressionada, não lê a tela nem nenhum texto e não bloqueia nenhuma tecla. Pode exibir um lembrete breve sobre um limite ou a hora de dormir. Aceite para abrir as configurações e ativar o serviço, ou recuse.</string>
+  <string name="disclosure_accessibility_body">O StreamTrack TV usa este serviço de acessibilidade apenas para contar os toques no controle remoto por classe: direcional, selecionar, voltar, início, mídia, volume ou outros. Ele nunca registra qual tecla foi pressionada, nunca lê a tela nem qualquer texto e nunca bloqueia uma tecla. Ele pode mostrar um lembrete curto sobre um limite ou a hora de dormir. Se você ativar a Captura remota em Configurações, ele também poderá fazer uma captura de tela quando o proprietário pedir pela web e mostrará um aviso quando isso acontecer. Concorde para abrir as configurações e ativar o serviço, ou recuse.</string>
   <string name="disclosure_accessibility_agree">Concordo, abrir configurações</string>
   <string name="disclosure_accessibility_decline">Não, obrigado</string>
 
@@ -196,7 +196,7 @@
   <string name="privacy_never_title">Nunca coletado</string>
   <string name="privacy_never_1">Qual tecla foi pressionada, além da classe</string>
   <string name="privacy_never_2">Texto digitado, senhas ou buscas</string>
-  <string name="privacy_never_3">Conteúdo da tela, capturas de tela ou títulos de janelas</string>
+  <string name="privacy_never_3">Conteúdo da tela ou títulos de janelas, exceto a única captura de tela que a Captura remota faz quando o proprietário pede</string>
   <string name="privacy_never_4">O que você assiste dentro de um app: títulos, canais ou URLs</string>
   <string name="privacy_never_5">Localização, microfone, câmera, contatos ou contas</string>
   <string name="privacy_never_6">IDs de publicidade ou qualquer dado para terceiros</string>
@@ -296,4 +296,9 @@
   <string name="storage_server_body">A TV envia totais por hora ao servidor que você configurou. Em seguida, você pareia a TV com ele.</string>
   <string name="settings_connect">Conectar a um servidor</string>
   <string name="settings_connect_helper">Envie os dados desta TV ao servidor que você configurou e depois pareie a TV com ele.</string>
+  <string name="settings_capture">Captura remota</string>
+  <string name="settings_capture_helper">Permite que o proprietário peça, pela web, uma captura de tela desta TV. Um aviso aparece na tela a cada vez. Alterar isso exige seu PIN.</string>
+  <string name="setup_capture_title">Capturas de tela ainda não permitidas</string>
+  <string name="setup_capture_body">O contador do controle remoto está ativado, mas o Android não deu a ele a permissão de captura de tela. Desative e ative de novo o contador do controle remoto nas configurações de acessibilidade. Até lá, a Captura remota envia apenas o status da TV, sem imagem.</string>
+  <string name="privacy_collected_6">Somente quando a Captura remota está ativada e o proprietário pede pela web: uma captura de tela e um status curto da TV, mantidos por 24 horas</string>
 </resources>

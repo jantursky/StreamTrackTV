@@ -171,7 +171,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Izin penghitung remote</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV menggunakan layanan aksesibilitas ini hanya untuk menghitung tekanan remote menurut kelas: D-Pad, pilih, kembali, beranda, media, volume, atau lainnya. Tidak pernah mencatat tombol mana yang ditekan, tidak membaca layar atau teks apa pun, dan tidak memblokir tombol. Dapat menampilkan pengingat singkat tentang batas atau waktu tidur. Setujui untuk membuka pengaturan dan mengaktifkan layanan, atau tolak.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV memakai layanan aksesibilitas ini hanya untuk menghitung penekanan remote menurut kelas: D-Pad, pilih, kembali, beranda, media, volume, atau lainnya. Layanan ini tidak pernah merekam tombol mana yang ditekan, tidak pernah membaca layar atau teks apa pun, dan tidak pernah memblokir tombol. Layanan ini dapat menampilkan pengingat singkat tentang batas atau waktu tidur. Jika Anda mengaktifkan Tangkapan jarak jauh di Pengaturan, layanan ini juga dapat mengambil satu tangkapan layar saat pemilik memintanya di web, dan menampilkan pemberitahuan saat melakukannya. Setujui untuk membuka pengaturan dan mengaktifkan layanan, atau tolak.</string>
   <string name="disclosure_accessibility_agree">Saya setuju, buka pengaturan</string>
   <string name="disclosure_accessibility_decline">Tidak, terima kasih</string>
 
@@ -186,7 +186,7 @@
   <string name="privacy_never_title">Tidak pernah dikumpulkan</string>
   <string name="privacy_never_1">Tombol mana yang ditekan, di luar kelasnya</string>
   <string name="privacy_never_2">Teks yang Anda ketik, kata sandi, atau kueri pencarian</string>
-  <string name="privacy_never_3">Isi layar, tangkapan layar, atau judul jendela</string>
+  <string name="privacy_never_3">Isi layar atau judul jendela, kecuali satu tangkapan layar yang diambil Tangkapan jarak jauh saat pemilik memintanya</string>
   <string name="privacy_never_4">Apa yang Anda tonton di dalam aplikasi: judul, saluran, atau URL</string>
   <string name="privacy_never_5">Lokasi, mikrofon, kamera, kontak, atau akun</string>
   <string name="privacy_never_6">ID iklan atau data apa pun untuk pihak ketiga</string>
@@ -278,4 +278,9 @@
   <string name="storage_server_body">TV mengunggah total per jam ke server yang Anda siapkan. Berikutnya Anda memasangkan TV dengannya.</string>
   <string name="settings_connect">Hubungkan ke server</string>
   <string name="settings_connect_helper">Unggah data TV ini ke server yang Anda siapkan, lalu pasangkan TV dengannya.</string>
+  <string name="settings_capture">Tangkapan jarak jauh</string>
+  <string name="settings_capture_helper">Memungkinkan pemilik meminta satu tangkapan layar dari TV ini melalui web. Pemberitahuan muncul di layar setiap kali. Mengubah ini memerlukan PIN Anda.</string>
+  <string name="setup_capture_title">Tangkapan layar belum diizinkan</string>
+  <string name="setup_capture_body">Penghitung remote aktif, tetapi Android belum memberinya izin tangkapan layar. Matikan lalu nyalakan lagi penghitung remote di pengaturan aksesibilitas. Sampai saat itu, Tangkapan jarak jauh hanya mengirim status TV tanpa gambar.</string>
+  <string name="privacy_collected_6">Hanya saat Tangkapan jarak jauh aktif dan pemilik memintanya di web: satu tangkapan layar dan status singkat TV, disimpan selama 24 jam</string>
 </resources>

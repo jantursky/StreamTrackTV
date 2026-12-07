@@ -27,6 +27,10 @@ public object WireLimits {
     public const val MAX_EVENT_VALUE: Int = 100_000
     public const val MAX_STORED_EVENTS: Int = 500
     public const val MAX_EVENT_FUTURE_MS: Long = 86_400_000
+    public const val MAX_CAPTURE_IMAGE_BYTES: Int = 400 * 1024
+    public const val CAPTURE_REQUEST_TTL_SECONDS: Long = 60
+    public const val CAPTURE_RETENTION_HOURS: Int = 24
+    public const val MAX_CAPTURES_PER_DEVICE: Int = 20
 }
 
 /** Characters of a pairing code, mirrors `PAIR_CODE_ALPHABET` in `packages/schema`. */

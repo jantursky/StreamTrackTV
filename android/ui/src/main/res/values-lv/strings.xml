@@ -181,7 +181,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Tālvadības skaitītāja atļauja</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV izmanto šo pieejamības pakalpojumu tikai, lai skaitītu tālvadības nospiešanas pa klasēm: D-Pad, atlase, atpakaļ, sākums, multivide, skaļums vai cits. Tas nekad neieraksta, kurš taustiņš tika nospiests, nelasa ekrānu vai tekstu un nebloķē nevienu taustiņu. Tas var parādīt īsu atgādinājumu par limitu vai gulētiešanas laiku. Piekrītiet, lai atvērtu iestatījumus un ieslēgtu pakalpojumu, vai noraidiet.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV izmanto šo pieejamības pakalpojumu tikai tālvadības pults nospiedienu skaitīšanai pēc klases: virziena taustiņi, izvēle, atpakaļ, sākums, multivide, skaļums vai cits. Tas nekad neieraksta, kurš taustiņš tika nospiests, nekad nelasa ekrānu vai tekstu un nekad nebloķē taustiņus. Tas var parādīt īsu atgādinājumu par ierobežojumu vai gulētiešanas laiku. Ja iestatījumos ieslēgsiet Attālā ekrānuzņēmuma izveidi, tas var arī uzņemt vienu ekrānuzņēmumu, kad īpašnieks to pieprasa tīmeklī, un tad parāda paziņojumu. Piekrītiet, lai atvērtu iestatījumus un ieslēgtu pakalpojumu, vai atsakieties.</string>
   <string name="disclosure_accessibility_agree">Piekrītu, atvērt iestatījumus</string>
   <string name="disclosure_accessibility_decline">Nē, paldies</string>
 
@@ -196,7 +196,7 @@
   <string name="privacy_never_title">Nekad netiek vākts</string>
   <string name="privacy_never_1">Kurš taustiņš tika nospiests, ārpus tā klases</string>
   <string name="privacy_never_2">Jūsu ievadītais teksts, paroles vai meklēšanas vaicājumi</string>
-  <string name="privacy_never_3">Ekrāna saturs, ekrānuzņēmumi vai logu nosaukumi</string>
+  <string name="privacy_never_3">Ekrāna saturs vai logu nosaukumi, izņemot vienu ekrānuzņēmumu, ko Attālā ekrānuzņēmuma izveide uzņem, kad to pieprasa īpašnieks</string>
   <string name="privacy_never_4">Ko skatāties lietotnē: nosaukumi, kanāli vai URL</string>
   <string name="privacy_never_5">Atrašanās vieta, mikrofons, kamera, kontaktpersonas vai konti</string>
   <string name="privacy_never_6">Reklāmas ID vai jebkādi dati trešajām pusēm</string>
@@ -296,4 +296,9 @@
   <string name="storage_server_body">Televizors augšupielādē stundu kopsummas jūsu iestatītajā serverī. Pēc tam savienojat ar to televizoru pārī.</string>
   <string name="settings_connect">Savienoties ar serveri</string>
   <string name="settings_connect_helper">Augšupielādējiet šī televizora datus jūsu iestatītajā serverī, pēc tam savienojiet ar to televizoru pārī.</string>
+  <string name="settings_capture">Attālā ekrānuzņēmuma izveide</string>
+  <string name="settings_capture_helper">Ļauj īpašniekam tīmeklī pieprasīt vienu šī televizora ekrānuzņēmumu. Katru reizi ekrānā tiek parādīts paziņojums. Lai to mainītu, jāievada PIN.</string>
+  <string name="setup_capture_title">Ekrānuzņēmumi vēl nav atļauti</string>
+  <string name="setup_capture_body">Tālvadības pults skaitītājs ir ieslēgts, taču Android nav piešķīris tam ekrānuzņēmumu atļauju. Pieejamības iestatījumos izslēdziet un atkal ieslēdziet tālvadības pults skaitītāju. Līdz tam Attālā ekrānuzņēmuma izveide sūta televizora statusu bez attēla.</string>
+  <string name="privacy_collected_6">Tikai tad, kad ir ieslēgta Attālā ekrānuzņēmuma izveide un īpašnieks to pieprasa tīmeklī: viens ekrānuzņēmums un īss televizora statuss, glabāts 24 stundas</string>
 </resources>

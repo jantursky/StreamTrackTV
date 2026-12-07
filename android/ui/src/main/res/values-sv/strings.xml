@@ -176,7 +176,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">Behörighet för fjärrkontrollräknaren</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV använder den här tillgänglighetstjänsten endast för att räkna fjärrkontrolltryckningar per klass: D-Pad, val, tillbaka, hem, media, volym eller annat. Den registrerar aldrig vilken knapp som trycktes, läser aldrig skärmen eller någon text och blockerar aldrig en knapp. Den kan visa en kort påminnelse om en gräns eller läggdags. Godkänn för att öppna inställningarna och slå på tjänsten, eller avböj.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV använder den här tillgänglighetstjänsten bara för att räkna knapptryck på fjärrkontrollen per klass: D-Pad, välj, bakåt, hem, media, volym eller annat. Den registrerar aldrig vilken knapp som trycktes, läser aldrig skärmen eller text och blockerar aldrig en knapp. Den kan visa en kort påminnelse om en gräns eller läggdags. Om du slår på Fjärravbildning i Inställningar kan den också ta en skärmbild när ägaren ber om det på webben och visar en avisering när den gör det. Godkänn för att öppna inställningarna och slå på tjänsten, eller tacka nej.</string>
   <string name="disclosure_accessibility_agree">Jag godkänner, öppna inställningar</string>
   <string name="disclosure_accessibility_decline">Nej tack</string>
 
@@ -191,7 +191,7 @@
   <string name="privacy_never_title">Samlas aldrig in</string>
   <string name="privacy_never_1">Vilken knapp som trycktes, utöver dess klass</string>
   <string name="privacy_never_2">Text du skriver, lösenord eller sökfrågor</string>
-  <string name="privacy_never_3">Skärminnehåll, skärmbilder eller fönstertitlar</string>
+  <string name="privacy_never_3">Skärminnehåll eller fönstertitlar, förutom den enda skärmbild som Fjärravbildning tar när ägaren ber om det</string>
   <string name="privacy_never_4">Vad du tittar på i en app: titlar, kanaler eller URL:er</string>
   <string name="privacy_never_5">Plats, mikrofon, kamera, kontakter eller konton</string>
   <string name="privacy_never_6">Reklam-ID eller data till tredje part</string>
@@ -287,4 +287,9 @@
   <string name="storage_server_body">TV:n laddar upp timtotaler till servern du har satt upp. Du paras ihop med den härnäst.</string>
   <string name="settings_connect">Anslut till en server</string>
   <string name="settings_connect_helper">Ladda upp den här TV:ns data till servern du har satt upp och para sedan ihop TV:n med den.</string>
+  <string name="settings_capture">Fjärravbildning</string>
+  <string name="settings_capture_helper">Låter ägaren be om en skärmbild från den här TV:n via webben. En avisering visas på skärmen varje gång. För att ändra detta krävs din PIN-kod.</string>
+  <string name="setup_capture_title">Skärmbilder är inte tillåtna ännu</string>
+  <string name="setup_capture_body">Fjärrkontrollräknaren är på, men Android har inte gett den behörighet för skärmbilder. Stäng av och slå på fjärrkontrollräknaren igen i tillgänglighetsinställningarna. Tills dess skickar Fjärravbildning bara TV:ns status utan bild.</string>
+  <string name="privacy_collected_6">Bara när Fjärravbildning är på och ägaren ber om det på webben: en skärmbild och en kort status för TV:n, sparas i 24 timmar</string>
 </resources>

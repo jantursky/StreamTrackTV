@@ -172,8 +172,26 @@ describe('alerts', () => {
 
 describe('goals', () => {
   const devices: Device[] = [
-    { id: 'a', name: 'A', model: null, memberId: 'm1', lastSeenAt: null, revokedAt: null, createdAt: '' },
-    { id: 'b', name: 'B', model: null, memberId: null, lastSeenAt: null, revokedAt: null, createdAt: '' },
+    {
+      id: 'a',
+      name: 'A',
+      model: null,
+      memberId: 'm1',
+      lastSeenAt: null,
+      revokedAt: null,
+      captureEnabled: false,
+      createdAt: '',
+    },
+    {
+      id: 'b',
+      name: 'B',
+      model: null,
+      memberId: null,
+      lastSeenAt: null,
+      revokedAt: null,
+      captureEnabled: false,
+      createdAt: '',
+    },
   ]
   const context = { today: '2026-11-03', devices, resolve }
   const goal = (g: Partial<Goal>): Goal => ({

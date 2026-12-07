@@ -61,6 +61,7 @@ const PROFILES: Profile[] = [
       memberId: 'demo-alex',
       lastSeenAt: `${DEMO_TODAY}T21:12:00Z`,
       revokedAt: null,
+      captureEnabled: false,
       createdAt: '2026-08-10T18:30:00Z',
     },
     weekday: curve({ 7: 0.12, 8: 0.08, 17: 0.15, 18: 0.35, 19: 0.6, 20: 0.85, 21: 0.9, 22: 0.6, 23: 0.25, 0: 0.06 }),
@@ -105,6 +106,7 @@ const PROFILES: Profile[] = [
       memberId: 'demo-mia',
       lastSeenAt: `${DEMO_TODAY}T22:40:00Z`,
       revokedAt: null,
+      captureEnabled: false,
       createdAt: '2026-08-12T20:05:00Z',
     },
     weekday: curve({ 16: 0.2, 17: 0.25, 20: 0.3, 21: 0.55, 22: 0.75, 23: 0.6, 0: 0.3, 1: 0.1 }),
@@ -251,6 +253,7 @@ function demoEvents(today: string): SecurityEventRecord[] {
     at: at(day, time),
     receivedAt: at(day, time),
     value,
+    detail: null,
   }))
 }
 

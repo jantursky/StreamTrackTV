@@ -1,13 +1,20 @@
 package com.jantursky.streamtracktv.collector
 
+import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.AppOpsManager
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.os.Build
 import android.os.PowerManager
 import android.os.Process
 import android.provider.Settings
+import android.view.accessibility.AccessibilityManager
+import com.jantursky.streamtracktv.core.capture.SCREENSHOT_MIN_API
+
+/** `AccessibilityServiceInfo.CAPABILITY_CAN_TAKE_SCREENSHOT`, which the compiler would inline only from API 30. */
+internal const val CAPABILITY_CAN_TAKE_SCREENSHOT = 0x80
 
 private const val FRAMEWORK_STUBS_PACKAGE = "com.google.android.tv.frameworkpackagestubs"
 
@@ -46,6 +53,17 @@ fun adbCommand(requirement: Requirement, packageName: String): String =
         }
     }
 
+/**
+ * The service is on but was switched on before it asked for the screenshot capability (an older version of the app):
+ * Android keeps the capabilities it showed when it was enabled, so it has to be turned off and on again. Below
+ * Android 11 there is no such capability, so there is nothing to re-enable. [capabilities] is null when the system
+ * does not list the service.
+ */
+fun screenshotNeedsReenable(serviceEnabled: Boolean, capabilities: Int?, sdkInt: Int): Boolean =
+    sdkInt >= SCREENSHOT_MIN_API &&
+        serviceEnabled &&
+        (capabilities == null || capabilities and CAPABILITY_CAN_TAKE_SCREENSHOT == 0)
+
 /** Reads the current state of every [Requirement] from the system. */
 class AndroidPermissions(private val context: Context) {
     private val packageName = context.packageName
@@ -68,6 +86,17 @@ class AndroidPermissions(private val context: Context) {
                 opensMainSettings = main != null,
             )
         }
+
+    /** True when the service is enabled but lacks the screenshot capability; see [screenshotNeedsReenable]. */
+    fun screenshotNeedsReenable(): Boolean {
+        val own = ComponentName(context, KeyPressService::class.java)
+        val listed =
+            context
+                .getSystemService(AccessibilityManager::class.java)
+                ?.getEnabledAccessibilityServiceList(AccessibilityServiceInfo.FEEDBACK_ALL_MASK)
+                ?.firstOrNull { it.resolveInfo.serviceInfo.let { s -> ComponentName(s.packageName, s.name) } == own }
+        return screenshotNeedsReenable(isServiceEnabled(), listed?.capabilities, Build.VERSION.SDK_INT)
+    }
 
     private fun isGranted(requirement: Requirement): Boolean =
         when (requirement) {

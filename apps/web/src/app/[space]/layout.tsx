@@ -6,13 +6,13 @@ import { adoptTimeZone } from '@/lib/account/actions'
 import { signOut } from '@/lib/auth/actions'
 import { htmlLang } from '@/lib/i18n/translate'
 import { getWorkspace } from '@/lib/workspace'
-import { SECTIONS } from '@/views/section'
+import { SECTIONS, isSectionListed } from '@/views/section'
 
 export default async function SpaceLayout({ children, params }: LayoutProps<'/[space]'>) {
   const { space } = await params
   const ws = await getWorkspace(space)
   const { t } = ws
-  const items = SECTIONS.filter((s) => s.slug !== 'security' || ws.source.kind !== 'shared').map((s) => ({
+  const items = SECTIONS.filter((s) => isSectionListed(s.slug, ws)).map((s) => ({
     href: s.slug ? `${ws.basePath}/${s.slug}` : ws.basePath,
     label: t(s.title),
   }))

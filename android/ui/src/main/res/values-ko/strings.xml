@@ -171,7 +171,7 @@
 
   <!-- Prominent disclosure before the accessibility settings open -->
   <string name="disclosure_accessibility_title">리모컨 카운터 권한</string>
-  <string name="disclosure_accessibility_body">StreamTrack TV는 이 접근성 서비스를 리모컨 입력을 종류별(D-Pad, 선택, 뒤로, 홈, 미디어, 볼륨 또는 기타)로 세는 용도로만 사용합니다. 어떤 키가 눌렸는지 기록하지 않고, 화면이나 입력한 텍스트를 읽지 않으며, 어떤 키도 막지 않습니다. 사용 한도나 취침 시간에 대한 짧은 알림을 표시할 수 있습니다. 동의하여 설정을 열고 서비스를 켜거나, 거부하세요.</string>
+  <string name="disclosure_accessibility_body">StreamTrack TV는 이 접근성 서비스를 리모컨 입력 횟수를 방향키, 선택, 뒤로, 홈, 미디어, 볼륨, 기타 종류별로 세는 용도로만 사용합니다. 어떤 키를 눌렀는지는 기록하지 않으며, 화면이나 텍스트를 읽지 않고, 키를 차단하지도 않습니다. 시청 제한이나 취침 시간에 대한 짧은 알림을 표시할 수 있습니다. 설정에서 원격 캡처를 켜면 소유자가 웹에서 요청할 때 스크린샷을 한 장 찍을 수도 있으며, 이때 알림이 표시됩니다. 동의하여 설정을 열고 서비스를 켜거나, 거부하세요.</string>
   <string name="disclosure_accessibility_agree">동의하고 설정 열기</string>
   <string name="disclosure_accessibility_decline">아니요</string>
 
@@ -186,7 +186,7 @@
   <string name="privacy_never_title">수집하지 않는 정보</string>
   <string name="privacy_never_1">종류 외에 어떤 키를 눌렀는지</string>
   <string name="privacy_never_2">입력한 텍스트, 비밀번호, 검색어</string>
-  <string name="privacy_never_3">화면 내용, 스크린샷, 창 제목</string>
+  <string name="privacy_never_3">화면 내용 또는 창 제목 (소유자가 요청할 때 원격 캡처가 찍는 스크린샷 한 장은 제외)</string>
   <string name="privacy_never_4">앱 안에서 시청하는 내용: 제목, 채널, URL</string>
   <string name="privacy_never_5">위치, 마이크, 카메라, 연락처, 계정</string>
   <string name="privacy_never_6">광고 ID 및 제3자에게 제공되는 모든 데이터</string>
@@ -278,4 +278,9 @@
   <string name="storage_server_body">TV가 설정해 둔 서버로 시간별 합계를 업로드합니다. 다음 단계에서 TV를 서버와 페어링합니다.</string>
   <string name="settings_connect">서버에 연결</string>
   <string name="settings_connect_helper">이 TV의 데이터를 설정해 둔 서버로 업로드한 다음, TV를 서버와 페어링합니다.</string>
+  <string name="settings_capture">원격 캡처</string>
+  <string name="settings_capture_helper">소유자가 웹에서 이 TV의 스크린샷을 한 장 요청할 수 있게 합니다. 요청할 때마다 화면에 알림이 표시됩니다. 이 설정을 변경하려면 PIN이 필요합니다.</string>
+  <string name="setup_capture_title">스크린샷이 아직 허용되지 않았습니다</string>
+  <string name="setup_capture_body">리모컨 카운터는 켜져 있지만 Android에서 스크린샷 권한을 부여하지 않았습니다. 접근성 설정에서 리모컨 카운터를 껐다가 다시 켜 주세요. 그때까지 원격 캡처는 이미지 없이 TV 상태만 전송합니다.</string>
+  <string name="privacy_collected_6">원격 캡처가 켜져 있고 소유자가 웹에서 요청한 경우에만: 스크린샷 한 장과 TV의 간단한 상태를 24시간 동안 보관</string>
 </resources>

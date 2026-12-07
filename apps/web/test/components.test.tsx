@@ -181,7 +181,16 @@ describe('ui', () => {
 
 describe('GoalList', () => {
   const devices: Device[] = [
-    { id: 'd1', name: 'Living room TV', model: null, memberId: null, lastSeenAt: null, revokedAt: null, createdAt: '' },
+    {
+      id: 'd1',
+      name: 'Living room TV',
+      model: null,
+      memberId: null,
+      lastSeenAt: null,
+      revokedAt: null,
+      captureEnabled: false,
+      createdAt: '',
+    },
   ]
   const resolve = appDirectory([])
   const lookup = { devices, members: [{ id: 'm1', name: 'Mia' }], resolve, t }
