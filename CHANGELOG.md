@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.9.1] - 2026-12-13
+
+### Fixed
+
+- TV app: the launcher icon is now an adaptive icon whose mark stays inside the safe zone, so round TV launchers (Google TV) no longer crop it. Fixes the Google Play Android TV quality rejection.
+- TV app: the home screen banner shows the app name next to the icon.
+
 ## [1.9.0] - 2026-12-07
 
 ### Added
