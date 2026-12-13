@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV använder den här tillgänglighetstjänsten endast för att räkna fjärrkontrolltryckningar per klass: D-Pad, val, tillbaka, hem, media, volym eller annat. Den registrerar aldrig vilken knapp som trycktes, läser aldrig skärmen eller någon text och blockerar aldrig en knapp. Den kan visa en kort påminnelse om en gräns eller läggdags. Godkänn för att öppna inställningarna och slå på tjänsten, eller avböj.</string>
+  <string name="privacy_never_3">Skärminnehåll, skärmbilder eller fönstertitlar</string>
+  <string name="key_press_service_description">Räknar bara knapptryck på fjärren per klass: D-Pad, välj, tillbaka, hem, media, volym eller övrigt. Den kan visa en kort påminnelse om en gräns eller läggdags. Den registrerar aldrig vilken knapp som trycktes, läser aldrig text eller skärminnehåll och blockerar aldrig en knapp.</string>
+</resources>

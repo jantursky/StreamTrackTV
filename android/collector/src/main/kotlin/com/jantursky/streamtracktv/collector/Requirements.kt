@@ -89,6 +89,7 @@ class AndroidPermissions(private val context: Context) {
 
     /** True when the service is enabled but lacks the screenshot capability; see [screenshotNeedsReenable]. */
     fun screenshotNeedsReenable(): Boolean {
+        if (!context.isCaptureAvailable()) return false
         val own = ComponentName(context, KeyPressService::class.java)
         val listed =
             context

@@ -24,6 +24,12 @@ To prefill the server address on the pairing screen, set it at build time:
 ./gradlew assembleRelease -PDEFAULT_SERVER_URL=https://stats.example.com
 ```
 
+The Google Play bundle leaves Remote capture out: no screenshot capability on the accessibility service, no capture setting, and the disclosure, service description and privacy texts without it (`app/src/play/res` overrides them). The GitHub APK keeps it.
+
+```sh
+./gradlew bundleRelease -PplayStore=true
+```
+
 ### Release signing
 
 A release build signs with the keystore named by these environment variables. When `ANDROID_KEYSTORE_PATH` is not set, it falls back to the debug key so local release builds still install.

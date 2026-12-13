@@ -66,7 +66,7 @@ class KeyPressService : AccessibilityService() {
             serviceInfo?.let { it.capabilities and CAPABILITY_CAN_TAKE_SCREENSHOT != 0 } == true
 
     override fun onServiceConnected() {
-        scope.launch { agent.run() }
+        if (isCaptureAvailable()) scope.launch { agent.run() }
         scope.launch {
             while (isActive) {
                 delay(FLUSH_INTERVAL_MS)

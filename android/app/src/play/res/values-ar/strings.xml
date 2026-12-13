@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">يستخدم StreamTrack TV خدمة إمكانية الوصول هذه فقط لعدّ ضغطات الجهاز حسب الفئة: D-Pad والاختيار والرجوع والرئيسية والوسائط والصوت وغيرها. لا تسجّل أبدًا أي مفتاح تم الضغط عليه، ولا تقرأ الشاشة أو أي نص، ولا تحظر أي مفتاح. قد تعرض تذكيرًا قصيرًا بشأن حد أو وقت النوم. وافق لفتح الإعدادات وتشغيل الخدمة، أو ارفض.</string>
+  <string name="privacy_never_3">محتوى الشاشة أو لقطات الشاشة أو عناوين النوافذ</string>
+  <string name="key_press_service_description">يحسب ضغطات جهاز التحكم حسب الفئة فقط: D-Pad أو تحديد أو رجوع أو الرئيسية أو الوسائط أو الصوت أو أخرى. يمكنه عرض تذكير قصير عن الحد أو وقت النوم. لا يسجل أبدًا أي مفتاح ضُغط، ولا يقرأ النصوص أو محتوى الشاشة، ولا يمنع أي مفتاح.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Remote capture ships in the GitHub APK. The Google Play build (-PplayStore=true) overrides this with false. -->
+  <bool name="capture_available">true</bool>
+</resources>

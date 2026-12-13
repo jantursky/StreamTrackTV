@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV usa questo servizio di accessibilità solo per contare le pressioni del telecomando per classe: D-Pad, selezione, indietro, home, media, volume o altro. Non registra mai quale tasto è stato premuto, non legge lo schermo né alcun testo e non blocca alcun tasto. Può mostrare un breve promemoria su un limite o sull\'orario di andare a letto. Accetta per aprire le impostazioni e attivare il servizio, oppure rifiuta.</string>
+  <string name="privacy_never_3">Contenuto dello schermo, schermate o titoli delle finestre</string>
+  <string name="key_press_service_description">Conta le pressioni del telecomando solo per classe: D-Pad, selezione, indietro, home, media, volume o altro. Può mostrare un breve promemoria su un limite o sull\'ora di andare a letto. Non registra mai quale tasto è stato premuto, non legge mai testo o contenuto dello schermo e non blocca mai un tasto.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV koristi ovu uslugu pristupačnosti samo za brojanje pritisaka daljinskog po klasi: D-Pad, odabir, natrag, početna, mediji, glasnoća ili drugo. Nikada ne bilježi koja je tipka pritisnuta, ne čita zaslon ni tekst i ne blokira nijednu tipku. Može prikazati kratki podsjetnik o ograničenju ili vremenu za spavanje. Pristanite da otvorite postavke i uključite uslugu ili odbijte.</string>
+  <string name="privacy_never_3">Sadržaj ekrana, snimke ekrana ili naslovi prozora</string>
+  <string name="key_press_service_description">Broji pritiske na daljinski samo po klasi: D-Pad, odabir, natrag, početna, mediji, glasnoća ili ostalo. Može prikazati kratak podsjetnik o ograničenju ili vremenu spavanja. Nikada ne bilježi koja je tipka pritisnuta, nikada ne čita tekst ni sadržaj ekrana i nikada ne blokira tipku.</string>
+</resources>

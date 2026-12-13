@@ -14,6 +14,10 @@ val appVersionName = providers.gradleProperty("APP_VERSION_NAME").get()
 val appVersionCode = providers.gradleProperty("APP_VERSION_CODE").get().toInt()
 val defaultServerUrl = providers.gradleProperty("DEFAULT_SERVER_URL").orElse("").get()
 
+// `-PplayStore=true` builds the Google Play bundle: Remote capture and the accessibility screenshot capability
+// are left out (src/play/res overrides the service config, the capture flag and the strings that mention capture).
+val playStore = providers.gradleProperty("playStore").orNull == "true"
+
 // Release signing comes from the CI secrets; without them a local release build uses the debug key.
 val keystorePath = providers.environmentVariable("ANDROID_KEYSTORE_PATH").orNull
 
@@ -57,6 +61,10 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
+    }
+
+    if (playStore) {
+        sourceSets.getByName("main").res.srcDir("src/play/res")
     }
 
     compileOptions {

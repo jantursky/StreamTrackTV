@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - TV app: the launcher icon is now an adaptive icon whose mark stays inside the safe zone, so round TV launchers (Google TV) no longer crop it. Fixes the Google Play Android TV quality rejection.
 - TV app: the home screen banner shows the app name next to the icon.
+- TV app, Google Play build only: Remote capture is left out (`-PplayStore=true`). The accessibility service asks for key events only, and the setting, setup hint, disclosure and privacy texts do not mention capture. The GitHub APK keeps Remote capture.
 
 ## [1.9.0] - 2026-12-07
 

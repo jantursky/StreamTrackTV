@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV izmanto šo pieejamības pakalpojumu tikai, lai skaitītu tālvadības nospiešanas pa klasēm: D-Pad, atlase, atpakaļ, sākums, multivide, skaļums vai cits. Tas nekad neieraksta, kurš taustiņš tika nospiests, nelasa ekrānu vai tekstu un nebloķē nevienu taustiņu. Tas var parādīt īsu atgādinājumu par limitu vai gulētiešanas laiku. Piekrītiet, lai atvērtu iestatījumus un ieslēgtu pakalpojumu, vai noraidiet.</string>
+  <string name="privacy_never_3">Ekrāna saturs, ekrānuzņēmumi vai logu nosaukumi</string>
+  <string name="key_press_service_description">Skaita tālvadības pults nospiedumus tikai pa klasēm: D-Pad, izvēle, atpakaļ, sākums, multivide, skaļums vai citi. Tas var parādīt īsu atgādinājumu par ierobežojumu vai gulētiešanas laiku. Tas nekad nereģistrē, kurš taustiņš tika nospiests, nekad nelasa tekstu vai ekrāna saturu un nekad neliedz taustiņu.</string>
+</resources>

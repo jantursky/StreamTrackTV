@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV bruger kun denne hjælpefunktion til at tælle fjernbetjeningstryk pr. klasse: D-Pad, valg, tilbage, hjem, medie, lydstyrke eller andet. Den registrerer aldrig hvilken tast der blev trykket, læser aldrig skærmen eller tekst og blokerer aldrig en tast. Den kan vise en kort påmindelse om en grænse eller sengetid. Accepter for at åbne indstillingerne og slå tjenesten til, eller afvis.</string>
+  <string name="privacy_never_3">Skærmindhold, skærmbilleder eller vinduestitler</string>
+  <string name="key_press_service_description">Tæller kun tryk på fjernbetjeningen efter klasse: D-Pad, vælg, tilbage, hjem, medie, lydstyrke eller andet. Den kan vise en kort påmindelse om en grænse eller sengetid. Den registrerer aldrig, hvilken tast der blev trykket på, læser aldrig tekst eller skærmindhold og blokerer aldrig en tast.</string>
+</resources>

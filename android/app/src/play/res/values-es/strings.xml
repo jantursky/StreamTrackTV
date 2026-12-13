@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV usa este servicio de accesibilidad solo para contar las pulsaciones del mando por clase: D-Pad, selección, atrás, inicio, multimedia, volumen u otra. Nunca registra qué tecla se pulsó, no lee la pantalla ni ningún texto y no bloquea ninguna tecla. Puede mostrar un recordatorio breve sobre un límite o la hora de dormir. Acepta para abrir los ajustes y activar el servicio, o rechaza.</string>
+  <string name="privacy_never_3">Contenido de la pantalla, capturas o títulos de ventanas</string>
+  <string name="key_press_service_description">Cuenta las pulsaciones del mando solo por clase: D-Pad, seleccionar, atrás, inicio, multimedia, volumen u otras. Puede mostrar un breve recordatorio sobre un límite o la hora de dormir. Nunca registra qué tecla se pulsó, no lee texto ni contenido de la pantalla y no bloquea ninguna tecla.</string>
+</resources>

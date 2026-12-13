@@ -28,6 +28,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.jantursky.streamtracktv.collector.PackageManagerAppCatalog
+import com.jantursky.streamtracktv.collector.isCaptureAvailable
 import com.jantursky.streamtracktv.data.settings.Settings
 import com.jantursky.streamtracktv.data.settings.StorageChoice
 import com.jantursky.streamtracktv.ui.R
@@ -222,6 +223,7 @@ private fun SettingsEditScreen(edit: SettingsEdit, settings: Settings, viewModel
 fun SettingsScreen(model: SettingsModel, actions: SettingsActions) {
     val settings = model.settings
     var pending by rememberSaveable { mutableStateOf<Pending?>(null) }
+    val captureAvailable = LocalContext.current.isCaptureAvailable()
     LazyColumn(verticalArrangement = Arrangement.spacedBy(16.dp), contentPadding = PaddingValues(bottom = 48.dp)) {
         item {
             Text(
@@ -318,13 +320,15 @@ fun SettingsScreen(model: SettingsModel, actions: SettingsActions) {
                     helper = stringResource(R.string.settings_server_helper),
                 )
             }
-            item {
-                OptionRow(
-                    stringResource(R.string.settings_capture),
-                    stringResource(if (settings.captureEnabled) R.string.settings_pin_on else R.string.settings_off),
-                    { actions.setCapture(!settings.captureEnabled) },
-                    helper = stringResource(R.string.settings_capture_helper),
-                )
+            if (captureAvailable) {
+                item {
+                    OptionRow(
+                        stringResource(R.string.settings_capture),
+                        stringResource(if (settings.captureEnabled) R.string.settings_pin_on else R.string.settings_off),
+                        { actions.setCapture(!settings.captureEnabled) },
+                        helper = stringResource(R.string.settings_capture_helper),
+                    )
+                }
             }
             item {
                 OptionRow(stringResource(R.string.settings_unpair), "", {

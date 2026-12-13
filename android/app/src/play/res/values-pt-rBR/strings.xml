@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">O StreamTrack TV usa este serviço de acessibilidade somente para contar os toques no controle remoto por classe: D-Pad, seleção, voltar, início, mídia, volume ou outro. Nunca registra qual tecla foi pressionada, não lê a tela nem nenhum texto e não bloqueia nenhuma tecla. Pode exibir um lembrete breve sobre um limite ou a hora de dormir. Aceite para abrir as configurações e ativar o serviço, ou recuse.</string>
+  <string name="privacy_never_3">Conteúdo da tela, capturas de tela ou títulos de janelas</string>
+  <string name="key_press_service_description">Conta os toques no controle apenas por classe: D-Pad, selecionar, voltar, início, mídia, volume ou outras. Pode exibir um lembrete curto sobre um limite ou a hora de dormir. Nunca registra qual tecla foi pressionada, nunca lê texto nem o conteúdo da tela e nunca bloqueia uma tecla.</string>
+</resources>

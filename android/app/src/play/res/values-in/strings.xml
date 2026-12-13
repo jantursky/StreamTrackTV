@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV menggunakan layanan aksesibilitas ini hanya untuk menghitung tekanan remote menurut kelas: D-Pad, pilih, kembali, beranda, media, volume, atau lainnya. Tidak pernah mencatat tombol mana yang ditekan, tidak membaca layar atau teks apa pun, dan tidak memblokir tombol. Dapat menampilkan pengingat singkat tentang batas atau waktu tidur. Setujui untuk membuka pengaturan dan mengaktifkan layanan, atau tolak.</string>
+  <string name="privacy_never_3">Isi layar, tangkapan layar, atau judul jendela</string>
+  <string name="key_press_service_description">Menghitung penekanan remote menurut kelas saja: D-Pad, pilih, kembali, beranda, media, volume, atau lainnya. Layanan ini dapat menampilkan pengingat singkat tentang batas atau waktu tidur. Layanan ini tidak pernah mencatat tombol mana yang ditekan, tidak pernah membaca teks atau isi layar, dan tidak pernah memblokir tombol.</string>
+</resources>

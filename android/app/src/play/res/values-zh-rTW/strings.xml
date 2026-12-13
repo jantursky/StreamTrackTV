@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV 僅使用此無障礙服務依類別統計遙控器按鍵次數：方向鍵、確認、返回、主頁、媒體、音量或其他。它從不記錄按下的是哪個鍵，不讀取螢幕或任何文字，也不攔截任何按鍵。它可能會顯示關於使用限額或睡眠時間的簡短提醒。同意以開啟設定並啟用此服務，或拒絕。</string>
+  <string name="privacy_never_3">螢幕內容、螢幕截圖或視窗標題</string>
+  <string name="key_press_service_description">只依類別計算遙控器按鍵次數：D-Pad、確認、返回、主畫面、媒體、音量或其他。它可以顯示關於上限或就寢時間的簡短提醒。它絕不記錄按了哪個按鍵，絕不讀取文字或螢幕內容，也絕不阻擋按鍵。</string>
+</resources>

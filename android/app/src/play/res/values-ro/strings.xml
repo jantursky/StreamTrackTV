@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV folosește acest serviciu de accesibilitate doar pentru a număra apăsările de pe telecomandă pe clase: D-Pad, selectare, înapoi, acasă, media, volum sau altele. Nu înregistrează niciodată ce tastă a fost apăsată, nu citește ecranul sau textul și nu blochează nicio tastă. Poate afișa un memento scurt despre o limită sau ora de culcare. Acceptă pentru a deschide setările și a activa serviciul, sau refuză.</string>
+  <string name="privacy_never_3">Conținutul ecranului, capturi de ecran sau titluri de ferestre</string>
+  <string name="key_press_service_description">Numără apăsările telecomenzii doar pe clase: D-Pad, selectare, înapoi, acasă, media, volum sau altele. Poate afișa un memento scurt despre o limită sau ora de culcare. Nu înregistrează niciodată ce tastă a fost apăsată, nu citește niciodată text sau conținutul ecranului și nu blochează niciodată o tastă.</string>
+</resources>

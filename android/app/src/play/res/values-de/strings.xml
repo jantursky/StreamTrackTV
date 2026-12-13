@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV nutzt diesen Bedienungshilfendienst nur, um Tastendrücke der Fernbedienung nach Klasse zu zählen: D-Pad, Auswahl, Zurück, Home, Medien, Lautstärke oder Sonstige. Es wird nie aufgezeichnet, welche Taste gedrückt wurde, weder der Bildschirm noch Text gelesen und keine Taste blockiert. Es kann eine kurze Erinnerung an ein Limit oder die Schlafenszeit zeigen. Stimme zu, um die Einstellungen zu öffnen und den Dienst einzuschalten, oder lehne ab.</string>
+  <string name="privacy_never_3">Bildschirminhalt, Screenshots oder Fenstertitel</string>
+  <string name="key_press_service_description">Zählt Tastendrücke der Fernbedienung nur nach Klasse: D-Pad, Auswahl, Zurück, Home, Medien, Lautstärke oder Sonstige. Er kann eine kurze Erinnerung zu einem Limit oder zur Schlafenszeit anzeigen. Er erfasst nie, welche Taste gedrückt wurde, liest weder Text noch Bildschirminhalt und blockiert keine Taste.</string>
+</resources>
