@@ -51,9 +51,12 @@ CI runs all of them on every pull request.
 
 ## CI
 
-- `ci.yml` runs the web, docs and Android checks, plus the version check (`bun run check:versions`) and its script tests (`bun run test:scripts`). The Android job runs detekt.
-- `security.yml` scans for committed secrets on every push and pull request, and reviews dependencies on pull requests. A new dependency with a high severity advisory fails the review.
+- `ci.yml` runs the web, docs and Android checks, plus the version check (`bun run check:versions`) and its script tests (`bun run test:scripts`). The Android job runs detekt. A `changes` job reads which paths a pull request touches and skips the jobs it does not need: an Android-only change skips the web, docs and e2e jobs, and a docs-only change skips the Android job. A push to `main`, or a change to a workflow file or the root `package.json`, `bun.lock` or `.node-version`, runs every job. Skipped jobs count as passing, so the required checks always report.
+- `ci.yml` also builds and tests `packages/schema` on Node 20, the lowest version its `engines` field allows.
+- `security.yml` scans for committed secrets on every push and pull request, and once a week on `main`. It reviews dependencies on pull requests. A new dependency with a high severity advisory fails the review.
+- `lint-workflows.yml` runs `actionlint` and `zizmor` over `.github/workflows/` when a workflow file changes and weekly. Put a `zizmor: ignore` comment next to a step only with a reason in the same comment.
 - `codeql.yml` analyses JavaScript and TypeScript, and Kotlin (the Android app is built for it), on pull requests, on pushes to `main` and weekly.
+- `.github/CODEOWNERS` requests the maintainer's review for every change, and for changes under `.github/` and `supabase/migrations/`.
 
 Run the same checks locally:
 
@@ -72,6 +75,8 @@ Permissions and pinning:
 
 - Every workflow declares `permissions:` at the top, with `contents: read`. A job widens its token only where it needs to, such as `security-events: write` for CodeQL.
 - Third-party actions are pinned to a full commit SHA with the release tag in a comment, for example `actions/checkout@<sha> # v7`. Dependabot updates the SHA and the comment together.
+- Checkouts set `persist-credentials: false`, so a later step cannot reuse the checkout's token by accident.
+- Release jobs restore no package or build caches, so a cache written by another run cannot reach a published file.
 
 The gitleaks action is free for repositories on a personal account. If the repository moves to an organization, the action needs a `GITLEAKS_LICENSE` secret, or the job can run the pinned gitleaks binary instead.
 
@@ -95,9 +100,9 @@ Demo mode shows every dashboard screen with seeded data, so you can look at the 
 
 ## Releasing
 
-A release is a tag that matches the version in `packages/schema/package.json` and `APP_VERSION_NAME` in `android/gradle.properties`, with a section for that version in `CHANGELOG.md`. The release workflow builds the signed APK, creates the GitHub release and publishes the npm package. The GitHub release carries the APK, its checksum, a build provenance attestation (`gh attestation verify StreamTrackTV-<version>.apk --repo jantursky/StreamTrackTV`) and two CycloneDX SBOMs, one for the npm package and one for the Android app's runtime dependencies.
+A release is a tag that matches the version in `packages/schema/package.json` and `APP_VERSION_NAME` in `android/gradle.properties`, with a section for that version in `CHANGELOG.md`. The release workflow builds the signed APK and the signed Android App Bundle (`.aab`), creates the GitHub release and publishes the npm package. The GitHub release carries the APK, the App Bundle, the R8 mapping file (`StreamTrackTV-<version>-mapping.txt`, which turns the names in an obfuscated crash trace back into class and method names), a `.sha256` checksum for each of them, a build provenance attestation for the APK, the App Bundle and the mapping file (`gh attestation verify StreamTrackTV-<version>.apk --repo jantursky/StreamTrackTV`, and the same for the other two), and two CycloneDX SBOMs, one for the npm package and one for the Android app's runtime dependencies.
 
-To check the release pipeline before tagging, start the Release workflow by hand on a branch (Actions, Release, Run workflow). It runs the same checks and builds the signed APK, which is kept as a workflow artifact for three days. A manual run publishes nothing: no npm package, no GitHub release.
+To check the release pipeline before tagging, start the Release workflow by hand on a branch (Actions, Release, Run workflow). It runs the same checks and builds the signed APK, App Bundle and mapping file, which are kept as a workflow artifact for three days. A manual run publishes nothing: no npm package, no GitHub release.
 
 Before the first release, set up these once:
 

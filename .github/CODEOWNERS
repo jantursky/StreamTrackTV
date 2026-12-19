@@ -1,0 +1,5 @@
+# The maintainer reviews every change. CI, release and database migrations also request a review
+# explicitly, so a change there cannot merge without the maintainer seeing it.
+*                       @jantursky
+/.github/               @jantursky
+/supabase/migrations/   @jantursky
