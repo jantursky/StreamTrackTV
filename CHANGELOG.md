@@ -2,6 +2,20 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.10.0] - 2026-12-19
+
+### Added
+
+- Release: the signed Android App Bundle (`.aab`) and the R8 mapping file are built with the APK, checksummed, attested and attached to the GitHub release. A crash trace from a released build can be deobfuscated with `retrace` and the mapping file.
+- CI: `actionlint` and `zizmor` check the workflow files; `CODEOWNERS` requests the maintainer's review.
+
+### Changed
+
+- CI: a `changes` job skips the jobs a change does not touch. Pushes to `main` and workflow edits run every job.
+- CI: the schema package builds and its tests run on Node 20, the lowest version its `engines` field allows. `.node-version` is 22.19.0.
+- Dependabot: dev tooling updates split into minor/patch and major groups, with a cooldown and five open pull requests per ecosystem.
+- Security: secrets are scanned weekly on `main` as well as on each push and pull request.
+
 ## [1.9.1] - 2026-12-13
 
 ### Fixed
