@@ -1,0 +1,4 @@
+# zizmor settings for the workflows in this directory. Keep repository-wide settings here.
+# A single finding is suppressed next to its step with `# zizmor: ignore[<rule>]` and a comment
+# that says why, so the reason is read with the code it covers.
+rules: {}
