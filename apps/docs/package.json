@@ -15,7 +15,7 @@
     "sync:changelog": "mkdir -p docs/_generated && sed 1,2d ../../CHANGELOG.md > docs/_generated/changelog.md"
   },
   "dependencies": {
-    "blume": "^2.2.7",
+    "blume": "^2.3.0",
     "streamtrack-tv": "workspace:*"
   }
 }
