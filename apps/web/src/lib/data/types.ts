@@ -1,4 +1,4 @@
-import type { KeyClass, SecurityEventType } from 'streamtrack-tv'
+import type { KeyClass, LoggedEventType } from 'streamtrack-tv'
 
 export const CATEGORIES = ['streaming', 'video', 'music', 'live-tv', 'games', 'kids', 'system', 'other'] as const
 export type Category = (typeof CATEGORIES)[number]
@@ -15,6 +15,8 @@ export interface Device {
   lastSeenAt: string | null
   revokedAt: string | null
   createdAt: string
+  /** True when the TV owner turned Remote capture on, on the TV. */
+  captureEnabled: boolean
 }
 
 export interface Member {
@@ -133,17 +135,19 @@ export interface ShareLink {
 export interface SecurityEventRecord {
   id: string
   deviceId: string
-  type: SecurityEventType
+  type: LoggedEventType
   at: string
   receivedAt: string
   /** Wrong tries so far (`pin_wrong`) or the wait in seconds (`pin_wait_started`). */
   value: number | null
+  /** Why a capture was refused or withheld (`capture_refused`, `capture_done`); `null` for other events. */
+  detail: string | null
 }
 
 export interface SecurityEventFilter {
   /** `null` means every TV. */
   deviceIds: readonly string[] | null
   /** `null` means every type. */
-  types: readonly SecurityEventType[] | null
+  types: readonly LoggedEventType[] | null
   limit: number
 }

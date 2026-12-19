@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">Licznik pilota StreamTrack TV</string>
-  <string name="key_press_service_description">Zlicza naciśnięcia pilota tylko według klasy: D-Pad, wybór, wstecz, ekran główny, multimedia, głośność lub inne. Może pokazać krótkie przypomnienie o limicie lub porze snu. Nigdy nie zapisuje, który klawisz został naciśnięty, nigdy nie czyta tekstu ani zawartości ekranu i nigdy nie blokuje klawisza.</string>
+  <string name="key_press_service_description">Zlicza naciśnięcia przycisków pilota tylko według klasy: strzałki, wybór, wstecz, ekran główny, multimedia, głośność lub inne. Może wyświetlić krótkie przypomnienie o limicie lub porze snu. Nigdy nie zapisuje, który przycisk naciśnięto, nie czyta tekstu ani zawartości ekranu i nie blokuje przycisków. Tylko jeśli właściciel włączy Zdalne przechwytywanie ekranu w aplikacji, może wykonać jeden zrzut ekranu, gdy właściciel poprosi o to przez internet, i wtedy pokazuje powiadomienie na ekranie.</string>
   <string name="reminder_screen_near">Czas przed ekranem: dziś zostało %1$s.</string>
   <string name="reminder_screen_full">Dzisiejszy limit czasu przed ekranem został wykorzystany.</string>
   <string name="reminder_app_near">%1$s: dziś zostało %2$s.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">Pora spać. Rozważ wyłączenie telewizora.</string>
   <string name="reminder_duration_minutes">%1$d min</string>
   <string name="reminder_duration_hours">%1$d godz. %2$d min</string>
+  <string name="capture_notice">Wykonano zrzut ekranu tego telewizora na prośbę właściciela.</string>
 </resources>

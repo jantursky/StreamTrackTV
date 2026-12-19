@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV は、このユーザー補助サービスをリモコンの押下をクラス別（D-Pad、決定、戻る、ホーム、メディア、音量など）に数えるためだけに使用します。どのキーが押されたかは記録せず、画面や入力テキストを読み取らず、キーをブロックすることもありません。制限や就寝時刻に関する短いリマインダーを表示することがあります。同意して設定を開きサービスをオンにするか、拒否してください。</string>
+  <string name="privacy_never_3">画面の内容、スクリーンショット、ウィンドウのタイトル</string>
+  <string name="key_press_service_description">リモコン操作を種類別にのみ数えます: D-Pad、決定、戻る、ホーム、メディア、音量、その他。上限や就寝時刻について短いリマインダーを表示することがあります。どのキーが押されたかは記録せず、テキストや画面の内容も読み取らず、キー操作を妨げることもありません。</string>
+</resources>

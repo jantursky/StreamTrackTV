@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">StreamTrack TV remote counter</string>
-  <string name="key_press_service_description">Counts remote presses by class only: D-Pad, select, back, home, media, volume or other. It can show a short reminder about a limit or bedtime. It never records which key was pressed, never reads text or screen content, and never blocks a key.</string>
+  <string name="key_press_service_description">Counts remote presses by class only: D-Pad, select, back, home, media, volume or other. It can show a short reminder about a limit or bedtime. It never records which key was pressed, never reads text or screen content, and never blocks a key. Only if the owner turns on Remote capture in the app, it can take one screenshot when the owner asks for it on the web, and shows a notice on screen when it does.</string>
+  <string name="capture_notice">A screenshot of this TV was taken at the owner\'s request.</string>
   <string name="reminder_screen_near">Screen time: %1$s left today.</string>
   <string name="reminder_screen_full">Today\'s screen time limit is used up.</string>
   <string name="reminder_app_near">%1$s: %2$s left today.</string>

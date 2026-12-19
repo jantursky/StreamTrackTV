@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">A StreamTrack TV ezt a kisegítő szolgáltatást kizárólag a távirányító-nyomások osztályonkénti számlálására használja: D-Pad, kiválasztás, vissza, kezdőlap, média, hangerő vagy egyéb. Soha nem rögzíti, melyik gombot nyomták meg, nem olvassa a képernyőt vagy a szöveget, és nem blokkol gombot. Rövid emlékeztetőt jeleníthet meg egy korlátról vagy a lefekvési időről. Fogadja el a beállítások megnyitásához és a szolgáltatás bekapcsolásához, vagy utasítsa el.</string>
+  <string name="privacy_never_3">Képernyőtartalom, képernyőképek vagy ablakcímek</string>
+  <string name="key_press_service_description">A távirányító gombnyomásait csak osztályonként számolja: D-Pad, kiválasztás, vissza, kezdőlap, média, hangerő vagy egyéb. Rövid emlékeztetőt mutathat egy korlátról vagy a lefekvésről. Soha nem rögzíti, melyik gombot nyomták meg, soha nem olvas szöveget vagy képernyőtartalmat, és soha nem tilt le gombot.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV naudoja šią pritaikomumo paslaugą tik nuotolinio valdymo paspaudimams skaičiuoti pagal klasę: D-Pad, pasirinkimas, atgal, pradžia, medija, garsumas ar kita. Ji niekada neįrašo, koks klavišas buvo paspaustas, neskaito ekrano ar teksto ir neblokuoja jokio klavišo. Ji gali rodyti trumpą priminimą apie ribą ar miego laiką. Sutikite, kad atidarytumėte nustatymus ir įjungtumėte paslaugą, arba atsisakykite.</string>
+  <string name="privacy_never_3">Ekrano turinys, ekrano nuotraukos ar langų pavadinimai</string>
+  <string name="key_press_service_description">Skaičiuoja nuotolinio valdymo paspaudimus tik pagal klasę: D-Pad, pasirinkti, atgal, pradžia, medija, garsumas ar kita. Gali parodyti trumpą priminimą apie limitą ar miego laiką. Niekada neįrašo, kuris klavišas paspaustas, niekada neskaito teksto ar ekrano turinio ir niekada neblokuoja klavišo.</string>
+</resources>

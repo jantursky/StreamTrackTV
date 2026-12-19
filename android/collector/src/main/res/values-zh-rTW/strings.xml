@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">StreamTrack TV 遙控器計數器</string>
-  <string name="key_press_service_description">只依類別計算遙控器按鍵次數：D-Pad、確認、返回、主畫面、媒體、音量或其他。它可以顯示關於上限或就寢時間的簡短提醒。它絕不記錄按了哪個按鍵，絕不讀取文字或螢幕內容，也絕不阻擋按鍵。</string>
+  <string name="key_press_service_description">僅依類別統計遙控器按鍵次數：方向鍵、確認、返回、主畫面、媒體、音量或其他。可以顯示關於限額或就寢時間的簡短提醒。絕不會記錄具體按下了哪個鍵，不會讀取文字或螢幕內容，也不會攔截任何按鍵。僅當擁有者在應用程式中開啟遠端截圖時，它才可以在擁有者透過網頁要求時擷取一張螢幕截圖，並在螢幕上顯示通知。</string>
   <string name="reminder_screen_near">螢幕時間：今天還剩 %1$s。</string>
   <string name="reminder_screen_full">今天的螢幕時間上限已用完。</string>
   <string name="reminder_app_near">%1$s：今天還剩 %2$s。</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">就寢時間到了。請考慮關閉電視。</string>
   <string name="reminder_duration_minutes">%1$d 分鐘</string>
   <string name="reminder_duration_hours">%1$d 小時 %2$d 分鐘</string>
+  <string name="capture_notice">已應擁有者的要求擷取這台電視的螢幕截圖。</string>
 </resources>

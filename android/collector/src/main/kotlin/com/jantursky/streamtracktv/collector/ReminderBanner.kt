@@ -10,6 +10,7 @@ import android.view.View
 import android.view.WindowManager
 import android.widget.TextView
 import android.widget.Toast
+import androidx.core.content.ContextCompat
 import com.jantursky.streamtracktv.core.insights.GoalTarget
 import com.jantursky.streamtracktv.core.insights.Reminder
 import kotlin.math.ceil
@@ -25,14 +26,14 @@ class ReminderBanner(private val context: Context) {
     private var current: View? = null
     private val dismiss = Runnable { remove() }
 
-    fun show(text: String) {
+    fun show(text: String, durationMs: Long = DISMISS_MS) {
         handler.post {
             remove()
             try {
                 val banner = bannerView(text)
                 windows.addView(banner, layoutParams())
                 current = banner
-                handler.postDelayed(dismiss, DISMISS_MS)
+                handler.postDelayed(dismiss, durationMs)
             } catch (refused: WindowManager.BadTokenException) {
                 Log.w(TAG, "Banner window refused, showing a toast instead", refused)
                 Toast.makeText(context, text, Toast.LENGTH_LONG).show()
@@ -56,21 +57,24 @@ class ReminderBanner(private val context: Context) {
             setPadding(pad, pad, pad, pad)
         }
 
-    private fun layoutParams() =
-        WindowManager
-            .LayoutParams(
-                WindowManager.LayoutParams.WRAP_CONTENT,
-                WindowManager.LayoutParams.WRAP_CONTENT,
-                WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY,
-                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or
-                    WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE,
-                PixelFormat.TRANSLUCENT,
-            ).apply {
-                gravity = Gravity.TOP or Gravity.CENTER_HORIZONTAL
-                y = (TOP_OFFSET_DP * context.resources.displayMetrics.density).toInt()
-            }
+    private fun layoutParams() = overlayParams(context.resources.displayMetrics.density)
 
-    private companion object {
+    internal companion object {
+        /** The overlay takes no focus and no touches, so it never sees a key and never steals one. */
+        fun overlayParams(density: Float) =
+            WindowManager
+                .LayoutParams(
+                    WindowManager.LayoutParams.WRAP_CONTENT,
+                    WindowManager.LayoutParams.WRAP_CONTENT,
+                    WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY,
+                    WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or
+                        WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE,
+                    PixelFormat.TRANSLUCENT,
+                ).apply {
+                    gravity = Gravity.TOP or Gravity.CENTER_HORIZONTAL
+                    y = (TOP_OFFSET_DP * density).toInt()
+                }
+
         const val DISMISS_MS = 10_000L
         const val TEXT_SP = 20f
         const val PADDING_DP = 16
@@ -81,40 +85,43 @@ class ReminderBanner(private val context: Context) {
 }
 
 /** The on-screen text of one reminder, in the app's language. [appLabel] names an app limit. */
-fun reminderText(context: Context, reminder: Reminder, appLabel: (String) -> String): String =
-    when (reminder) {
+fun reminderText(context: Context, reminder: Reminder, appLabel: (String) -> String): String {
+    // A service context speaks the TV's language below Android 13, so ask for the one chosen in the app.
+    val localized = ContextCompat.getContextForLanguage(context)
+    return when (reminder) {
         Reminder.Bedtime -> {
-            context.getString(R.string.reminder_bedtime)
+            localized.getString(R.string.reminder_bedtime)
         }
 
         is Reminder.Limit -> {
-            val left = remainingText(context, reminder.limitMs - reminder.usedMs)
+            val left = remainingText(localized, reminder.limitMs - reminder.usedMs)
             val reached = reminder.threshold >= FULL_PERCENT
             when (val target = reminder.target) {
                 GoalTarget.ScreenTime -> {
                     if (reached) {
-                        context.getString(
+                        localized.getString(
                             R.string.reminder_screen_full,
                         )
                     } else {
-                        context.getString(R.string.reminder_screen_near, left)
+                        localized.getString(R.string.reminder_screen_near, left)
                     }
                 }
 
                 is GoalTarget.App -> {
                     val name = appLabel(target.packageName)
                     if (reached) {
-                        context.getString(
+                        localized.getString(
                             R.string.reminder_app_full,
                             name,
                         )
                     } else {
-                        context.getString(R.string.reminder_app_near, name, left)
+                        localized.getString(R.string.reminder_app_near, name, left)
                     }
                 }
             }
         }
     }
+}
 
 private const val FULL_PERCENT = 100
 private const val TAG = "ReminderBanner"

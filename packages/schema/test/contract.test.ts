@@ -4,6 +4,12 @@ import { describe, expect, it } from 'vitest'
 import type { z } from 'zod'
 import {
   apiErrorSchema,
+  capturePollRequestSchema,
+  capturePollResponseSchema,
+  captureSettingsRequestSchema,
+  captureSettingsResponseSchema,
+  captureUploadMetadataSchema,
+  captureUploadResponseSchema,
   eventsRequestSchema,
   eventsResponseSchema,
   pairPollRequestSchema,
@@ -23,6 +29,15 @@ const FIXTURES = fileURLToPath(new URL('../../../android/core/src/test/resources
 
 const SCHEMAS: Record<string, z.ZodType> = {
   'api-error': apiErrorSchema,
+  'capture-poll-none': capturePollResponseSchema,
+  'capture-poll-request': capturePollRequestSchema,
+  'capture-poll-request-open': capturePollResponseSchema,
+  'capture-settings-request': captureSettingsRequestSchema,
+  'capture-settings-response': captureSettingsResponseSchema,
+  'capture-upload-captured': captureUploadMetadataSchema,
+  'capture-upload-refused': captureUploadMetadataSchema,
+  'capture-upload-response': captureUploadResponseSchema,
+  'capture-upload-withheld': captureUploadMetadataSchema,
   'events-request': eventsRequestSchema,
   'events-response': eventsResponseSchema,
   'pair-poll-claimed': pairPollResponseSchema,

@@ -64,6 +64,40 @@ describe('SecurityView', () => {
     expect(screen.getByText('No events match this filter.')).toBeTruthy()
   })
 
+  it('lists capture events with their reason in words and no image data', async () => {
+    const source = createDemoSource()
+    const events = [
+      ['e1', 'capture_enabled', null],
+      ['e2', 'capture_requested', null],
+      ['e3', 'capture_done', 'protected_content'],
+      ['e4', 'capture_refused', 'expired'],
+      ['e5', 'capture_refused', 'something_new'],
+    ] as const
+    const withCapture = {
+      ...source,
+      securityEvents: () =>
+        Promise.resolve(
+          events.map(([id, type, detail]) => ({
+            id,
+            deviceId: 'demo-living-room',
+            type,
+            at: '2026-12-07T20:00:00Z',
+            receivedAt: '2026-12-07T20:00:01Z',
+            value: null,
+            detail,
+          })),
+        ),
+    }
+    await show(withCapture)
+    const text = rows().map((row) => row.textContent)
+    expect(text[0]).toContain('Remote capture turned on')
+    expect(text[1]).toContain('Capture requested from the web')
+    expect(text[2]).toContain('Capture taken')
+    expect(text[2]).toContain('image withheld: protected content')
+    expect(text[3]).toContain('the TV did not answer in time')
+    expect(text[4]).not.toContain('something_new')
+  })
+
   it('ignores an unknown type in the URL', async () => {
     await show(undefined, { type: 'pin_typed' })
     expect(rows().length).toBeGreaterThan(4)
@@ -72,7 +106,7 @@ describe('SecurityView', () => {
   it('offers the type and TV filters', async () => {
     await show()
     const type = screen.getByLabelText<HTMLSelectElement>('Event')
-    expect(within(type).getAllByRole('option')).toHaveLength(11)
+    expect(within(type).getAllByRole('option')).toHaveLength(16)
     expect(within(screen.getByLabelText('TV')).getAllByRole('option')).toHaveLength(3)
   })
 

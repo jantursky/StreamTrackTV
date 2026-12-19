@@ -15,7 +15,7 @@ import type { AppInfo, Buckets, DayBuckets } from '../../src/lib/data/types'
 
 /**
  * Runs the real migrations and SQL functions against Postgres. Set TEST_DATABASE_URL to a throwaway
- * database whose name contains "test" (its public and auth schemas are dropped first), for example
+ * database whose name contains "test" (its public, auth and storage schemas are dropped first), for example
  * `postgres://postgres:postgres@localhost:5432/streamtrack_test`. Skipped when unset.
  */
 const url = process.env.TEST_DATABASE_URL
@@ -88,7 +88,9 @@ describe.skipIf(url === undefined)('database', () => {
     db = await connect()
     const { rows } = await db.query<{ name: string }>('select current_database() as name')
     if (!rows[0]?.name.includes('test')) throw new Error('TEST_DATABASE_URL must name a database containing "test"')
-    await db.query('drop schema if exists public cascade; drop schema if exists auth cascade; create schema public')
+    await db.query(
+      'drop schema if exists public cascade; drop schema if exists auth cascade; drop schema if exists storage cascade; create schema public',
+    )
     await db.query(readFileSync(`${WEB}/test/db/supabase-stub.sql`, 'utf8'))
     const output = execFileSync('node', ['scripts/migrate.mjs'], {
       cwd: WEB,
@@ -299,8 +301,8 @@ describe.skipIf(url === undefined)('database', () => {
   })
 
   it('the dashboard rollup equals the sums of the hourly rows, with and without a device filter', async () => {
-    const living = await addDevice(USER_A, hash(70))
-    const bedroom = await addDevice(USER_A, hash(71))
+    const living = await addDevice(USER_A, hash(270))
+    const bedroom = await addDevice(USER_A, hash(271))
     const usageRows = [
       { day: '2026-11-02', hour: 9, packageName: 'com.netflix.ninja', foregroundMs: 1_000 },
       { day: '2026-11-02', hour: 10, packageName: 'com.netflix.ninja', foregroundMs: 2_500 },
@@ -614,6 +616,187 @@ describe.skipIf(url === undefined)('database', () => {
       await db.query('delete from public.devices where id = $1', [device])
       const gone = await db.query('select 1 from public.security_events where device_id = $1', [device])
       expect(gone.rows).toHaveLength(0)
+    })
+  })
+
+  describe('remote capture', () => {
+    const snapshot = JSON.stringify({ capturedAt: '2026-12-07T20:00:00Z', foreground: null })
+    const open = async (device: string, user: string) =>
+      (
+        await db.query<{ r: { status: string; id?: string } }>('select public.open_capture_request($1, $2, 60) as r', [
+          device,
+          user,
+        ])
+      ).rows[0]?.r ?? { status: 'none' }
+    const enable = (device: string, on = true) => db.query('select public.set_capture_enabled($1, $2)', [device, on])
+    const events = async (device: string) =>
+      (
+        await db.query<{ type: string; detail: string | null }>(
+          'select type, detail from public.security_events where device_id = $1 order by occurred_at, type',
+          [device],
+        )
+      ).rows
+    const store = async (device: string, request: string, path: string | null, withheld: string | null) => {
+      const id = (await db.query<{ id: string }>('select gen_random_uuid() as id')).rows[0]?.id ?? ''
+      const { rows } = await db.query<{ ok: boolean }>(
+        'select public.store_capture($1, $2, $3, now(), $4::jsonb, $5, $6) as ok',
+        [id, request, device, snapshot, path, withheld],
+      )
+      return { id, ok: rows[0]?.ok ?? false }
+    }
+    const takeOne = async (device: string, user: string, path: string | null = null) => {
+      const opened = await open(device, user)
+      await db.query('select * from public.claim_capture_request($1)', [device])
+      return store(device, opened.id ?? '', path, path === null ? 'protected_content' : null)
+    }
+
+    it('refuses a request while the TV has not turned capture on, and logs it', async () => {
+      const device = await addDevice(USER_A, hash(260))
+      expect(await open(device, USER_A)).toEqual({ status: 'disabled' })
+      expect(await open(device, USER_B)).toEqual({ status: 'not_found' })
+      expect(await events(device)).toEqual([{ type: 'capture_refused', detail: 'disabled' }])
+    })
+
+    it('shows one open request however often the owner presses', async () => {
+      const device = await addDevice(USER_A, hash(261))
+      await enable(device)
+      const first = await open(device, USER_A)
+      const second = await open(device, USER_A)
+      expect(first.status).toBe('ok')
+      expect(second.id).toBe(first.id)
+      expect((await events(device)).filter((e) => e.type === 'capture_requested')).toHaveLength(1)
+    })
+
+    it('lets exactly one of two TV polls claim a request', async () => {
+      const device = await addDevice(USER_A, hash(262))
+      await enable(device)
+      await open(device, USER_A)
+      const other = await connect()
+      try {
+        const claims = await Promise.all([
+          db.query('select * from public.claim_capture_request($1)', [device]),
+          other.query('select * from public.claim_capture_request($1)', [device]),
+        ])
+        expect(claims.map((c) => c.rowCount).sort()).toEqual([0, 1])
+      } finally {
+        await other.end()
+      }
+    })
+
+    it('expires a request the TV never answers and logs it once', async () => {
+      const device = await addDevice(USER_A, hash(263))
+      await enable(device)
+      const { id } = await open(device, USER_A)
+      await db.query("update public.capture_requests set expires_at = now() - interval '1 second' where id = $1", [id])
+      const claimed = await db.query('select * from public.claim_capture_request($1)', [device])
+      expect(claimed.rowCount).toBe(0)
+      const status = await db.query('select public.capture_request_status($1, $2) as s', [id, USER_A])
+      expect(status.rows[0]?.s).toMatchObject({ status: 'expired' })
+      expect((await events(device)).filter((e) => e.detail === 'expired')).toHaveLength(1)
+      expect((await open(device, USER_A)).id).not.toBe(id)
+    })
+
+    it('cancels a waiting request when the TV turns capture off, and never claims it', async () => {
+      const device = await addDevice(USER_A, hash(264))
+      await enable(device)
+      const { id } = await open(device, USER_A)
+      await enable(device, false)
+      const status = await db.query('select public.capture_request_status($1, $2) as s', [id, USER_A])
+      expect(status.rows[0]?.s).toMatchObject({ status: 'cancelled' })
+      expect((await db.query('select * from public.claim_capture_request($1)', [device])).rowCount).toBe(0)
+    })
+
+    it('keeps requests and captures to their owner, and hides captures after 24 hours', async () => {
+      const device = await addDevice(USER_A, hash(265))
+      await enable(device)
+      const stored = await takeOne(device, USER_A, `${USER_A}/${device}/x.jpg`)
+      expect(stored.ok).toBe(true)
+      await asUser(USER_B, async (client) => {
+        expect((await client.query('select 1 from public.captures')).rowCount).toBe(0)
+        expect((await client.query('select 1 from public.capture_requests')).rowCount).toBe(0)
+        expect((await client.query('delete from public.captures where id = $1', [stored.id])).rowCount).toBe(0)
+        expect(await failure(client, 'select public.open_capture_request($1, $2, 60)', [device, USER_B])).toMatch(
+          /permission denied/,
+        )
+        expect(await failure(client, 'select * from public.capture_object_trash')).toMatch(/permission denied/)
+      })
+      await asUser(USER_A, async (client) => {
+        expect((await client.query('select 1 from public.captures where id = $1', [stored.id])).rowCount).toBe(1)
+        expect(await failure(client, "update public.captures set withheld = 'screen_off'")).toMatch(/permission denied/)
+      })
+      await db.query("update public.captures set taken_at = now() - interval '25 hours' where id = $1", [stored.id])
+      await asUser(USER_A, async (client) => {
+        expect((await client.query('select 1 from public.captures where id = $1', [stored.id])).rowCount).toBe(0)
+      })
+    })
+
+    it('stores a capture once and refuses an upload after the request closed', async () => {
+      const device = await addDevice(USER_A, hash(266))
+      await enable(device)
+      const { id } = await open(device, USER_A)
+      await db.query('select * from public.claim_capture_request($1)', [device])
+      expect((await db.query('select public.capture_request_open($1, $2) as ok', [id, device])).rows[0]?.ok).toBe(true)
+      expect((await store(device, id ?? '', null, 'screen_off')).ok).toBe(true)
+      expect((await store(device, id ?? '', null, 'screen_off')).ok).toBe(false)
+      expect((await db.query('select public.capture_request_open($1, $2) as ok', [id, device])).rows[0]?.ok).toBe(false)
+      expect((await events(device)).map((e) => e.type).sort()).toEqual(['capture_done', 'capture_requested'])
+    })
+
+    it('needs either an image path or a withheld reason', async () => {
+      const device = await addDevice(USER_A, hash(267))
+      await enable(device)
+      const { id } = await open(device, USER_A)
+      await db.query('select * from public.claim_capture_request($1)', [device])
+      await expect(store(device, id ?? '', null, null)).rejects.toThrow(/check constraint/)
+    })
+
+    it('keeps the newest 20 captures and queues the objects of the rest', async () => {
+      const device = await addDevice(USER_A, hash(268))
+      await enable(device)
+      for (let n = 0; n < 21; n += 1) await takeOne(device, USER_A, `${USER_A}/${device}/${n}.jpg`)
+      const kept = await db.query('select count(*)::int as n from public.captures where device_id = $1', [device])
+      expect(kept.rows[0]).toEqual({ n: 20 })
+      const trash = await db.query('select image_path from public.capture_object_trash where image_path like $1', [
+        `${USER_A}/${device}/%`,
+      ])
+      expect(trash.rows).toHaveLength(1)
+    })
+
+    it('removes captures after 24 hours and when the device is revoked or deleted', async () => {
+      const old = await addDevice(USER_A, hash(369))
+      const revoked = await addDevice(USER_A, hash(370))
+      const deleted = await addDevice(USER_A, hash(371))
+      for (const device of [old, revoked, deleted]) await enable(device)
+      for (const device of [old, revoked, deleted]) await takeOne(device, USER_A, `${USER_A}/${device}/a.jpg`)
+      await db.query("update public.captures set taken_at = now() - interval '25 hours' where device_id = $1", [old])
+      await db.query('select public.apply_retention()')
+      await db.query('update public.devices set revoked_at = now() where id = $1', [revoked])
+      await db.query('delete from public.devices where id = $1', [deleted])
+      const left = await db.query('select count(*)::int as n from public.captures where device_id = any($1)', [
+        [old, revoked, deleted],
+      ])
+      expect(left.rows[0]).toEqual({ n: 0 })
+      const trash = await db.query(
+        'select count(*)::int as n from public.capture_object_trash where image_path like $1',
+        [`${USER_A}/%`],
+      )
+      expect(trash.rows[0]?.n).toBeGreaterThanOrEqual(3)
+    })
+
+    it('lets only the owner read objects of the captures bucket', async () => {
+      await db.query("delete from storage.objects where bucket_id = 'captures'")
+      const path = `${USER_A}/device/object.jpg`
+      await db.query("insert into storage.objects (bucket_id, name) values ('captures', $1)", [path])
+      const bucket = await db.query<{ public: boolean; file_size_limit: string; allowed_mime_types: string[] }>(
+        "select public, file_size_limit, allowed_mime_types from storage.buckets where id = 'captures'",
+      )
+      expect(bucket.rows[0]).toEqual({ public: false, file_size_limit: '409600', allowed_mime_types: ['image/jpeg'] })
+      await asUser(USER_B, async (client) => {
+        expect((await client.query('select 1 from storage.objects where name = $1', [path])).rowCount).toBe(0)
+      })
+      await asUser(USER_A, async (client) => {
+        expect((await client.query('select 1 from storage.objects where name = $1', [path])).rowCount).toBe(1)
+      })
     })
   })
 })

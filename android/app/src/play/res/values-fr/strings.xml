@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV utilise ce service d\'accessibilité uniquement pour compter les appuis sur la télécommande par catégorie : D-Pad, sélection, retour, accueil, médias, volume ou autre. Il n\'enregistre jamais la touche appuyée, ne lit jamais l\'écran ni aucun texte et ne bloque aucune touche. Il peut afficher un bref rappel concernant une limite ou l\'heure du coucher. Acceptez pour ouvrir les paramètres et activer le service, ou refusez.</string>
+  <string name="privacy_never_3">Le contenu de l\'écran, les captures d\'écran ou les titres de fenêtres</string>
+  <string name="key_press_service_description">Compte les appuis sur la télécommande par classe uniquement : D-Pad, sélection, retour, accueil, média, volume ou autre. Il peut afficher un court rappel concernant une limite ou l\'heure du coucher. Il n\'enregistre jamais la touche pressée, ne lit ni le texte ni le contenu de l\'écran, et ne bloque aucune touche.</string>
+</resources>

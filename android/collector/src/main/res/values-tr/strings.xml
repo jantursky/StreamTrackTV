@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">StreamTrack TV kumanda sayacı</string>
-  <string name="key_press_service_description">Kumanda basışlarını yalnızca sınıfa göre sayar: D-Pad, seç, geri, ana ekran, medya, ses veya diğer. Sınır veya uyku saati hakkında kısa bir hatırlatma gösterebilir. Hangi tuşa basıldığını hiçbir zaman kaydetmez, metni veya ekran içeriğini okumaz ve hiçbir tuşu engellemez.</string>
+  <string name="key_press_service_description">Kumanda basışlarını yalnızca sınıfa göre sayar: D-Pad, seç, geri, ana ekran, medya, ses veya diğer. Bir sınır veya uyku vakti hakkında kısa bir hatırlatma gösterebilir. Hangi tuşa basıldığını asla kaydetmez, metni veya ekran içeriğini okumaz ve hiçbir tuşu engellemez. Yalnızca sahibi uygulamada Uzaktan yakalamayı açarsa, sahibi webden istediğinde bir ekran görüntüsü alabilir ve bunu yaptığında ekranda bildirim gösterir.</string>
   <string name="reminder_screen_near">Ekran süresi: bugün %1$s kaldı.</string>
   <string name="reminder_screen_full">Bugünkü ekran süresi sınırı doldu.</string>
   <string name="reminder_app_near">%1$s: bugün %2$s kaldı.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">Uyku saati geldi. TV\'yi kapatmayı düşünün.</string>
   <string name="reminder_duration_minutes">%1$d dk</string>
   <string name="reminder_duration_hours">%1$d sa %2$d dk</string>
+  <string name="capture_notice">Bu TV\'nin ekran görüntüsü sahibinin isteği üzerine alındı.</string>
 </resources>

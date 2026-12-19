@@ -18,6 +18,13 @@ import {
   pinResetStartRequestSchema,
   pinResetStartResponseSchema,
   syncPayloadSchema,
+  CAPTURE_WITHHELD_REASONS,
+  LOGGED_EVENT_TYPES,
+  SERVER_EVENT_TYPES,
+  captureSettingsRequestSchema,
+  capturePollResponseSchema,
+  captureSnapshotSchema,
+  captureUploadMetadataSchema,
 } from '../src/index.js'
 
 const valid = {
@@ -234,5 +241,103 @@ describe('security events', () => {
   it('answers with a count', () => {
     expect(eventsResponseSchema.safeParse({ accepted: 2 }).success).toBe(true)
     expect(eventsResponseSchema.safeParse({ accepted: -1 }).success).toBe(false)
+  })
+})
+
+describe('capture schemas', () => {
+  const snapshot = {
+    capturedAt: '2026-12-07T20:15:00+01:00',
+    foreground: { excluded: false, name: 'Netflix', packageName: 'com.netflix.ninja' },
+    sessionMs: 2_520_000,
+    appTodayMs: 3_600_000,
+    screenOnTodayMs: 7_200_000,
+    keyPressesToday: 310,
+    goal: { state: 'near', usedMs: 7_200_000, limitMs: 9_000_000 },
+  }
+  const requestId = '7f0e7b0e-4a53-4d9b-9d5e-0c4b9a1a2b3c'
+  const captured = { schemaVersion: SCHEMA_VERSION, requestId, outcome: 'captured', snapshot, hasImage: true }
+
+  it('accepts a snapshot and an upload with an image', () => {
+    expect(captureSnapshotSchema.safeParse(snapshot).success).toBe(true)
+    expect(captureUploadMetadataSchema.safeParse(captured).success).toBe(true)
+  })
+
+  it('rejects unknown fields in the snapshot, so screen text cannot ride along', () => {
+    expect(captureSnapshotSchema.safeParse({ ...snapshot, screenText: 'hello' }).success).toBe(false)
+    expect(
+      captureSnapshotSchema.safeParse({
+        ...snapshot,
+        foreground: { excluded: false, name: 'A', packageName: 'a.b', x: 1 },
+      }).success,
+    ).toBe(false)
+  })
+
+  it('shows an excluded app with neither name nor package', () => {
+    const excluded = { ...snapshot, foreground: { excluded: true } }
+    expect(captureSnapshotSchema.safeParse(excluded).success).toBe(true)
+    expect(
+      captureSnapshotSchema.safeParse({ ...snapshot, foreground: { excluded: true, name: 'Secret' } }).success,
+    ).toBe(false)
+  })
+
+  it('needs exactly one of an image and a withheld reason', () => {
+    const none = { ...captured, hasImage: false }
+    const both = { ...captured, withheld: 'screen_off' }
+    const reasonOnly = { ...none, withheld: 'protected_content' }
+    expect(captureUploadMetadataSchema.safeParse(none).success).toBe(false)
+    expect(captureUploadMetadataSchema.safeParse(both).success).toBe(false)
+    expect(captureUploadMetadataSchema.safeParse(reasonOnly).success).toBe(true)
+  })
+
+  it('rejects a withheld reason it does not know', () => {
+    const bad = { ...captured, hasImage: false, withheld: 'because' }
+    expect(captureUploadMetadataSchema.safeParse(bad).success).toBe(false)
+    for (const reason of CAPTURE_WITHHELD_REASONS) {
+      expect(captureUploadMetadataSchema.safeParse({ ...captured, hasImage: false, withheld: reason }).success).toBe(
+        true,
+      )
+    }
+  })
+
+  it('accepts a refusal with a reason and rejects one without', () => {
+    const refused = { schemaVersion: SCHEMA_VERSION, requestId, outcome: 'refused', reason: 'screen_off' }
+    expect(captureUploadMetadataSchema.safeParse(refused).success).toBe(true)
+    expect(captureUploadMetadataSchema.safeParse({ ...refused, reason: 'bored' }).success).toBe(false)
+    expect(captureUploadMetadataSchema.safeParse({ ...refused, snapshot }).success).toBe(false)
+  })
+
+  it('validates settings and the poll answer', () => {
+    expect(captureSettingsRequestSchema.safeParse({ schemaVersion: SCHEMA_VERSION, enabled: true }).success).toBe(true)
+    expect(captureSettingsRequestSchema.safeParse({ schemaVersion: SCHEMA_VERSION, enabled: 'yes' }).success).toBe(
+      false,
+    )
+    expect(capturePollResponseSchema.safeParse({ status: 'none' }).success).toBe(true)
+    expect(
+      capturePollResponseSchema.safeParse({ status: 'request', requestId, expiresAt: '2026-12-07T20:16:00Z' }).success,
+    ).toBe(true)
+    expect(capturePollResponseSchema.safeParse({ status: 'request' }).success).toBe(false)
+  })
+
+  it('keeps the capture limits the design names', () => {
+    expect(LIMITS.maxCaptureImageBytes).toBe(400 * 1024)
+    expect(LIMITS.captureRequestTtlSeconds).toBe(60)
+    expect(LIMITS.captureRetentionHours).toBe(24)
+    expect(LIMITS.maxCapturesPerDevice).toBe(20)
+  })
+})
+
+describe('security event types', () => {
+  it('lets a TV send its own types but not the ones the server writes', () => {
+    const at = '2026-12-07T20:00:00Z'
+    const eventId = '7f0e7b0e-4a53-4d9b-9d5e-0c4b9a1a2b3c'
+    const send = (type: string) =>
+      eventsRequestSchema.safeParse({ schemaVersion: SCHEMA_VERSION, events: [{ eventId, type, at }] }).success
+    expect(send('capture_enabled')).toBe(true)
+    expect(send('capture_disabled')).toBe(true)
+    for (const type of SERVER_EVENT_TYPES) expect(send(type)).toBe(false)
+  })
+
+  it('logs every type the TV can send plus the server ones', () => {
+    expect(LOGGED_EVENT_TYPES).toEqual([...SECURITY_EVENT_TYPES, ...SERVER_EVENT_TYPES])
   })
 })

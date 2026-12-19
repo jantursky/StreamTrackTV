@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV používá tuto službu přístupnosti pouze k počítání stisků ovladače podle třídy: D-Pad, výběr, zpět, domů, média, hlasitost nebo jiné. Nikdy nezaznamenává, která klávesa byla stisknuta, nečte obrazovku ani text a neblokuje žádnou klávesu. Může zobrazit krátké upozornění na limit nebo čas spánku. Souhlasem otevřete nastavení a službu zapnete, nebo odmítněte.</string>
+  <string name="privacy_never_3">Obsah obrazovky, snímky obrazovky nebo názvy oken</string>
+  <string name="key_press_service_description">Počítá stisky ovladače jen podle třídy: D-Pad, výběr, zpět, domů, média, hlasitost nebo jiné. Může zobrazit krátkou připomínku o limitu nebo času spánku. Nikdy nezaznamenává, které tlačítko bylo stisknuto, nečte text ani obsah obrazovky a žádné tlačítko neblokuje.</string>
+</resources>

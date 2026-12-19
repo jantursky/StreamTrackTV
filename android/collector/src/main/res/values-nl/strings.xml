@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">StreamTrack TV-afstandsbedieningsteller</string>
-  <string name="key_press_service_description">Telt afstandsbedieningsdrukken alleen per klasse: D-Pad, selecteren, terug, home, media, volume of overig. Kan een korte herinnering over een limiet of bedtijd tonen. Legt nooit vast welke toets is ingedrukt, leest nooit tekst of scherminhoud en blokkeert nooit een toets.</string>
+  <string name="key_press_service_description">Telt toetsaanslagen op de afstandsbediening alleen per klasse: pijltjestoetsen, selecteren, terug, home, media, volume of overig. Het kan een korte herinnering tonen over een limiet of bedtijd. Het registreert nooit welke toets is ingedrukt, leest nooit tekst of schermcontent en blokkeert nooit een toets. Alleen als de eigenaar Schermopname op afstand inschakelt in de app, kan het één screenshot maken wanneer de eigenaar erom vraagt via het web, en toont het dan een melding op het scherm.</string>
   <string name="reminder_screen_near">Schermtijd: nog %1$s vandaag.</string>
   <string name="reminder_screen_full">De schermtijdlimiet van vandaag is op.</string>
   <string name="reminder_app_near">%1$s: nog %2$s vandaag.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">Het is bedtijd. Overweeg de tv uit te zetten.</string>
   <string name="reminder_duration_minutes">%1$d min</string>
   <string name="reminder_duration_hours">%1$d u %2$d min</string>
+  <string name="capture_notice">Er is een screenshot van deze tv gemaakt op verzoek van de eigenaar.</string>
 </resources>

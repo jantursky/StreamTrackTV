@@ -28,6 +28,7 @@ import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
@@ -37,6 +38,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
+import com.jantursky.streamtracktv.collector.isCaptureAvailable
 import com.jantursky.streamtracktv.ui.R
 import com.jantursky.streamtracktv.ui.components.Caption
 import com.jantursky.streamtracktv.ui.components.FocusSurface
@@ -66,6 +68,7 @@ private val collected =
         R.string.privacy_collected_3,
         R.string.privacy_collected_4,
         R.string.privacy_collected_5,
+        R.string.privacy_collected_6,
     )
 private val neverCollected =
     listOf(
@@ -81,6 +84,8 @@ private val neverCollected =
 @Composable
 fun PrivacyScreen(preview: PayloadPreview?) {
     val palette = LocalPalette.current
+    val captureAvailable = LocalContext.current.isCaptureAvailable()
+    val collectedFacts = if (captureAvailable) collected else collected - R.string.privacy_collected_6
     LazyColumn(verticalArrangement = Arrangement.spacedBy(24.dp), contentPadding = PaddingValues(bottom = 48.dp)) {
         item {
             Text(
@@ -91,7 +96,7 @@ fun PrivacyScreen(preview: PayloadPreview?) {
         }
         item {
             Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-                FactList(R.string.privacy_collected_title, collected, "+", Modifier.weight(1f).fillMaxHeight())
+                FactList(R.string.privacy_collected_title, collectedFacts, "+", Modifier.weight(1f).fillMaxHeight())
                 FactList(R.string.privacy_never_title, neverCollected, "×", Modifier.weight(1f).fillMaxHeight())
             }
         }

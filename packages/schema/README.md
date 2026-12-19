@@ -34,10 +34,19 @@ What it exports:
 - `pinResetStartRequestSchema`, `pinResetStartResponseSchema` for `POST /api/v1/pin-reset/start`, sent by a paired TV that shows Forgot PIN.
 - `pinResetPollRequestSchema`, `pinResetPollResponseSchema` for `POST /api/v1/pin-reset/poll`, answered with `pending`, `expired` or `confirmed`.
 
+**Remote capture**
+
+- `captureSettingsRequestSchema`, `captureSettingsResponseSchema` for `POST /api/v1/capture/settings`, sent by a paired TV when its owner turns Remote capture on or off.
+- `capturePollRequestSchema`, `capturePollResponseSchema` for `POST /api/v1/capture/poll`, answered with `none` or a `request` the TV should answer within 60 seconds.
+- `captureUploadMetadataSchema`, `captureUploadResponseSchema` for the JSON part of `POST /api/v1/capture/upload`: either a captured snapshot (with an image or a reason it is withheld) or a refusal.
+- `captureSnapshotSchema`, the snapshot itself: foreground app, session time, today's figures and goal state. It has no field for screen text.
+- `CAPTURE_WITHHELD_REASONS`, `CAPTURE_REFUSED_REASONS`, the reasons a capture has no image or a request is refused.
+
 **Security events**
 
 - `eventsRequestSchema`, `eventsResponseSchema` for `POST /api/v1/events`, and `securityEventSchema` for one event.
-- `SECURITY_EVENT_TYPES`, the list of event types the TV can record at its lock screen. An event never carries anything typed.
+- `SECURITY_EVENT_TYPES`, the list of event types the TV can record at its lock screen and in its capture setting. An event never carries anything typed.
+- `SERVER_EVENT_TYPES`, the capture events only the server writes, and `LOGGED_EVENT_TYPES`, every type the security log can hold.
 
 **Errors and constants**
 

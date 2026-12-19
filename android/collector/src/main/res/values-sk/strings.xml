@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">Počítadlo ovládača StreamTrack TV</string>
-  <string name="key_press_service_description">Počíta stlačenia ovládača len podľa triedy: D-Pad, výber, späť, domov, médiá, hlasitosť alebo iné. Môže zobraziť krátku pripomienku o limite alebo čase spánku. Nikdy nezaznamenáva, ktoré tlačidlo bolo stlačené, nečíta text ani obsah obrazovky a žiadne tlačidlo neblokuje.</string>
+  <string name="key_press_service_description">Počíta stlačenia diaľkového ovládača iba podľa tried: D-Pad, výber, späť, domov, médiá, hlasitosť alebo iné. Môže zobraziť krátke pripomenutie limitu alebo času spánku. Nikdy nezaznamenáva, ktoré tlačidlo bolo stlačené, nečíta text ani obsah obrazovky a neblokuje žiadne tlačidlo. Iba ak majiteľ v aplikácii zapne Vzdialenú snímku, môže urobiť jednu snímku obrazovky, keď o ňu majiteľ požiada na webe, a zobrazí na obrazovke upozornenie.</string>
   <string name="reminder_screen_near">Čas pri obrazovke: dnes zostáva %1$s.</string>
   <string name="reminder_screen_full">Dnešný limit času pri obrazovke je vyčerpaný.</string>
   <string name="reminder_app_near">%1$s: dnes zostáva %2$s.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">Je čas spánku. Zvážte vypnutie televízora.</string>
   <string name="reminder_duration_minutes">%1$d min</string>
   <string name="reminder_duration_hours">%1$d h %2$d min</string>
+  <string name="capture_notice">Snímka obrazovky tohto TV bola urobená na žiadosť majiteľa.</string>
 </resources>

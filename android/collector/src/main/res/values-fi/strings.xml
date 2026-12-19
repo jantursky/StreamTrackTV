@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">StreamTrack TV -kaukosäätimen laskuri</string>
-  <string name="key_press_service_description">Laskee kaukosäätimen painallukset vain luokittain: D-Pad, valinta, takaisin, koti, media, äänenvoimakkuus tai muu. Se voi näyttää lyhyen muistutuksen rajasta tai nukkumaanmenoajasta. Se ei koskaan tallenna, mitä näppäintä painettiin, ei lue tekstiä eikä ruudun sisältöä eikä estä yhtään näppäintä.</string>
+  <string name="key_press_service_description">Laskee kaukosäätimen painallukset vain luokittain: D-Pad, valinta, takaisin, koti, media, äänenvoimakkuus tai muu. Se voi näyttää lyhyen muistutuksen rajasta tai nukkumaanmenoajasta. Se ei koskaan tallenna, mitä näppäintä painettiin, ei lue tekstiä eikä näytön sisältöä eikä estä yhtään näppäintä. Vain jos omistaja ottaa Etäkaappauksen käyttöön sovelluksessa, se voi ottaa yhden kuvakaappauksen, kun omistaja pyytää sitä verkossa, ja näyttää siitä ilmoituksen näytöllä.</string>
   <string name="reminder_screen_near">Ruutuaika: %1$s jäljellä tänään.</string>
   <string name="reminder_screen_full">Päivän ruutuaikaraja on käytetty.</string>
   <string name="reminder_app_near">%1$s: %2$s jäljellä tänään.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">On nukkumaanmenoaika. Harkitse television sammuttamista.</string>
   <string name="reminder_duration_minutes">%1$d min</string>
   <string name="reminder_duration_hours">%1$d h %2$d min</string>
+  <string name="capture_notice">Tästä televisiosta otettiin kuvakaappaus omistajan pyynnöstä.</string>
 </resources>

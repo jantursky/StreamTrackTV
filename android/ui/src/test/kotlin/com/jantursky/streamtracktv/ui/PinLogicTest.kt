@@ -334,4 +334,21 @@ class PinLogicTest {
                 recorder.events,
             )
         }
+
+    @Test
+    fun `verifying asks only for the current PIN and changes nothing`() =
+        runTest(UnconfinedTestDispatcher()) {
+            val pin = pin()
+            pin.setPin("4821")
+            val vm = flow(PinFlowMode.VERIFY, pin)
+            assertEquals(PinStep.CURRENT, vm.state.value.step)
+            type("1111", vm::onDigit)
+            vm.submit()
+            assertEquals(PinFlowError.WRONG, vm.state.value.error)
+            assertTrue(!vm.state.value.done)
+            type("4821", vm::onDigit)
+            vm.submit()
+            assertTrue(vm.state.value.done)
+            assertTrue(pin.isEnabled.first())
+        }
 }

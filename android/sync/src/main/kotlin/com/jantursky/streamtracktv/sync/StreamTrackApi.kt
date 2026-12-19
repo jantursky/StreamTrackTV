@@ -2,6 +2,12 @@ package com.jantursky.streamtracktv.sync
 
 import com.jantursky.streamtracktv.core.pairing.ServerUrl
 import com.jantursky.streamtracktv.core.wire.ApiErrorDto
+import com.jantursky.streamtracktv.core.wire.CapturePollRequestDto
+import com.jantursky.streamtracktv.core.wire.CapturePollResponseDto
+import com.jantursky.streamtracktv.core.wire.CaptureSettingsRequestDto
+import com.jantursky.streamtracktv.core.wire.CaptureSettingsResponseDto
+import com.jantursky.streamtracktv.core.wire.CaptureUploadMetadataDto
+import com.jantursky.streamtracktv.core.wire.CaptureUploadResponseDto
 import com.jantursky.streamtracktv.core.wire.EventsRequestDto
 import com.jantursky.streamtracktv.core.wire.EventsResponseDto
 import com.jantursky.streamtracktv.core.wire.PairPollRequestDto
@@ -21,10 +27,14 @@ import io.ktor.client.engine.android.Android
 import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.plugins.defaultRequest
 import io.ktor.client.request.bearerAuth
+import io.ktor.client.request.forms.MultiPartFormDataContent
+import io.ktor.client.request.forms.formData
 import io.ktor.client.request.header
 import io.ktor.client.request.post
 import io.ktor.client.request.setBody
+import io.ktor.client.statement.HttpResponse
 import io.ktor.client.statement.bodyAsText
+import io.ktor.http.ContentDisposition
 import io.ktor.http.ContentType
 import io.ktor.http.Headers
 import io.ktor.http.HttpHeaders
@@ -106,6 +116,62 @@ class StreamTrackApi(private val client: HttpClient) {
             PinResetPollResponseDto.serializer(),
         ).map { it.value }
 
+    /** The owner turned Remote capture on or off on the TV; the server only opens requests while it is on. */
+    suspend fun setCaptureEnabled(server: ServerUrl, deviceToken: String, enabled: Boolean): ApiResult<CaptureSettingsResponseDto> =
+        post(
+            server.endpoint("capture/settings"),
+            deviceToken,
+            CaptureSettingsRequestDto(enabled = enabled),
+            CaptureSettingsRequestDto.serializer(),
+            CaptureSettingsResponseDto.serializer(),
+        ).map { it.value }
+
+    /** Asks whether the owner wants a capture right now. */
+    suspend fun pollCapture(server: ServerUrl, deviceToken: String): ApiResult<CapturePollResponseDto> =
+        post(
+            server.endpoint("capture/poll"),
+            deviceToken,
+            CapturePollRequestDto(),
+            CapturePollRequestDto.serializer(),
+            CapturePollResponseDto.serializer(),
+        ).map { it.value }
+
+    /** Answers a request: a snapshot with an image or the reason there is none, or a refusal. */
+    suspend fun uploadCapture(
+        server: ServerUrl,
+        deviceToken: String,
+        metadata: CaptureUploadMetadataDto,
+        jpeg: ByteArray?,
+    ): ApiResult<CaptureUploadResponseDto> =
+        send(CaptureUploadResponseDto.serializer()) {
+            client.post(server.endpoint("capture/upload")) {
+                bearerAuth(deviceToken)
+                setBody(
+                    MultiPartFormDataContent(
+                        formData {
+                            append("metadata", WireJson.encodeToString(CaptureUploadMetadataDto.serializer(), metadata))
+                            if (jpeg != null) {
+                                append(
+                                    "image",
+                                    jpeg,
+                                    Headers.build {
+                                        append(HttpHeaders.ContentType, "image/jpeg")
+                                        append(
+                                            HttpHeaders.ContentDisposition,
+                                            ContentDisposition.File
+                                                .withParameter(ContentDisposition.Parameters.Name, "image")
+                                                .withParameter(ContentDisposition.Parameters.FileName, "capture.jpg")
+                                                .toString(),
+                                        )
+                                    },
+                                )
+                            }
+                        },
+                    ),
+                )
+            }
+        }.map { it.value }
+
     private class Reply<T>(val value: T, val headers: Headers)
 
     private suspend fun <Req, Res> post(
@@ -114,13 +180,19 @@ class StreamTrackApi(private val client: HttpClient) {
         body: Req,
         requestSerializer: KSerializer<Req>,
         responseSerializer: KSerializer<Res>,
-    ): ApiResult<Reply<Res>> {
+    ): ApiResult<Reply<Res>> =
+        send(responseSerializer) {
+            client.post(url) {
+                token?.let { bearerAuth(it) }
+                setBody(TextContent(WireJson.encodeToString(requestSerializer, body), ContentType.Application.Json))
+            }
+        }
+
+    /** Runs a request and turns its answer into an [ApiResult], the same way for every endpoint. */
+    private suspend fun <Res> send(responseSerializer: KSerializer<Res>, request: suspend () -> HttpResponse): ApiResult<Reply<Res>> {
         val response =
             try {
-                client.post(url) {
-                    token?.let { bearerAuth(it) }
-                    setBody(TextContent(WireJson.encodeToString(requestSerializer, body), ContentType.Application.Json))
-                }
+                request()
             } catch (e: IOException) {
                 return ApiResult.Failed(ApiFailure.Network(e.message ?: e.javaClass.simpleName))
             }

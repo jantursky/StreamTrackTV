@@ -38,6 +38,7 @@ describe('kinds', () => {
     memberId: null,
     lastSeenAt: null,
     revokedAt: null,
+    captureEnabled: false,
     createdAt: TODAY,
   }
   const apps = (packageName: string) => ({ packageName, label: 'Netflix', category: 'streaming' as const })
@@ -108,6 +109,7 @@ describe('kinds', () => {
       at: at(minutesAgo),
       receivedAt: at(minutesAgo),
       value: null,
+      detail: null,
     })
     expect(wrongPinCandidates([event('a', 30), event('b', 20)], NOW)).toEqual([])
     const burst = [event('a', 30), event('b', 20), event('c', 10)]
@@ -225,7 +227,16 @@ function setup(settings: Partial<AlertSettings>, options: { mail?: boolean; webh
       digestEnabled: false,
     }),
     devices: async (): Promise<Device[]> => [
-      { id: TV, name: 'Living room', model: null, memberId: null, lastSeenAt: null, revokedAt: null, createdAt: TODAY },
+      {
+        id: TV,
+        name: 'Living room',
+        model: null,
+        memberId: null,
+        lastSeenAt: null,
+        revokedAt: null,
+        captureEnabled: false,
+        createdAt: TODAY,
+      },
     ],
     apps: async () => [],
     goals: async () => [goal],

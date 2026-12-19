@@ -11,8 +11,26 @@ import {
 } from '../src/lib/export/export'
 
 const devices: Device[] = [
-  { id: 'd1', name: 'Living, "main" TV', model: 'X', memberId: null, lastSeenAt: null, revokedAt: null, createdAt: '' },
-  { id: 'd2', name: '=HYPERLINK("x")', model: null, memberId: null, lastSeenAt: null, revokedAt: null, createdAt: '' },
+  {
+    id: 'd1',
+    name: 'Living, "main" TV',
+    model: 'X',
+    memberId: null,
+    lastSeenAt: null,
+    revokedAt: null,
+    captureEnabled: false,
+    createdAt: '',
+  },
+  {
+    id: 'd2',
+    name: '=HYPERLINK("x")',
+    model: null,
+    memberId: null,
+    lastSeenAt: null,
+    revokedAt: null,
+    captureEnabled: false,
+    createdAt: '',
+  },
 ]
 
 const buckets: Buckets = {

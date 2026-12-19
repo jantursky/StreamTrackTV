@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV bu erişilebilirlik hizmetini yalnızca uzaktan kumanda basışlarını sınıfa göre saymak için kullanır: D-Pad, seçim, geri, ana ekran, medya, ses veya diğer. Hangi tuşa basıldığını asla kaydetmez, ekranı veya herhangi bir metni okumaz ve hiçbir tuşu engellemez. Bir sınır veya uyku saati için kısa bir hatırlatma gösterebilir. Ayarları açıp hizmeti etkinleştirmek için kabul edin veya reddedin.</string>
+  <string name="privacy_never_3">Ekran içeriği, ekran görüntüleri veya pencere başlıkları</string>
+  <string name="key_press_service_description">Kumanda basışlarını yalnızca sınıfa göre sayar: D-Pad, seç, geri, ana ekran, medya, ses veya diğer. Sınır veya uyku saati hakkında kısa bir hatırlatma gösterebilir. Hangi tuşa basıldığını hiçbir zaman kaydetmez, metni veya ekran içeriğini okumaz ve hiçbir tuşu engellemez.</string>
+</resources>

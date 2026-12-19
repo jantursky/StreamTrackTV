@@ -24,6 +24,12 @@ To prefill the server address on the pairing screen, set it at build time:
 ./gradlew assembleRelease -PDEFAULT_SERVER_URL=https://stats.example.com
 ```
 
+The Google Play bundle leaves Remote capture out: no screenshot capability on the accessibility service, no capture setting, and the disclosure, service description and privacy texts without it (`app/src/play/res` overrides them). The GitHub APK keeps it.
+
+```sh
+./gradlew bundleRelease -PplayStore=true
+```
+
 ### Release signing
 
 A release build signs with the keystore named by these environment variables. When `ANDROID_KEYSTORE_PATH` is not set, it falls back to the debug key so local release builds still install.
@@ -153,7 +159,7 @@ Collected, per local hour:
 Never collected:
 
 - which key was pressed beyond its class; key codes are discarded in the accessibility service
-- typed text, screen content, window titles or screenshots; the service cannot read window content and receives no accessibility events
+- typed text, screen content or window titles; the service cannot read window content and receives no accessibility events. The only picture is the one screenshot of Remote capture, taken when the owner turned the switch on in Settings (behind the PIN) and asks on the web
 - what is watched inside an app
 - the PIN, any digit typed on the lock screen or the PIN hash
 - location, microphone, camera, contacts, accounts or advertising IDs

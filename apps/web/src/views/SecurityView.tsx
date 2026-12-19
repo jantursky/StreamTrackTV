@@ -1,4 +1,4 @@
-import { SECURITY_EVENT_TYPES, type SecurityEventType } from 'streamtrack-tv'
+import { LOGGED_EVENT_TYPES, type LoggedEventType } from 'streamtrack-tv'
 import { Headline } from '@/components/ui/Headline'
 import { Empty, Panel } from '@/components/ui/Panel'
 import type { SecurityEventRecord } from '@/lib/data/types'
@@ -12,17 +12,39 @@ import type { ViewProps } from './types'
 export const SECURITY_PAGE_SIZE = 200
 
 /** Events an owner wants to notice: someone failed the PIN, or the PIN was reset. */
-const ATTENTION: ReadonlySet<SecurityEventType> = new Set([
+const ATTENTION: ReadonlySet<LoggedEventType> = new Set([
   'pin_wrong',
   'pin_wait_started',
   'forgot_pin_opened',
   'pin_reset_confirmed',
 ])
 
-const isType = (value: string | undefined): value is SecurityEventType =>
-  value !== undefined && (SECURITY_EVENT_TYPES as readonly string[]).includes(value)
+const isType = (value: string | undefined): value is LoggedEventType =>
+  value !== undefined && (LOGGED_EVENT_TYPES as readonly string[]).includes(value)
+
+/** The reason on a capture event, in words; an unknown reason is not shown rather than shown raw. */
+const CAPTURE_DETAILS: Readonly<Record<string, MessageKey>> = {
+  disabled: 'security.captureReasons.disabled',
+  expired: 'security.captureReasons.expired',
+  screen_off: 'security.captureReasons.screen_off',
+  capture_disabled: 'security.captureReasons.capture_disabled',
+  not_ready: 'security.captureReasons.not_ready',
+  protected_content: 'security.captureReasons.protected_content',
+  not_captured_here: 'security.captureReasons.not_captured_here',
+  android_version: 'security.captureReasons.android_version',
+  excluded_app: 'security.captureReasons.excluded_app',
+  no_capability: 'security.captureReasons.no_capability',
+}
+
+const captureDetail = (reason: string | null, t: Translate): string | null => {
+  const key = reason === null ? undefined : CAPTURE_DETAILS[reason]
+  return key === undefined ? null : t(key)
+}
 
 const detail = (event: SecurityEventRecord, t: Translate): string | null => {
+  if (event.type === 'capture_refused' || event.type === 'capture_done') {
+    return captureDetail(event.detail, t)
+  }
   if (event.value === null) return null
   if (event.type === 'pin_wrong') return t('security.tries', { count: event.value })
   if (event.type === 'pin_wait_started') return t('security.wait', { seconds: event.value })
@@ -68,7 +90,7 @@ export async function SecurityView({ ws, params }: ViewProps) {
             <span className="label">{t('security.type')}</span>
             <select name="type" defaultValue={type ?? ''} className="input">
               <option value="">{t('security.allTypes')}</option>
-              {SECURITY_EVENT_TYPES.map((value) => (
+              {LOGGED_EVENT_TYPES.map((value) => (
                 <option key={value} value={value}>
                   {t(`security.events.${value}` satisfies MessageKey)}
                 </option>

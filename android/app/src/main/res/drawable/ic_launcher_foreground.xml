@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brand mark from apps/docs/public/icon.svg (64-unit grid), without its rounded tile.
+     The glyph spans 9..54.5 x 14.5..49.5; centred in the 108dp canvas it stays within the
+     66dp safe circle, so circular TV launcher masks never crop it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+  android:width="108dp"
+  android:height="108dp"
+  android:viewportWidth="108"
+  android:viewportHeight="108">
+  <group
+    android:translateX="22.25"
+    android:translateY="22">
+    <path
+      android:fillColor="#073042"
+      android:pathData="M11.75,38L11.75,38A2.75,2.75 0,0 1,14.5 40.75L14.5,44.25A2.75,2.75 0,0 1,11.75 47L11.75,47A2.75,2.75 0,0 1,9 44.25L9,40.75A2.75,2.75 0,0 1,11.75 38Z" />
+    <path
+      android:fillColor="#073042"
+      android:pathData="M19.75,30L19.75,30A2.75,2.75 0,0 1,22.5 32.75L22.5,44.25A2.75,2.75 0,0 1,19.75 47L19.75,47A2.75,2.75 0,0 1,17 44.25L17,32.75A2.75,2.75 0,0 1,19.75 30Z" />
+    <path
+      android:fillColor="#FAFAF9"
+      android:pathData="M31,17L52,32L31,47Z"
+      android:strokeWidth="5"
+      android:strokeColor="#FAFAF9"
+      android:strokeLineJoin="round" />
+  </group>
+</vector>

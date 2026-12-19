@@ -19,6 +19,7 @@
     android:dataExtractionRules="@xml/data_extraction_rules"
     android:fullBackupContent="false"
     android:icon="@mipmap/ic_launcher"
+    android:roundIcon="@mipmap/ic_launcher_round"
     android:label="@string/app_name"
     android:supportsRtl="true"
     android:theme="@style/Theme.StreamTrack"
@@ -36,6 +37,16 @@
         <category android:name="android.intent.category.LAUNCHER" />
       </intent-filter>
     </activity>
+
+    <!-- Below Android 13, AppCompat only keeps the chosen app language across restarts with this. -->
+    <service
+      android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+      android:enabled="false"
+      android:exported="false">
+      <meta-data
+        android:name="autoStoreLocales"
+        android:value="true" />
+    </service>
 
     <!-- WorkManager is configured by the application so workers get their dependencies. -->
     <provider

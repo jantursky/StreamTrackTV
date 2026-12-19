@@ -2,6 +2,7 @@ package com.jantursky.streamtracktv.ui.settings
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.jantursky.streamtracktv.core.model.SecurityEventType
 import com.jantursky.streamtracktv.core.model.SyncInterval
 import com.jantursky.streamtracktv.data.settings.Settings
 import com.jantursky.streamtracktv.data.settings.StorageChoice
@@ -61,6 +62,18 @@ class SettingsViewModel(private val graph: UiGraph, ownPackage: String) : ViewMo
     fun setBedtime(startMinute: Int?, endMinute: Int?) = launch { graph.settings.setBedtime(startMinute, endMinute) }
 
     fun setRemindersEnabled(enabled: Boolean) = launch { graph.settings.setRemindersEnabled(enabled) }
+
+    /**
+     * Turns Remote capture on or off. The change is recorded as a security event, with no value, and the server is
+     * told right away; if it cannot be reached the next sync tells it.
+     */
+    fun setCaptureEnabled(enabled: Boolean) =
+        launch {
+            if (graph.settings.current().captureEnabled == enabled) return@launch
+            graph.settings.setCaptureEnabled(enabled)
+            graph.pinLock.recorder.record(if (enabled) SecurityEventType.CAPTURE_ENABLED else SecurityEventType.CAPTURE_DISABLED)
+            graph.syncEngine.pushCaptureSetting()
+        }
 
     fun toggleTheme(light: Boolean) = launch { graph.settings.setLightTheme(!light) }
 

@@ -5,6 +5,12 @@ import com.jantursky.streamtracktv.core.model.SecurityEventType
 import com.jantursky.streamtracktv.core.wire.AcceptedCountsDto
 import com.jantursky.streamtracktv.core.wire.ApiErrorCode
 import com.jantursky.streamtracktv.core.wire.ApiErrorDto
+import com.jantursky.streamtracktv.core.wire.CapturePollRequestDto
+import com.jantursky.streamtracktv.core.wire.CapturePollResponseDto
+import com.jantursky.streamtracktv.core.wire.CaptureSettingsRequestDto
+import com.jantursky.streamtracktv.core.wire.CaptureSettingsResponseDto
+import com.jantursky.streamtracktv.core.wire.CaptureUploadMetadataDto
+import com.jantursky.streamtracktv.core.wire.CaptureUploadResponseDto
 import com.jantursky.streamtracktv.core.wire.EventsRequestDto
 import com.jantursky.streamtracktv.core.wire.EventsResponseDto
 import com.jantursky.streamtracktv.core.wire.KeyBucketDto
@@ -182,13 +188,39 @@ class ContractTest {
     }
 
     @Test
+    fun `capture messages match the schema samples`() {
+        assertEquals(CaptureSettingsRequestDto(enabled = true), roundTrip<CaptureSettingsRequestDto>("capture-settings-request.json"))
+        assertEquals(CaptureSettingsResponseDto(true), roundTrip<CaptureSettingsResponseDto>("capture-settings-response.json"))
+        assertEquals(CapturePollRequestDto(), roundTrip<CapturePollRequestDto>("capture-poll-request.json"))
+        assertEquals(CapturePollResponseDto.None, roundTrip<CapturePollResponseDto>("capture-poll-none.json"))
+        val open = roundTrip<CapturePollResponseDto>("capture-poll-request-open.json")
+        assertEquals("7f0e7b0e-4a53-4d9b-9d5e-0c4b9a1a2b3c", (open as CapturePollResponseDto.Request).requestId)
+        assertEquals(CaptureUploadResponseDto(true), roundTrip<CaptureUploadResponseDto>("capture-upload-response.json"))
+    }
+
+    @Test
+    fun `capture uploads match the schema samples and leave out what the strict schema forbids`() {
+        val captured = roundTrip<CaptureUploadMetadataDto>("capture-upload-captured.json")
+        assertEquals("captured", captured.outcome)
+        assertEquals(true, captured.hasImage)
+        assertEquals(null, captured.withheld)
+        val withheld = roundTrip<CaptureUploadMetadataDto>("capture-upload-withheld.json")
+        assertEquals("excluded_app", withheld.withheld)
+        assertEquals(true, withheld.snapshot?.foreground?.excluded)
+        assertEquals(null, withheld.snapshot?.foreground?.name)
+        val refused = roundTrip<CaptureUploadMetadataDto>("capture-upload-refused.json")
+        assertEquals("screen_off", refused.reason)
+        assertEquals(null, refused.snapshot)
+    }
+
+    @Test
     fun `event type names are the wire names`() {
         for (type in SecurityEventType.entries) {
             val json = WireJson.encodeToString(SecurityEventType.serializer(), type)
             assertEquals("\"${type.wireName}\"", json)
             assertEquals(type, SecurityEventType.fromWireName(type.wireName))
         }
-        assertEquals(10, SecurityEventType.entries.size)
+        assertEquals(12, SecurityEventType.entries.size)
     }
 
     @Test
@@ -204,5 +236,9 @@ class ContractTest {
         assertEquals(3_600_000, WireLimits.MS_PER_HOUR)
         assertEquals(6, WireLimits.PAIR_CODE_LENGTH)
         assertEquals(600, WireLimits.PAIR_CODE_TTL_SECONDS)
+        assertEquals(400 * 1024, WireLimits.MAX_CAPTURE_IMAGE_BYTES)
+        assertEquals(60, WireLimits.CAPTURE_REQUEST_TTL_SECONDS)
+        assertEquals(24, WireLimits.CAPTURE_RETENTION_HOURS)
+        assertEquals(20, WireLimits.MAX_CAPTURES_PER_DEVICE)
     }
 }

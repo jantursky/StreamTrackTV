@@ -9,6 +9,8 @@ interface CollectorHost {
     val usageCollector: UsageCollector
     val settingsRepository: SettingsRepository
     val appCatalog: AppCatalog
+    val captureLink: CaptureLink
+    val usageEventSource: UsageEventSource
 
     /** Called after boot and after an app update to put the background work back in place. */
     fun onBootCompleted()

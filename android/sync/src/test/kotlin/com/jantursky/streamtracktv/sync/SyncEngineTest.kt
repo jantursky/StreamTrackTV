@@ -325,6 +325,8 @@ class SyncEngineTest {
                 "pin_enabled",
                 "pin_changed",
                 "pin_disabled",
+                "capture_enabled",
+                "capture_disabled",
             ),
             SecurityEventType.entries.map { it.wireName },
         )
@@ -424,5 +426,28 @@ class SyncEngineTest {
                 server.requests.indices.map { eventsOf(server, it).events.size },
             )
             assertTrue(stores.securityLog.pending().isEmpty())
+        }
+
+    @Test
+    fun `pushes a changed capture switch once and remembers the answer`() =
+        runTest {
+            val stores = paired()
+            stores.settings.setCaptureEnabled(true)
+            val server = FakeServer(listOf(json("""{"enabled":true}""")))
+            val engine = engine(stores, server)
+            assertTrue(engine.pushCaptureSetting())
+            assertTrue(stores.settings.current().captureAcknowledged)
+            assertTrue(engine.pushCaptureSetting())
+            assertEquals(1, server.requests.size)
+        }
+
+    @Test
+    fun `keeps a capture switch the server has not heard for the next sync`() =
+        runTest {
+            val stores = paired()
+            stores.settings.setCaptureEnabled(true)
+            val server = FakeServer(listOf({ throw IOException("down") }))
+            assertFalse(engine(stores, server).pushCaptureSetting())
+            assertFalse(stores.settings.current().captureAcknowledged)
         }
 }

@@ -69,6 +69,8 @@ class PairingSession(
                     is Poll.Claimed -> {
                         settings.setServerUrl(server.value)
                         credentials.save(polled.deviceToken)
+                        // A new device record on the server starts with Remote capture off, whatever this TV had before.
+                        settings.recordCaptureAcknowledged(false)
                         emit(PairingState.Paired)
                         return@flow
                     }

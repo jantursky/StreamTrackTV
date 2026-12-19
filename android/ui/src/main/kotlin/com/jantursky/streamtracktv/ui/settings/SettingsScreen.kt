@@ -28,6 +28,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.jantursky.streamtracktv.collector.PackageManagerAppCatalog
+import com.jantursky.streamtracktv.collector.isCaptureAvailable
 import com.jantursky.streamtracktv.data.settings.Settings
 import com.jantursky.streamtracktv.data.settings.StorageChoice
 import com.jantursky.streamtracktv.ui.R
@@ -41,6 +42,12 @@ import com.jantursky.streamtracktv.ui.formatDuration
 import com.jantursky.streamtracktv.ui.lock.PinFlowMode
 import com.jantursky.streamtracktv.ui.lock.PinFlowRoute
 import com.jantursky.streamtracktv.ui.theme.LocalPalette
+
+/** What turning Remote capture on or off needs first. */
+enum class CaptureSwitchStep { ASK_PIN, APPLY }
+
+/** Changing the switch needs the PIN whenever one is set. */
+fun captureSwitchStep(pinEnabled: Boolean): CaptureSwitchStep = if (pinEnabled) CaptureSwitchStep.ASK_PIN else CaptureSwitchStep.APPLY
 
 private enum class Pending { UNPAIR, CHANGE_SERVER, DELETE }
 
@@ -59,6 +66,8 @@ class SettingsActions(
     val openPin: (PinFlowMode) -> Unit = {},
     val connectServer: () -> Unit = {},
     val openLanguage: () -> Unit = {},
+    /** The owner asked to turn Remote capture on (true) or off (false); the route decides whether the PIN comes first. */
+    val setCapture: (Boolean) -> Unit = {},
 )
 
 /** The entry screen before [edit] in the same flow, or null for the list it was opened from. */
@@ -76,11 +85,19 @@ fun SettingsRoute(viewModel: SettingsViewModel, graph: UiGraph, demoAvailable: B
     var showApps by rememberSaveable { mutableStateOf(false) }
     var showLanguage by rememberSaveable { mutableStateOf(false) }
     var pinMode by rememberSaveable { mutableStateOf<PinFlowMode?>(null) }
+    var pendingCapture by rememberSaveable { mutableStateOf<Boolean?>(null) }
     var edit by remember { mutableStateOf<SettingsEdit?>(null) }
     val activePin = pinMode
     val activeEdit = edit
     if (activePin != null) {
-        PinFlowRoute(activePin, graph) { pinMode = null }
+        PinFlowRoute(
+            activePin,
+            graph,
+            onVerified = { pendingCapture?.let(viewModel::setCaptureEnabled) },
+        ) {
+            pinMode = null
+            pendingCapture = null
+        }
     } else if (activeEdit != null) {
         BackHandler { edit = previousEdit(activeEdit) }
         SettingsEditScreen(activeEdit, current.settings, viewModel) { edit = it }
@@ -115,6 +132,18 @@ fun SettingsRoute(viewModel: SettingsViewModel, graph: UiGraph, demoAvailable: B
                 openPin = { pinMode = it },
                 connectServer = viewModel::connectServer,
                 openLanguage = { showLanguage = true },
+                setCapture = { target ->
+                    when (captureSwitchStep(current.pinEnabled)) {
+                        CaptureSwitchStep.ASK_PIN -> {
+                            pendingCapture = target
+                            pinMode = PinFlowMode.VERIFY
+                        }
+
+                        CaptureSwitchStep.APPLY -> {
+                            viewModel.setCaptureEnabled(target)
+                        }
+                    }
+                },
             ),
         )
     }
@@ -194,6 +223,7 @@ private fun SettingsEditScreen(edit: SettingsEdit, settings: Settings, viewModel
 fun SettingsScreen(model: SettingsModel, actions: SettingsActions) {
     val settings = model.settings
     var pending by rememberSaveable { mutableStateOf<Pending?>(null) }
+    val captureAvailable = LocalContext.current.isCaptureAvailable()
     LazyColumn(verticalArrangement = Arrangement.spacedBy(16.dp), contentPadding = PaddingValues(bottom = 48.dp)) {
         item {
             Text(
@@ -289,6 +319,16 @@ fun SettingsScreen(model: SettingsModel, actions: SettingsActions) {
                     { pending = Pending.CHANGE_SERVER },
                     helper = stringResource(R.string.settings_server_helper),
                 )
+            }
+            if (captureAvailable) {
+                item {
+                    OptionRow(
+                        stringResource(R.string.settings_capture),
+                        stringResource(if (settings.captureEnabled) R.string.settings_pin_on else R.string.settings_off),
+                        { actions.setCapture(!settings.captureEnabled) },
+                        helper = stringResource(R.string.settings_capture_helper),
+                    )
+                }
             }
             item {
                 OptionRow(stringResource(R.string.settings_unpair), "", {

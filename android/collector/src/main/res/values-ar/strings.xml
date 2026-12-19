@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">عداد جهاز التحكم في StreamTrack TV</string>
-  <string name="key_press_service_description">يحسب ضغطات جهاز التحكم حسب الفئة فقط: D-Pad أو تحديد أو رجوع أو الرئيسية أو الوسائط أو الصوت أو أخرى. يمكنه عرض تذكير قصير عن الحد أو وقت النوم. لا يسجل أبدًا أي مفتاح ضُغط، ولا يقرأ النصوص أو محتوى الشاشة، ولا يمنع أي مفتاح.</string>
+  <string name="key_press_service_description">يعدّ ضغطات جهاز التحكم حسب الفئة فقط: الأسهم، تحديد، رجوع، الرئيسية، الوسائط، مستوى الصوت أو غيرها. يمكنه عرض تذكير قصير بشأن حد أو وقت النوم. لا يسجّل أبدًا أي زر تم الضغط عليه، ولا يقرأ نصًا أو محتوى الشاشة، ولا يحجب أي زر. فقط إذا شغّل المالك الالتقاط عن بُعد في التطبيق، يمكنه التقاط لقطة شاشة واحدة عندما يطلبها المالك عبر الويب، ويعرض إشعارًا على الشاشة عند ذلك.</string>
   <string name="reminder_screen_near">وقت الشاشة: المتبقي اليوم %1$s.</string>
   <string name="reminder_screen_full">استُنفد حد وقت الشاشة لهذا اليوم.</string>
   <string name="reminder_app_near">%1$s: المتبقي اليوم %2$s.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">حان وقت النوم. فكّر في إطفاء التلفاز.</string>
   <string name="reminder_duration_minutes">%1$d د</string>
   <string name="reminder_duration_hours">%1$d س %2$d د</string>
+  <string name="capture_notice">تم التقاط لقطة شاشة لهذا التلفزيون بناءً على طلب المالك.</string>
 </resources>

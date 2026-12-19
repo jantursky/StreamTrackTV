@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV uses this accessibility service only to count remote presses by class: D-Pad, select, back, home, media, volume or other. It never records which key was pressed, never reads the screen or any text, and never blocks a key. It can show a short reminder about a limit or bedtime. Agree to open the settings and turn the service on, or decline.</string>
+  <string name="privacy_never_3">Screen content, screenshots or window titles</string>
+  <string name="key_press_service_description">Counts remote presses by class only: D-Pad, select, back, home, media, volume or other. It can show a short reminder about a limit or bedtime. It never records which key was pressed, never reads text or screen content, and never blocks a key.</string>
+</resources>

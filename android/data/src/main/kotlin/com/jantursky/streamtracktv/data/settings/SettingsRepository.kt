@@ -49,6 +49,10 @@ data class Settings(
     /** When usage was last collected successfully, and in which zone, so gaps and zone changes can be handled. */
     val lastCollectedAtMs: Long? = null,
     val lastCollectedZone: String? = null,
+    /** Remote capture: the owner may ask this TV for a screenshot from the web. Off until the owner turns it on here. */
+    val captureEnabled: Boolean = false,
+    /** What the server last confirmed for [captureEnabled]; differs while a change has not reached it yet. */
+    val captureAcknowledged: Boolean = false,
 ) {
     /** The base limits, every day. */
     val goals: List<Goal>
@@ -144,6 +148,11 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     suspend fun setLightTheme(light: Boolean) = store.edit { it[LIGHT_THEME] = light }
 
+    suspend fun setCaptureEnabled(enabled: Boolean) = store.edit { it[CAPTURE_ENABLED] = enabled }
+
+    /** The server confirmed [enabled] as this TV's Remote capture setting. */
+    suspend fun recordCaptureAcknowledged(enabled: Boolean) = store.edit { it[CAPTURE_ACKNOWLEDGED] = enabled }
+
     /** Records a successful usage collection and the zone id it used. */
     suspend fun recordCollection(atMs: Long, zoneId: String) =
         store.edit { prefs ->
@@ -185,6 +194,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             lastBedtimeReminderMs = this[LAST_BEDTIME_REMINDER],
             lastCollectedAtMs = this[LAST_COLLECTED_AT],
             lastCollectedZone = this[LAST_COLLECTED_ZONE],
+            captureEnabled = this[CAPTURE_ENABLED] ?: false,
+            captureAcknowledged = this[CAPTURE_ACKNOWLEDGED] ?: false,
         )
 
     private companion object {
@@ -209,6 +220,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val LAST_BEDTIME_REMINDER = longPreferencesKey("last_bedtime_reminder_ms")
         val LAST_COLLECTED_AT = longPreferencesKey("last_collected_at_ms")
         val LAST_COLLECTED_ZONE = stringPreferencesKey("last_collected_zone")
+        val CAPTURE_ENABLED = booleanPreferencesKey("capture_enabled")
+        val CAPTURE_ACKNOWLEDGED = booleanPreferencesKey("capture_acknowledged")
 
         /** Entries look like `com.netflix.ninja=90`; anything else is ignored. */
         fun decodeLimits(entries: Set<String>): Map<String, Int> =

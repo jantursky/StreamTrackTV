@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="key_press_service_label">Contador do controle do StreamTrack TV</string>
-  <string name="key_press_service_description">Conta os toques no controle apenas por classe: D-Pad, selecionar, voltar, início, mídia, volume ou outras. Pode exibir um lembrete curto sobre um limite ou a hora de dormir. Nunca registra qual tecla foi pressionada, nunca lê texto nem o conteúdo da tela e nunca bloqueia uma tecla.</string>
+  <string name="key_press_service_description">Conta os toques no controle remoto apenas por classe: direcional, selecionar, voltar, início, mídia, volume ou outros. Pode mostrar um lembrete curto sobre um limite ou a hora de dormir. Nunca registra qual tecla foi pressionada, nunca lê texto ou conteúdo da tela e nunca bloqueia uma tecla. Somente se o proprietário ativar a Captura remota no app, ele poderá fazer uma captura de tela quando o proprietário pedir pela web e mostrará um aviso na tela quando isso acontecer.</string>
   <string name="reminder_screen_near">Tempo de tela: restam %1$s hoje.</string>
   <string name="reminder_screen_full">O limite de tempo de tela de hoje foi usado.</string>
   <string name="reminder_app_near">%1$s: restam %2$s hoje.</string>
@@ -9,4 +9,5 @@
   <string name="reminder_bedtime">É hora de dormir. Considere desligar a TV.</string>
   <string name="reminder_duration_minutes">%1$d min</string>
   <string name="reminder_duration_hours">%1$d h %2$d min</string>
+  <string name="capture_notice">Uma captura de tela desta TV foi feita a pedido do proprietário.</string>
 </resources>

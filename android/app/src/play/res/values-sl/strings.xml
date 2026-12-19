@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV to storitev za dostopnost uporablja samo za štetje pritiskov na daljinski upravljalnik po razredih: D-Pad, izbira, nazaj, domov, predstavnost, glasnost ali drugo. Nikoli ne beleži, katera tipka je bila pritisnjena, ne bere zaslona ali besedila in ne blokira nobene tipke. Lahko prikaže kratek opomnik o omejitvi ali času spanja. Soglasite, da odprete nastavitve in vklopite storitev, ali zavrnite.</string>
+  <string name="privacy_never_3">Vsebina zaslona, posnetki zaslona ali naslovi oken</string>
+  <string name="key_press_service_description">Šteje pritiske na daljinca samo po razredih: D-Pad, izbira, nazaj, domov, predstavnost, glasnost ali drugo. Lahko prikaže kratek opomnik o omejitvi ali času spanja. Nikoli ne beleži, katera tipka je bila pritisnjena, nikoli ne bere besedila ali vsebine zaslona in nikoli ne blokira tipke.</string>
+</resources>

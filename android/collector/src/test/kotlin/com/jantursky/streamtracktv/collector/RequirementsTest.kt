@@ -65,4 +65,15 @@ class RequirementsTest {
             adbCommand(Requirement.BATTERY_OPTIMIZATION, "tv.app"),
         )
     }
+
+    @Test
+    fun `an enabled service without the screenshot capability needs to be turned off and on again`() {
+        val shot = android.accessibilityservice.AccessibilityServiceInfo.CAPABILITY_CAN_TAKE_SCREENSHOT
+        val keys = android.accessibilityservice.AccessibilityServiceInfo.CAPABILITY_CAN_REQUEST_FILTER_KEY_EVENTS
+        assertTrue(screenshotNeedsReenable(serviceEnabled = true, capabilities = keys, sdkInt = 34))
+        assertTrue(screenshotNeedsReenable(serviceEnabled = true, capabilities = null, sdkInt = 30))
+        assertEquals(false, screenshotNeedsReenable(serviceEnabled = true, capabilities = keys or shot, sdkInt = 34))
+        assertEquals(false, screenshotNeedsReenable(serviceEnabled = false, capabilities = null, sdkInt = 34))
+        assertEquals(false, screenshotNeedsReenable(serviceEnabled = true, capabilities = keys, sdkInt = 29))
+    }
 }

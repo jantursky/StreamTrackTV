@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV chỉ dùng dịch vụ trợ năng này để đếm số lần nhấn điều khiển theo loại: D-Pad, chọn, quay lại, màn hình chính, phương tiện, âm lượng hoặc khác. Ứng dụng không bao giờ ghi lại phím nào đã được nhấn, không đọc màn hình hay bất kỳ văn bản nào và không chặn phím nào. Ứng dụng có thể hiển thị nhắc nhở ngắn về giới hạn hoặc giờ đi ngủ. Đồng ý để mở cài đặt và bật dịch vụ, hoặc từ chối.</string>
+  <string name="privacy_never_3">Nội dung màn hình, ảnh chụp màn hình hoặc tiêu đề cửa sổ</string>
+  <string name="key_press_service_description">Chỉ đếm lượt bấm điều khiển theo nhóm: D-Pad, chọn, quay lại, màn hình chính, phương tiện, âm lượng hoặc khác. Có thể hiện lời nhắc ngắn về giới hạn hoặc giờ đi ngủ. Không bao giờ ghi lại phím nào được bấm, không bao giờ đọc văn bản hay nội dung màn hình, và không bao giờ chặn phím.</string>
+</resources>

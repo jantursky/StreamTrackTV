@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "requestId": "7f0e7b0e-4a53-4d9b-9d5e-0c4b9a1a2b3c",
+  "outcome": "captured",
+  "snapshot": {
+    "capturedAt": "2026-12-07T20:00:30Z",
+    "foreground": { "excluded": false, "name": "Netflix", "packageName": "com.netflix.ninja" },
+    "sessionMs": 2520000,
+    "appTodayMs": 5400000,
+    "screenOnTodayMs": 10800000,
+    "keyPressesToday": 310,
+    "goal": { "state": "near", "usedMs": 10800000, "limitMs": 12600000 }
+  },
+  "hasImage": true
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV gebruikt deze toegankelijkheidsdienst alleen om afstandsbedieningdrukken per categorie te tellen: D-Pad, selectie, terug, home, media, volume of overig. Er wordt nooit vastgelegd welke toets is ingedrukt, het scherm of tekst wordt niet gelezen en er wordt geen toets geblokkeerd. Er kan een korte herinnering worden getoond over een limiet of bedtijd. Ga akkoord om de instellingen te openen en de dienst in te schakelen, of wijs af.</string>
+  <string name="privacy_never_3">Scherminhoud, schermafbeeldingen of venstertitels</string>
+  <string name="key_press_service_description">Telt afstandsbedieningsdrukken alleen per klasse: D-Pad, selecteren, terug, home, media, volume of overig. Kan een korte herinnering over een limiet of bedtijd tonen. Legt nooit vast welke toets is ingedrukt, leest nooit tekst of scherminhoud en blokkeert nooit een toets.</string>
+</resources>

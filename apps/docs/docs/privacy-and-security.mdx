@@ -21,12 +21,16 @@ sidebar:
 
 - Raw key codes, typed text or passwords.
 - Your PIN, the digits you type on the lock screen or the PIN hash. Security events say that a wrong PIN was entered and how many tries it was, nothing more.
-- Screen content, window content or screenshots.
+- Screen content or window content. The one exception is Remote capture, below.
 - What is played inside an app.
 - Contacts, accounts, location or advertising IDs.
 - Anything from other devices on the network.
 
 The TV has a privacy screen that shows the exact payload before it is sent, usage rows and pending security events alike. The payload fields are listed in the [API reference](/api).
+
+## Remote capture
+
+Off by default. The owner turns it on in the TV's Settings, behind the PIN, and the server refuses requests until the TV has said so. When it is on and the owner presses "Capture now" on the dashboard, the TV takes one screenshot (Android 11 or newer) and a short status: foreground app, session time, today's screen time and key presses, goal state. A notice shows on the TV for at least three seconds. Nothing is taken while the screen is off, in this app, in system settings or in an app you excluded, and protected video comes back withheld. Captures are private to the owner, deleted after 24 hours, and at most 20 are kept per device. Turning the switch off stops all polling. Use it only on TVs you own and for people who know.
 
 ## Security events
 

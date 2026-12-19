@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build only (-PplayStore=true): the wording without Remote capture, as in 1.8.3. -->
+<resources>
+  <string name="disclosure_accessibility_body">StreamTrack TV käyttää tätä saavutettavuuspalvelua vain kaukosäätimen painallusten laskemiseen luokittain: D-Pad, valinta, takaisin, koti, media, äänenvoimakkuus tai muu. Se ei koskaan tallenna, mitä näppäintä painettiin, ei lue ruutua eikä tekstiä, eikä estä yhtään näppäintä. Se voi näyttää lyhyen muistutuksen rajasta tai nukkumaanmenoajasta. Hyväksy avataksesi asetukset ja ottaaksesi palvelun käyttöön, tai hylkää.</string>
+  <string name="privacy_never_3">Ruudun sisältö, kuvakaappaukset tai ikkunoiden otsikot</string>
+  <string name="key_press_service_description">Laskee kaukosäätimen painallukset vain luokittain: D-Pad, valinta, takaisin, koti, media, äänenvoimakkuus tai muu. Se voi näyttää lyhyen muistutuksen rajasta tai nukkumaanmenoajasta. Se ei koskaan tallenna, mitä näppäintä painettiin, ei lue tekstiä eikä ruudun sisältöä eikä estä yhtään näppäintä.</string>
+</resources>
