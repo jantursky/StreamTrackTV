@@ -4,7 +4,7 @@ The TV side of StreamTrack TV. It records screen-on time, foreground time per ap
 
 - Compose for TV, D-Pad first, dark by default
 - Android 8.0 (API 26) and newer, built against API 37
-- Distributed as an APK on GitHub Releases; accessibility-based apps do not fit Google Play
+- Distributed on [Google Play](https://play.google.com/store/apps/details?id=com.jantursky.streamtracktv) (without Remote capture) and as an APK on GitHub Releases
 
 ## Build
 

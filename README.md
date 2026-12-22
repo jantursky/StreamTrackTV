@@ -44,7 +44,7 @@ StreamTrack TV shows you how your Android TV is really used. An app on the TV co
 
    [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fjantursky%2FStreamTrackTV&root-directory=apps%2Fweb&project-name=streamtrack-tv&repository-name=streamtrack-tv&integration-ids=oac_VqOgBHqhEoFTPzGkPd7L0iH6&env=CRON_SECRET,NEXT_PUBLIC_SITE_URL&envDescription=CRON_SECRET%20protects%20the%20scheduled%20jobs.%20NEXT_PUBLIC_SITE_URL%20is%20the%20public%20origin%20used%20in%20emails%20and%20share%20links.&envLink=https%3A%2F%2Fgithub.com%2Fjantursky%2FStreamTrackTV%2Fblob%2Fmain%2Fapps%2Fweb%2F.env.example)
 
-2. Install the APK from the [latest release](https://github.com/jantursky/StreamTrackTV/releases/latest) on your TV, with `adb install StreamTrackTV-<version>.apk` or the Downloader app. Check the `.sha256` file next to it first. The app is a signed APK outside Google Play because it needs the accessibility service.
+2. Install the TV app from [Google Play](https://play.google.com/store/apps/details?id=com.jantursky.streamtracktv). The Play build leaves Remote capture out. If you want it, install the signed APK from the [latest release](https://github.com/jantursky/StreamTrackTV/releases/latest) instead, with `adb install StreamTrackTV-<version>.apk` or the Downloader app, and check the `.sha256` file next to it first.
 3. Open the app, enter your dashboard URL, and note the code and QR it shows.
 4. Sign in to the dashboard, open `/pair`, and enter the code. The TV picks up its device token a few seconds later.
 5. Grant usage access and enable the accessibility service when the checklist asks. Data shows up after the next sync.

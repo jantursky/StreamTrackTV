@@ -26,4 +26,4 @@ You'll get an answer within a week. Once a fix is released, the advisory is publ
 - Retention runs daily and deletes buckets older than the user's setting (365 days by default).
 - Rate limits live in Postgres, so they hold across serverless instances. They don't stop a distributed attack.
 - Email delivery and account recovery are Supabase Auth features. Their limits and templates are set in the Supabase dashboard.
-- The Android app is distributed as a signed APK, outside Google Play. Check the SHA-256 file next to the APK on the release page before you install it.
+- The Android app is distributed on [Google Play](https://play.google.com/store/apps/details?id=com.jantursky.streamtracktv) and as a signed APK. For the APK, check the SHA-256 file next to the APK on the release page before you install it.
