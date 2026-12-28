@@ -5,6 +5,6 @@ title = "StreamTrack TV"
 useDefault = true
 
 # Allowlists name the reason for each entry, so a new one needs the same justification in review.
-[[allowlists]]
+[allowlist]
 description = "Illustrative values in the public API reference (example pollToken and pairing codes), not live credentials."
 paths = ['''^apps/docs/docs/api\.mdx$''']
